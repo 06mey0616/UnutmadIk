@@ -1024,7 +1024,7 @@ const SUBAT=53537,ISIG=38427,OV=K.filter(e=>e.d!=='2023-02-06'&&WK.includes(e.c)
 $('#nCan').textContent=tot.toLocaleString('tr');$('#nOlay').textContent=K.length;
 $('#nYil').textContent=(Math.max(...K.map(e=>yr(e.d)))-Math.min(...K.map(e=>yr(e.d)))+1);
 const W=$('#wall'),order=[...K].sort((a,b)=>a.d.localeCompare(b.d));
-let bk=0;W.innerHTML=order.map(e=>e.d==='2023-02-06'?(bk++?'':`<s class="blk" data-id="subat"><b>${SUBAT.toLocaleString('tr')}</b><em>6 Şubat 2023 depremleri</em></s>`):`<s data-id="${e.id}"></s>`.repeat(e.o)).join('')+`<s class="blk" data-id="isig" style="grid-row:span ${Math.round(14*(ISIG-OV)/SUBAT)}"><b>${(ISIG-OV).toLocaleString('tr')}</b><em>Diğer iş cinayetleri (İSİG)</em></s>`;
+let bk=0;W.innerHTML=order.map(e=>e.d==='2023-02-06'?(bk++?'':`<s class="blk" data-id="subat"><b>${SUBAT.toLocaleString('tr')}</b><em>6 Şubat 2023 depremleri</em></s>`+`<s class="blk" data-id="isig" style="grid-row:span ${Math.round(14*(ISIG-OV)/SUBAT)}"><b>${(ISIG-OV).toLocaleString('tr')}</b><em>Diğer iş cinayetleri (İSİG)</em></s>`):`<s data-id="${e.id}"></s>`.repeat(e.o)).join('');
 const R=$('#readout'),def=R.innerHTML;
 function hi(id){W.classList.toggle('on',!!id);for(const s of W.children)s.classList.toggle('h',s.dataset.id===id);
  if(id==='isig'){R.innerHTML=`<b>İş cinayetleri</b> · 2002'den bu yana İSİG'in kaydettiği en az ${ISIG.toLocaleString('tr')} işçi; kartı olan ${OV.toLocaleString('tr')} kişi ayrıca nokta olarak gösteriliyor.`;return}
