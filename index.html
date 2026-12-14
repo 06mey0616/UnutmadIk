@@ -35,7 +35,7 @@ header .w{display:flex;align-items:center;gap:20px;height:60px}
 header nav{margin-inline-start:auto;display:flex;gap:18px;font-size:15px}
 header nav a{text-decoration:none;opacity:.8}header nav a:hover{opacity:1}
 </style>
-<header><div class="w"><a class="logo" href="#"><i></i>Unutmadık</a><nav><a href="#kayitlar">Kayıtlar</a><a href="#mesem">MESEM</a><a href="#subat">6 Şubat</a><a href="#hakkinda">Hakkında</a></nav></div></header>
+<header><div class="w"><a class="logo" href="#"><i></i>Unutmadık</a><nav><a href="#kayitlar">Kayıtlar</a><a href="#mesem">MESEM</a><a href="#subat">6 Şubat</a><a href="#isig">İş cinayetleri</a><a href="#hakkinda">Hakkında</a></nav></div></header>
 
 <style>
 .hero{background:var(--night);color:var(--glow);padding:48px 0 40px}
@@ -58,8 +58,8 @@ header nav a{text-decoration:none;opacity:.8}header nav a:hover{opacity:1}
  <div>
   <h1>Kader değildi.<br>Önlenebilirdi.</h1>
   <p>Bu sayfa, 2002'den bu yana Türkiye'de ihmal, denetimsizlik ve alınmayan önlemler yüzünden hayatını kaybedenleri unutturmamak için var. Madenlerde, yurtlarda, otellerde, raylarda, şantiyelerde. Her kayıtta ne olduğu, neyin yapılmadığı, davanın ne durumda olduğu ve kaynaklar yer alıyor.</p>
-  <div class="big"><div><b id="nCan">–</b><span>can, 6 Şubat'ın resmi sayısı dahil</span></div><div><b id="nOlay">–</b><span>kayıt</span></div><div><b id="nYil">–</b><span>yıla yayılıyor</span></div></div>
-  <p class="fn">6 Şubat depremleri için İçişleri Bakanlığı'nın açıkladığı 53.537 kişi sayıldı; o geceye ait bina kartlarındaki canlar bu sayının içinde olduğu için ikinci kez eklenmedi. Yandaki duvarda diğer olaylar nokta nokta, 6 Şubat ise tek blok olarak gösteriliyor.</p>
+  <div class="big"><div><b id="nCan">–</b><span>can, 6 Şubat ve İSİG iş cinayeti verileri dahil</span></div><div><b id="nOlay">–</b><span>kayıt</span></div><div><b id="nYil">–</b><span>yıla yayılıyor</span></div></div>
+  <p class="fn">6 Şubat depremleri için İçişleri Bakanlığı'nın açıkladığı 53.537 kişi sayıldı; o geceye ait bina kartlarındaki canlar bu sayının içinde olduğu için ikinci kez eklenmedi. İş cinayetleri için İşçi Sağlığı ve İş Güvenliği Meclisi'nin (İSİG) 3 Kasım 2002'den bu yana kaydettiği en az 38.427 ölüm eklendi; bu sayfada ayrıca kartı olan işçiler bu sayıdan düşüldü. Yandaki duvarda diğer olaylar nokta nokta, 6 Şubat ve kalan iş cinayetleri birer blok olarak gösteriliyor.</p>
  </div>
  <div><div id="wall" role="img" aria-label="Her nokta bir can"></div><div id="readout">Her nokta bir can. Üzerine gelin ya da dokunun.</div></div>
 </div></section>
@@ -145,6 +145,23 @@ header nav a{text-decoration:none;opacity:.8}header nav a:hover{opacity:1}
   <p style="font-size:13px;color:#8c867b;margin:0">Kaynaklar: <a href="https://medyascope.tv/2024/02/02/ali-yerlikaya-depremlerde-53-bin-537-canimizi-yitirdik-38-bin-901-bina-yikildi-691-bin-afetzede-konteynerde-kaliyor/" target="_blank" rel="noopener" style="color:#c9c3b8">Medyascope, İçişleri Bakanlığı açıklaması</a> · <a href="https://medyascope.tv/2024/06/14/tuik-6-subat-depremlerindeki-can-kaybini-ali-yerlikayadan-7-bin-753-daha-az-acikladi-olum-istatistiklerinde-turk-vatandasi-farki/" target="_blank" rel="noopener" style="color:#c9c3b8">Medyascope, TÜİK</a></p>
  </div>
 </div></section>
+<section class="mesem subat" id="isig"><div class="w">
+ <div>
+  <h2>İş cinayetleri: her gün en az beş işçi</h2>
+  <p>İşçi Sağlığı ve İş Güvenliği Meclisi (İSİG), basına ve yerel kaynaklara yansıyan işçi ölümlerini her ay tek tek kayda geçiriyor. Bu kayıtlara göre 3 Kasım 2002'den 2023 sonuna kadar <b>en az 32.478</b> işçi hayatını kaybetti. 2024'te en az 1.897, 2025'te en az 2.105, 2026'da Kasım başına kadar en az 1.947 işçi daha öldü. Toplam <b>en az 38.427</b>.</p>
+  <p>İSİG bu ölümleri "kaza" değil "iş cinayeti" olarak adlandırıyor: alınmayan önlemlerin, denetimsizliğin, uzun mesainin ve sendikasız çalışmanın sonucu olarak görüyor. Bu sayılar İSİG'in tespit edebildiği en düşük sayılar; meslek hastalıklarından ölenler büyük ölçüde dahil değil. Resmi SGK istatistikleri farklı bir yöntemle tutuluyor.</p>
+  <p>Bu sayfada kartı olan maden, iş, MESEM ve çocuk işçi kayıtlarındaki canlar İSİG toplamının içinde sayıldı, ikinci kez eklenmedi.</p>
+  <p><button class="sbtn" id="isigGo">İşçi kayıtlarını göster</button></p>
+ </div>
+ <div class="bars">
+  <div class="bar"><span>İSİG: 3 Kasım 2002 – 2023 sonu</span><i class="r" tabindex="0" data-v="32.478 işçi" style="width:100%"></i></div>
+  <div class="bar"><span>2024</span><i tabindex="0" class="sm" data-v="1.897 işçi" style="width:5.8%"></i></div>
+  <div class="bar"><span>2025</span><i tabindex="0" class="sm" data-v="2.105 işçi" style="width:6.5%"></i></div>
+  <div class="bar"><span>2026 (Kasım başına kadar)</span><i tabindex="0" class="sm" data-v="1.947 işçi" style="width:6%"></i></div>
+  <div class="bar"><span>Bu sayfada kartı olan işçi kayıtları</span><i tabindex="0" id="isigBar" class="sm" data-v="" style="width:2%"></i></div>
+  <p style="font-size:13px;color:#8c867b;margin:0">Kaynaklar: <a href="https://bianet.org/haber/2023te-en-az-1932-isci-is-cinayetlerinde-hayatini-kaybetti-290622" target="_blank" rel="noopener" style="color:#c9c3b8">bianet, İSİG 2023 raporu</a> · <a href="https://www.cumhuriyet.com.tr/haberleri/isci-sagligi-ve-is-guvenligi-meclisi" target="_blank" rel="noopener" style="color:#c9c3b8">Cumhuriyet, İSİG 2024</a> · <a href="https://bianet.org/haber/2025te-en-az-2-bin-105-isci-calisirken-oldu-315432" target="_blank" rel="noopener" style="color:#c9c3b8">bianet, İSİG 2025</a> · <a href="https://tr.euronews.com/2026/11/10/turkiyede-isci-olumleri-bu-yil-en-az-1947-2016dan-bu-yana-21956-isci-oldu" target="_blank" rel="noopener" style="color:#c9c3b8">Euronews, İSİG 2026</a></p>
+ </div>
+</div></section>
 <style>.subat{background:#0d0f12;border-top:1px solid #24272d}.sbtn{background:var(--red);color:#fff;border:0;border-radius:6px;padding:10px 18px;font:600 16px 'Source Sans 3',sans-serif;cursor:pointer}.sbtn:hover{filter:brightness(1.1)}.subat b{color:#fff}.bar i.sm::after{inset-inline-end:auto;inset-inline-start:calc(100% + 8px)}</style>
 
 <style>
@@ -188,6 +205,7 @@ dialog::backdrop{background:#000b}
 
 <script>
 {
+const WK=['is','maden','mesem','cocuk'];
 const CAT={maden:'Maden',yangin:'Yangın',ulasim:'Ulaşım',bina:'Bina ve deprem',yurt:'Yurt / KYK',mesem:'MESEM',cocuk:'Çocuk işçi / stajyer',is:'İş cinayeti',altyapi:'Altyapı',diger:'Diğer'};
 const K=[
 {id:'soma',c:'maden',t:'Soma maden faciası',d:'2014-05-13',dt:'13 Mayıs 2014',y:'Soma, Manisa',o:301,
@@ -972,10 +990,10 @@ function photo(e,big){
  return `<div class="ph">${tag}${inner}<i class="flame"></i></div>`;
 }
 let cat='all';
-$('#chips').innerHTML=[['all','Tümü'],['subat','6 Şubat 2023'],['kiz','Kız çocukları'],...Object.entries(CAT)].map(([k,v])=>`<button data-c="${k}" aria-pressed="${k==='all'}">${v}</button>`).join('');
+$('#chips').innerHTML=[['all','Tümü'],['subat','6 Şubat 2023'],['isci','Tüm işçiler'],['kiz','Kız çocukları'],...Object.entries(CAT)].map(([k,v])=>`<button data-c="${k}" aria-pressed="${k==='all'}">${v}</button>`).join('');
 function render(){
  const q=$('#q').value.trim().toLocaleLowerCase('tr'),s=$('#sort').value;
- let L=K.filter(e=>(cat==='all'||e.c===cat||(cat==='subat'&&e.d==='2023-02-06')||(cat==='kiz'&&e.kz))&&(!q||[e.t,e.y,e.ne,(e.p||[]).join(' ')].join(' ').toLocaleLowerCase('tr').includes(q)));
+ let L=K.filter(e=>(cat==='all'||e.c===cat||(cat==='subat'&&e.d==='2023-02-06')||(cat==='kiz'&&e.kz)||(cat==='isci'&&WK.includes(e.c)))&&(!q||[e.t,e.y,e.ne,(e.p||[]).join(' ')].join(' ').toLocaleLowerCase('tr').includes(q)));
  L.sort((a,b)=>s==='old'?a.d.localeCompare(b.d):s==='olu'?b.o-a.o:b.d.localeCompare(a.d));
  $('#grid').innerHTML=L.map(e=>`<button class="card" data-id="${e.id}">${photo(e)}<div class="cb"><h3>${e.t}</h3><div class="meta">${e.dt} · ${e.y}${e.a?` · ${e.a} yaşında`:''}</div><div class="meta">${indiv(e)?'':e.o+' kişi hayatını kaybetti'}</div><div class="dv"><b>Dava:</b> ${e.dv.split(/(?<!\d)\. /)[0].replace(/\.$/,'')}.</div></div></button>`).join('');
  $('#empty').hidden=L.length>0;
@@ -1002,24 +1020,26 @@ $('#grid').addEventListener('click',ev=>{const c=ev.target.closest('.card');if(c
 $('#chips').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;cat=b.dataset.c;for(const x of $('#chips').children)x.setAttribute('aria-pressed',x===b);render()});
 $('#q').addEventListener('input',render);$('#sort').addEventListener('change',render);
 
-const SUBAT=53537,tot=K.filter(e=>e.d!=='2023-02-06').reduce((s,e)=>s+e.o,0)+SUBAT;
+const SUBAT=53537,ISIG=38427,OV=K.filter(e=>e.d!=='2023-02-06'&&WK.includes(e.c)).reduce((s,e)=>s+e.o,0),tot=K.filter(e=>e.d!=='2023-02-06').reduce((s,e)=>s+e.o,0)+SUBAT+ISIG-OV;
 $('#nCan').textContent=tot.toLocaleString('tr');$('#nOlay').textContent=K.length;
 $('#nYil').textContent=(Math.max(...K.map(e=>yr(e.d)))-Math.min(...K.map(e=>yr(e.d)))+1);
 const W=$('#wall'),order=[...K].sort((a,b)=>a.d.localeCompare(b.d));
-let bk=0;W.innerHTML=order.map(e=>e.d==='2023-02-06'?(bk++?'':`<s class="blk" data-id="subat"><b>${SUBAT.toLocaleString('tr')}</b><em>6 Şubat 2023 depremleri</em></s>`):`<s data-id="${e.id}"></s>`.repeat(e.o)).join('');
+let bk=0;W.innerHTML=order.map(e=>e.d==='2023-02-06'?(bk++?'':`<s class="blk" data-id="subat"><b>${SUBAT.toLocaleString('tr')}</b><em>6 Şubat 2023 depremleri</em></s>`):`<s data-id="${e.id}"></s>`.repeat(e.o)).join('')+`<s class="blk" data-id="isig" style="grid-row:span ${Math.round(14*(ISIG-OV)/SUBAT)}"><b>${(ISIG-OV).toLocaleString('tr')}</b><em>Diğer iş cinayetleri (İSİG)</em></s>`;
 const R=$('#readout'),def=R.innerHTML;
 function hi(id){W.classList.toggle('on',!!id);for(const s of W.children)s.classList.toggle('h',s.dataset.id===id);
+ if(id==='isig'){R.innerHTML=`<b>İş cinayetleri</b> · 2002'den bu yana İSİG'in kaydettiği en az ${ISIG.toLocaleString('tr')} işçi; kartı olan ${OV.toLocaleString('tr')} kişi ayrıca nokta olarak gösteriliyor.`;return}
  if(id==='subat'){R.innerHTML=`<b>6 Şubat 2023 depremleri</b> · 11 il · ${SUBAT.toLocaleString('tr')} can (İçişleri Bakanlığı). Tıklayın, bina kartlarını görün.`;return}
  const e=K.find(x=>x.id===id);R.innerHTML=e?`<b>${e.t}</b> · ${e.dt} · ${e.o} ${indiv(e)?'can':'can'}`:def}
 W.addEventListener('mouseover',ev=>{const s=ev.target.closest('s');if(s)hi(s.dataset.id)});
 W.addEventListener('mouseleave',()=>hi(null));
-W.addEventListener('click',ev=>{const s=ev.target.closest('s');if(!s)return;if(s.dataset.id==='subat')$('#subatGo').click();else open(s.dataset.id)});
+W.addEventListener('click',ev=>{const s=ev.target.closest('s');if(!s)return;if(s.dataset.id==='subat')$('#subatGo').click();else if(s.dataset.id==='isig')$('#isig').scrollIntoView({behavior:'smooth'});else open(s.dataset.id)});
 
 render();
 const fromHash=()=>{const h=location.hash;if(h.startsWith('#k-'))open(h.slice(3))};
 addEventListener('hashchange',fromHash);fromHash();
 $('#nMesem').textContent=K.filter(e=>e.c==='mesem'&&e.o===1).length;
 {const L=K.filter(e=>e.d==='2023-02-06'),n=L.reduce((a,e)=>a+e.o,0),f=x=>x.toLocaleString('tr-TR');const b=$('#subatBar');b.dataset.v=f(n)+' kişi';b.style.width=Math.max(2,n/53537*100).toFixed(1)+'%';$('#subatNote').textContent=`Bu sayfadaki ${L.length} kayıtta ${f(n)} kişi var; 53.537 can içindeki payı yaklaşık %${(n/53537*100).toFixed(0)}. Yıkılan diğer binaların hikâyeleri henüz burada değil.`;
+{const b=$('#isigBar');b.dataset.v=OV.toLocaleString('tr')+' kişi';b.style.width=Math.max(1,OV/32478*100).toFixed(1)+'%';$('#isigGo').onclick=()=>{$('#chips button[data-c=isci]').click();$('#kayitlar').scrollIntoView({behavior:'smooth'})}}
 $('#subatGo').onclick=()=>{const c=$('#chips button[data-c=subat]');c.click();$('#kayitlar').scrollIntoView({behavior:'smooth'})}}
 
 }
