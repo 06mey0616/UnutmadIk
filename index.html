@@ -1,0 +1,890 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Unutmadık</title>
+<meta name="description" content="Türkiye'de 2002'den bu yana ihmal yüzünden hayatını kaybedenleri anan bir hafıza sitesi: ne oldu, ne yapılmadı, dava ne durumda.">
+<meta property="og:title" content="Unutmadık">
+<meta property="og:description" content="Türkiye'de 2002'den bu yana ihmal yüzünden hayatını kaybedenleri anan bir hafıza sitesi: ne oldu, ne yapılmadı, dava ne durumda.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0f1114">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='5' fill='%23ebe8e3'/%3E%3C/svg%3E">
+<meta name="claude:search" content="Türkiye'de 2002'den bu yana ihmal yüzünden hayatını kaybedenleri anan bir hafıza sitesi. Her olay için ne olduğu, hangi ihmallerin konuşulduğu, alınabilecek önlemler, dava süreci ve kaynaklar tek kartta toplanıyor. Karanlık bir anma duvarı, her can için bir ışık noktası, kategori filtreleri ve arama içerir.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f6f6f4,#0f1114);--card:light-dark(#fff,#171a1f);--ink:light-dark(#16181c,#ebe8e3);--mut:light-dark(#5b5f66,#a3a6ad);--line:light-dark(#dedcd7,#2a2e35);--red:#c8102e;--night:#0c0e11;--glow:#f1e7d6}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Spectral,Georgia,serif;font-weight:600;line-height:1.08;margin:0}
+a{color:inherit}.w{max-width:1240px;margin:0 auto;padding:0 20px}
+.scroll{overflow-x:auto}html{scroll-padding-top:72px}
+button,input,select{font:inherit}:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--night);color:var(--glow);border-bottom:1px solid #22262d}
+header .w{display:flex;align-items:center;gap:20px;height:60px}
+.logo{font-family:Spectral,serif;font-size:21px;font-weight:600;text-decoration:none;display:flex;gap:10px;align-items:center}
+.logo i{width:10px;height:10px;border-radius:50%;background:var(--glow);box-shadow:0 0 12px 3px #f6d9a8aa}
+header nav{margin-inline-start:auto;display:flex;gap:18px;font-size:15px}
+header nav a{text-decoration:none;opacity:.8}header nav a:hover{opacity:1}
+</style>
+<header><div class="w"><a class="logo" href="#"><i></i>Unutmadık</a><nav><a href="#kayitlar">Kayıtlar</a><a href="#mesem">MESEM</a><a href="#subat">6 Şubat</a><a href="#hakkinda">Hakkında</a></nav></div></header>
+
+<style>
+.hero{background:var(--night);color:var(--glow);padding:48px 0 40px}
+.hero .w{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;align-items:center}
+.hero h1{font-size:clamp(36px,5.4vw,56px)}
+.hero p{color:#c9c3b8;max-width:36em}
+.big{display:flex;gap:28px;margin-top:22px;flex-wrap:wrap}
+.big b{display:block;font:600 40px/1 Spectral,serif;color:#fff}
+.big span{font-size:14px;color:#a8a296}
+#wall{display:grid;grid-template-columns:repeat(auto-fill,6px);grid-auto-rows:6px;grid-auto-flow:row dense;gap:2px;align-content:start;justify-content:start;min-height:260px}
+#wall s{width:6px;height:6px;border-radius:50%;background:#e9dcc4;opacity:.55;text-decoration:none;cursor:pointer;transition:opacity .2s,background .2s}
+#wall s.blk{grid-column:1/-1;grid-row:span 14;width:auto;height:auto;border-radius:0;opacity:1;background:radial-gradient(circle at 3px 3px,rgba(233,220,196,.55) 2.7px,transparent 3.1px) 0 0/8px 8px;display:flex;flex-direction:column;justify-content:center;align-items:center;color:#f3ead9;margin:0;box-shadow:none}#wall s.blk b{font:600 40px Spectral,serif;line-height:1;text-shadow:0 0 14px #0d0f12,0 0 4px #0d0f12;background:#0d0f12cc;padding:4px 14px 2px;border-radius:4px}#wall s.blk em{font:600 13px 'Source Sans 3',sans-serif;font-style:normal;letter-spacing:.06em;text-transform:uppercase;margin-top:4px;background:#0d0f12cc;padding:2px 10px;border-radius:4px}#wall.on s.blk:not(.h){opacity:.25}#wall.on s.blk.h{background:radial-gradient(circle at 3px 3px,#fff 2.7px,transparent 3.1px) 0 0/8px 8px;box-shadow:none}
+#wall.on s{opacity:.16}#wall.on s.h{opacity:1;background:#fff;box-shadow:0 0 6px #f6d9a8}
+.fn{font-size:13px;color:#a8a296;margin-top:10px;max-width:46ch}
+#readout{min-height:26px;font-size:15px;color:#d8cfbf;margin-top:12px}
+#readout b{color:#fff}
+@media(max-width:860px){.hero .w{grid-template-columns:minmax(0,1fr)}#wall s{width:6px;height:6px}}
+</style>
+<section class="hero"><div class="w">
+ <div>
+  <h1>Kader değildi.<br>Önlenebilirdi.</h1>
+  <p>Bu sayfa, 2002'den bu yana Türkiye'de ihmal, denetimsizlik ve alınmayan önlemler yüzünden hayatını kaybedenleri unutturmamak için var. Madenlerde, yurtlarda, otellerde, raylarda, şantiyelerde. Her kayıtta ne olduğu, neyin yapılmadığı, davanın ne durumda olduğu ve kaynaklar yer alıyor.</p>
+  <div class="big"><div><b id="nCan">–</b><span>can, 6 Şubat'ın resmi sayısı dahil</span></div><div><b id="nOlay">–</b><span>kayıt</span></div><div><b id="nYil">–</b><span>yıla yayılıyor</span></div></div>
+  <p class="fn">6 Şubat depremleri için İçişleri Bakanlığı'nın açıkladığı 53.537 kişi sayıldı; o geceye ait bina kartlarındaki canlar bu sayının içinde olduğu için ikinci kez eklenmedi. Yandaki duvarda diğer olaylar nokta nokta, 6 Şubat ise tek blok olarak gösteriliyor.</p>
+ </div>
+ <div><div id="wall" role="img" aria-label="Her nokta bir can"></div><div id="readout">Her nokta bir can. Üzerine gelin ya da dokunun.</div></div>
+</div></section>
+
+<style>
+.tools{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.tools .w{display:flex;gap:10px;align-items:center;padding-block:12px;flex-wrap:wrap}
+.chips{display:flex;gap:6px;flex-wrap:nowrap}
+.chips button{flex:none;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 14px;min-height:40px;cursor:pointer;font-size:15px}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tools input{flex:1 1 200px;min-height:44px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:0 14px;font-size:16px}
+.tools select{min-height:44px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:0 10px}
+@media(max-width:900px){.tools{position:static}}
+</style>
+<div class="tools" id="kayitlar"><div class="w">
+ <div class="chips scroll" id="chips"></div>
+ <input id="q" type="search" placeholder="İsim, yer ya da olay ara" aria-label="Ara">
+ <select id="sort" aria-label="Sırala"><option value="new">En yeni</option><option value="old">En eski</option><option value="olu">Can kaybı</option></select>
+</div></div>
+
+<style>
+.list{padding:28px 0 60px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;cursor:pointer;display:flex;flex-direction:column;text-align:start;padding:0;color:var(--ink)}
+.card:hover{border-color:var(--mut)}
+.ph{aspect-ratio:4/3;background:#14171c;color:var(--glow);display:grid;place-items:center;position:relative;overflow:hidden}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 22%;filter:grayscale(1) contrast(1.05)}
+.ph.fit img{object-fit:contain}
+.ph.mo{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;place-items:stretch}.ph.mo{grid-auto-rows:minmax(0,1fr)}.ph.mo img{position:static;height:100%}
+.ph .tag{z-index:1}.ph .flame{z-index:1}
+.ph .n{font:600 56px/1 Spectral,serif}.ph .n small{display:block;font:400 14px "Source Sans 3",sans-serif;text-align:center;color:#a8a296;margin-top:6px}
+.ph .ini{width:96px;height:96px;border-radius:50%;border:1px solid #3a3f48;display:grid;place-items:center;font:600 34px Spectral,serif}
+.ph .tag{position:absolute;inset-inline-start:12px;top:12px;font-size:13px;background:#0008;padding:3px 9px;border-radius:999px;color:#eee}
+.ph .flame{position:absolute;inset-inline-end:14px;bottom:12px;width:8px;height:8px;border-radius:50%;background:var(--glow);box-shadow:0 0 10px 3px #f6d9a899}
+.cb{padding:14px 16px 16px;display:flex;flex-direction:column;gap:4px;flex:1}
+.cb h3{font-size:22px}
+.meta{font-size:14px;color:var(--mut)}
+.dv{margin-top:auto;padding-top:10px;font-size:14px;border-top:1px solid var(--line)}
+.dv b{color:var(--red)}
+.empty{color:var(--mut);padding:40px 0}
+</style>
+<section class="list"><div class="w"><div class="grid" id="grid"></div><p class="empty" id="empty" hidden>Bu aramayla eşleşen kayıt yok.</p></div></section>
+
+<style>
+.mesem{background:#13161b;color:var(--glow);padding:56px 0}
+.mesem .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
+.mesem h2{font-size:clamp(30px,4vw,44px)}
+.mesem p{color:#c9c3b8}
+.bars{display:grid;gap:14px;margin-top:8px}
+.bar span{display:block;font-size:15px;color:#d8cfbf;margin-bottom:4px}
+.bar i{display:block;height:26px;background:#e9dcc4;border-radius:3px}
+.bar i.r{background:var(--red)}
+.bar i{position:relative;cursor:default;outline-offset:3px}.bar i::after{content:attr(data-v);position:absolute;inset-inline-end:6px;top:50%;transform:translateY(-50%);background:#fff;color:#111;font:600 15px 'Source Sans 3',sans-serif;padding:4px 10px;border-radius:6px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .15s}.bar i:hover::after,.bar i:focus::after{opacity:1}.bar i:hover{filter:brightness(1.15)}
+.bar em{font:600 22px Spectral,serif;font-style:normal;color:#fff;margin-inline-start:8px}
+@media(max-width:860px){.mesem .w{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="mesem" id="mesem"><div class="w">
+ <div>
+  <h2>14 yaşında işe gönderilen çocuklar</h2>
+  <p>Mesleki Eğitim Merkezi (MESEM) programında çocuklar haftanın dört günü işyerinde, bir günü okulda. Çırak, asgari ücretin üçte biri kadar ücret alıyor. Ölen çocukların çoğu şantiyelerde yüksekten düştü ya da bir makineye sıkıştı. Bakanlığın açıkladığı rakamlar bile yıldan yıla büyüdü.</p>
+  <p>Aşağıdaki kayıtlarda, Eylül 2023'ten bu yana MESEM kapsamında çalışırken ölen ve adı haberlere yansıyan <b id="nMesem">–</b> çocuk tek tek yer alıyor. Çoğunun adını kamuoyuna duyuran İSİG Meclisi oldu. Filtreden “MESEM” seçin; MESEM dışında çalışırken ya da staj yaparken ölen çocuklar “Çocuk işçi / stajyer” altında.</p>
+ </div>
+ <div class="bars">
+  <div class="bar"><span>MEB, Haziran 2026: 2016'dan bu yana ölen öğrenci</span><i tabindex="0" data-v="13 öğrenci" style="width:35%"></i></div>
+  <div class="bar"><span>İSİG Meclisi, 2026: tespit ettiği en az ölüm</span><i tabindex="0" data-v="21 öğrenci" style="width:57%"></i></div>
+  <div class="bar"><span>MEB, Eylül 2026: yalnızca 2025 ve 2026'da ölen öğrenci</span><i class="r" tabindex="0" data-v="37 öğrenci" style="width:100%"></i></div>
+  <p style="font-size:14px;color:#a8a296;margin:4px 0 0">Sırasıyla 13, 21 ve 37 ölüm. Aynı dönemde kaydedilen iş kazası sayısı 9.950.</p>
+ </div>
+</div></section>
+<section class="mesem subat" id="subat"><div class="w">
+ <div>
+  <h2>6 Şubat 2023: 04.17</h2>
+  <p>Kahramanmaraş merkezli 7,7 ve 7,6 büyüklüğündeki iki deprem 11 ili ve yaklaşık 14 milyon kişiyi etkiledi. İçişleri Bakanlığı'nın Şubat 2024'te açıkladığı resmi bilançoya göre <b>53.537 kişi</b> hayatını kaybetti, 107.213 kişi yaralandı, 38.901 bina yıkıldı.</p>
+  <p>TÜİK ise ölüm istatistiklerinde yalnızca Türk vatandaşlarını sayıyor: 45.784 kişi. Aradaki fark büyük ölçüde yabancı uyruklulardan, çoğunlukla Suriyelilerden kaynaklanıyor. Suriye'de ölenler bu sayılara dahil değil.</p>
+  <p>Can kayıplarının büyük bölümü yıkılan binalarda yaşandı. Bu sayfadaki kayıtlar, mahkemelerin kusur tespit ettiği ya da dava açılan binalardan yalnızca bir kısmı.</p>
+  <p><button class="sbtn" id="subatGo">6 Şubat kayıtlarını göster</button></p>
+ </div>
+ <div class="bars">
+  <div class="bar"><span>İçişleri Bakanlığı: hayatını kaybeden</span><i class="r" tabindex="0" data-v="53.537 kişi" style="width:100%"></i></div>
+  <div class="bar"><span>TÜİK: hayatını kaybeden Türk vatandaşı</span><i tabindex="0" data-v="45.784 kişi" style="width:85.5%"></i></div>
+  <div class="bar"><span>Bu sayfada kartı olan binalardaki can kaybı</span><i tabindex="0" id="subatBar" class="sm" data-v="" style="width:5%"></i></div>
+  <p style="font-size:14px;color:#a8a296;margin:4px 0 0" id="subatNote">Sayıların üzerine gelince değerleri görebilirsiniz.</p>
+  <p style="font-size:13px;color:#8c867b;margin:0">Kaynaklar: <a href="https://medyascope.tv/2024/02/02/ali-yerlikaya-depremlerde-53-bin-537-canimizi-yitirdik-38-bin-901-bina-yikildi-691-bin-afetzede-konteynerde-kaliyor/" target="_blank" rel="noopener" style="color:#c9c3b8">Medyascope, İçişleri Bakanlığı açıklaması</a> · <a href="https://medyascope.tv/2024/06/14/tuik-6-subat-depremlerindeki-can-kaybini-ali-yerlikayadan-7-bin-753-daha-az-acikladi-olum-istatistiklerinde-turk-vatandasi-farki/" target="_blank" rel="noopener" style="color:#c9c3b8">Medyascope, TÜİK</a></p>
+ </div>
+</div></section>
+<style>.subat{background:#0d0f12;border-top:1px solid #24272d}.sbtn{background:var(--red);color:#fff;border:0;border-radius:6px;padding:10px 18px;font:600 16px 'Source Sans 3',sans-serif;cursor:pointer}.sbtn:hover{filter:brightness(1.1)}.subat b{color:#fff}.bar i.sm::after{inset-inline-end:auto;inset-inline-start:calc(100% + 8px)}</style>
+
+<style>
+.about{padding:56px 0 30px}
+.about .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
+.about h2{font-size:34px;margin-bottom:12px}
+.about p,.about li{color:var(--mut)}
+footer{border-top:1px solid var(--line);padding:24px 0 40px;font-size:14px;color:var(--mut)}
+@media(max-width:860px){.about .w{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="about" id="hakkinda"><div class="w">
+ <div><h2>Bu sayfa nasıl hazırlandı</h2>
+ <p>Her kayıt haber ajansları, gazeteler ve mahkeme kararlarının basına yansıyan hâline dayanıyor; kaynaklar her kaydın altında. Dava durumları <b>14 Aralık 2026</b> itibarıyla bulunabilen en son bilgidir. Birçok dava sürüyor, sonuçlar değişebilir.</p>
+ <p>“İhmal” başlığı altında, yargı kararlarında, bilirkişi raporlarında ya da iddianamelerde geçen tespitler ve iddialar yer alıyor. Kesinleşmemiş olanlar öyle belirtildi.</p></div>
+ <div><h2>Fotoğraflar ve eksikler</h2>
+ <p>Fotoğraflar, basında ve ailelerin paylaşımlarında yer alan görüntülerden seçildi. Fotoğrafı henüz olmayan kişiler için yer ayrıldı. Olay fotoğrafları haber kaynaklarından alındı. Bir aile fotoğrafın kaldırılmasını isterse kaldırılır.</p>
+ <ul><li>Liste eksik: binlerce iş cinayeti ve adı duyulmamış ölüm var.</li><li>Bir düzeltme ya da eklenmesi gereken bir isim varsa sayfa sahibine iletin.</li></ul></div>
+</div></section>
+<footer><div class="w">Unutmadık · Bir anma ve hafıza sayfası · Son güncelleme 14 Aralık 2026</div></footer>
+
+<style>
+dialog{border:0;padding:0;width:min(880px,100vw - 24px);max-height:calc(100vh - 24px);border-radius:16px;background:var(--card);color:var(--ink)}
+dialog::backdrop{background:#000b}
+.dh{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);background:var(--night);color:var(--glow)}
+.dh .ph{aspect-ratio:auto;min-height:220px}
+.dh .t{padding:22px 24px}
+.dh h2{font-size:clamp(26px,4vw,38px);color:#fff}
+.dh .meta{color:#b8b1a5;margin-top:8px}
+.x{position:absolute;inset-inline-end:10px;top:10px;width:44px;height:44px;border-radius:50%;border:0;background:#ffffff22;color:#fff;font-size:22px;cursor:pointer}
+.db{padding:22px 24px 28px;display:grid;gap:18px}
+.db h3{font-size:20px;margin-bottom:4px}
+.db ul{margin:0;padding-inline-start:20px}
+.db p{margin:0}
+.ppl{display:flex;flex-wrap:wrap;gap:8px}.ppl span{border:1px solid var(--line);border-radius:999px;padding:4px 12px 4px 4px;font-size:15px;display:flex;align-items:center;gap:8px}.ppl img{width:40px;height:40px;border-radius:50%;object-fit:cover;object-position:50% 20%;filter:grayscale(1)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:12px}.gal figure{margin:0}.gal.ev{grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr))}.gal.ev img{aspect-ratio:auto;max-height:340px;object-position:50% 50%}.ph.mo.ev{grid-template-columns:repeat(auto-fit,minmax(0,1fr))}.gal img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 22%;border-radius:10px;filter:grayscale(1);display:block}.gal figcaption{font-size:15px;margin-top:6px;font-weight:600}
+.src a{display:block;font-size:15px;color:var(--mut);overflow-wrap:anywhere}
+.case{border-inline-start:4px solid var(--red);padding-inline-start:14px}
+@media(max-width:620px){.dh{grid-template-columns:minmax(0,1fr)}.dh .ph{min-height:160px}}
+</style>
+<dialog id="dlg"><div style="position:relative"><button class="x" id="x" aria-label="Kapat">×</button><div id="dc"></div></div></dialog>
+
+<script>
+{
+const CAT={maden:'Maden',yangin:'Yangın',ulasim:'Ulaşım',bina:'Bina ve deprem',yurt:'Yurt / KYK',mesem:'MESEM',cocuk:'Çocuk işçi / stajyer',is:'İş cinayeti',altyapi:'Altyapı',diger:'Diğer'};
+const K=[
+{id:'soma',c:'maden',t:'Soma maden faciası',d:'2014-05-13',dt:'13 Mayıs 2014',y:'Soma, Manisa',o:301,
+ne:'Soma Kömür İşletmeleri A.Ş.\'nin işlettiği Eynez ocağında çıkan yangın ve zehirli gaz 301 madencinin ölümüne yol açtı; 162 kişi yaralandı, 486 kişi kurtarıldı. Türkiye tarihinin en ölümcül iş kazası olarak kayıtlara geçti.',
+ih:['Yargıtay\'ın bozma kararında Maden İşleri Genel Müdürlüğü, Çalışma Bakanlığı ve TKİ\'ye bağlı görevlilerin ocaktaki ciddi eksikliklerle ilgili sorumluluğuna işaret edildi.','Yargıtay 12. Ceza Dairesi 2020\'de, maden sahibi dahil 4 sanığın “olası kastla” 301 kez öldürmeden ceza alması gerektiğine hükmetti.'],
+on:['Gerçek zamanlı gaz ve yangın algılama, erken uyarı','Yer altında sığınma (yaşam) odaları ve işaretli kaçış yolları','Üretim baskısını sınırlayan, bağımsız ve habersiz denetim'],
+dv:'2018\'de Akhisar\'da karar çıktı. Yargıtay 2020\'de cezaları az bulup bozdu; ancak dairedeki 5 üyeden 3\'ü değiştikten sonra daire kendi kararını kaldırdı. Yeniden yargılamada 2021\'de maden sahibi Can Gürkan\'a 20 yıl verildi. Kamu görevlilerinin yargılandığı davada Nisan 2025\'te 10 sanık beraat etti, 18 sanığa 5–6 ay ceza verildi; istinaf mahkemesi bu dosyayı zamanaşımıyla düşürdü.',
+de:'2014\'teki Soma ve Ermenek faciaları sonrasında Maden Kanunu\'nda işçi güvenliğine yönelik değişiklikler yapıldı. Aileler 12 yıl sonra hâlâ adalet beklediklerini söylüyor.',
+k:[['Medyascope: Soma\'nın 12 yılı','https://medyascope.tv/2026/05/13/soma-maden-faciasinin-12-yili-aileler-hala-adalet-bekliyor/'],['Sözcü: Yargıtay\'da heyet değişti','https://www.sozcu.com.tr/son-dakika-soma-davasinda-yargitay-depremi-yargitaya-burokratlar-atandi-patron-kurtarildi-wp6230918'],['soL: Kamu görevlileri davası zamanaşımıyla düştü','https://haber.sol.org.tr/haber/soma-katliami-kamu-gorevlilerinin-yargilandigi-dava-zamanasimiyla-dusuruldu-407757']]},
+{id:'ermenek',c:'maden',t:'Ermenek maden faciası',d:'2014-10-28',dt:'28 Ekim 2014',y:'Ermenek, Karaman',o:18,
+ne:'Pamuklu Köyü\'ndeki linyit ocağını, öğle molası sırasında eski ocakta birikmiş su bastı. 34 işçiden 18\'i mahsur kaldı; kurtarma çalışmaları 38 gün sürdü, hiçbiri sağ çıkarılamadı.',
+ih:['Gerekçeli karara göre eski maden haritaları dikkate alınmadı.','Kontrol sondajı yetersizdi.','Ocakta alarm tertibatı yoktu.'],
+on:['Eski ocakların ve su birikintilerinin güncel haritalanması','Zorunlu ilerleme sondajları','Tüm işçileri uyaran alarm ve tahliye sistemi'],
+dv:'Temmuz 2016\'da ocak sahibi Saffet Uyar ve teknik nezaretçi Ali Kurt\'a ayrı ayrı 13 yıl 9 ay hapis verildi. Enerji Bakanlığı\'na bağlı kamu görevlileri hakkında “görevi kötüye kullanma” davası açıldı. Ailelerin açtığı tazminat davalarında bakanlıkların denetim kusuru gündeme geldi.',
+de:'Facianın ardından bölgedeki 10 ocak kapatıldı.',
+k:[['TRT Haber: Ermenek davasında karar','https://www.trthaber.com/haber/turkiye/ermenekteki-maden-faciasi-davasinda-karar-261954.html'],['Karar: Gerekçeli karar, ihmaller','https://www.karar.com/ermenekte-18-iscinin-hayatini-kaybettigi-maden-kazasindan-ihmal-cikti-230921']]},
+{id:'amasra',c:'maden',t:'Amasra maden faciası',d:'2022-10-14',dt:'14 Ekim 2022',y:'Amasra, Bartın',o:43,
+ne:'Türkiye Taşkömürü Kurumu\'na (TTK) bağlı Amasra Müessesesi\'ndeki ocakta meydana gelen patlamada 43 madenci hayatını kaybetti.',
+ih:['Patlama günü sistemde 85 kez ikaz, 5 kez alarm seviyesi görüldüğü ortaya çıktı.','Bilirkişi ön raporu en temel eksikliğin havalandırma olduğunu belirtti.','Yöneticilerin ifadesine göre ocakta tüm işçileri aynı anda uyaracak bir sistem yoktu.','Bakan yardımcısı, eksikliğin patlamadan üç gün önce tespit edildiğini açıkladı.'],
+on:['Alarm verdiğinde üretimi otomatik durduran gaz izleme','Yeterli havalandırma ve metan drenajı','Tüm ocağa ulaşan uyarı sistemi'],
+dv:'24 Mart 2025\'te Bartın 1. Ağır Ceza Mahkemesi 20 sanığa 17 yıla kadar hapis verdi, 3 sanık beraat etti. Ceza “olası kast” yerine “bilinçli taksir”den verildi; aileler tepki gösterdi. Sakarya Bölge Adliye Mahkemesi Mart 2026\'da üst düzey sanıkların cezalarını onadı.',
+de:'Davada tanık olarak dinlenen başmühendis Nisan 2025\'te ölü bulundu.',
+k:[['NTV: Amasra davasında karar','https://www.ntv.com.tr/turkiye/amasra-maden-faciasi-davasinda-karar,PbsWa6V78k2TXu7zfxKDlg'],['Medyascope: İstinaf cezaları onadı','https://medyascope.tv/2026/03/16/amasrada-43-madencinin-olumu-davasinda-hapis-cezalari-onandi/'],['Diken: Mütalaa ve ihmaller','https://www.diken.com.tr/?p=1509109']]},
+{id:'pamukova',c:'ulasim',t:'Pamukova tren faciası',d:'2004-07-22',dt:'22 Temmuz 2004',y:'Pamukova, Sakarya',o:41,
+ne:'İstanbul Haydarpaşa\'dan Ankara\'ya giden “hızlandırılmış tren”, Mekece Köyü yakınlarında virajda raydan çıkıp devrildi. 41 kişi öldü, 89 kişi yaralandı.',
+ih:['Bilirkişi raporuna göre 80 km/s ile girilmesi gereken virajda trenin hızı yaklaşık 130 km/s idi.','Altyapı hazır olmadan sürat artırıldığı eleştirisi yapıldı.','Dönemin TCDD Genel Müdürü hakkında soruşturma izni verilmedi.'],
+on:['Hız sınırlarını otomatik uygulayan tren koruma sistemi','Hat altyapısına uygun sefer planlaması','Yöneticilerin de yargılanabilmesi'],
+dv:'Yalnızca iki makinist ve tren şefi yargılandı. Dava, eski yasadaki 7,5 yıllık zamanaşımı süresi dolduğu için düştü. Anayasa Mahkemesi 2022\'de yaşam hakkının usul boyutunun ihlal edildiğine ve yargılamanın sürüncemede kaldığına hükmederek tazminata karar verdi.',
+de:'Sorumlu yöneticiler hiçbir zaman yargılanmadı.',
+k:[['Bianet: Dava zamanaşımından düştü','https://bianet.org/haber/tren-hizli-adalet-yavas-135988'],['Medyascope: AYM\'den ihlal kararı','https://medyascope.tv/2022/01/05/pamukova-tren-kazasiyla-ilgili-aymden-18-yil-sonra-ihlal-karari-eski-tcdd-genel-muduru-ve-akp-milletvekili-suleyman-karamanin-dosyasi-sir-oldu/']]},
+{id:'corlu',c:'ulasim',t:'Çorlu tren faciası',d:'2018-07-08',dt:'8 Temmuz 2018',y:'Sarılar Köyü, Çorlu, Tekirdağ',o:25,
+ne:'Uzunköprü–Halkalı seferini yapan yolcu treni Sarılar Köyü yakınlarında raydan çıktı. Yedisi çocuk 25 kişi öldü, 328 kişi yaralandı.',
+ih:['Yağışla rayların altındaki dolgunun boşaldığı ve hattın bakım-kontrolünün yetersiz olduğu bilirkişi raporlarına yansıdı.','Mahkeme, TCDD bölge yöneticileri dahil sanıkları kusurlu buldu.'],
+on:['Menfez ve dolguların düzenli denetimi','Yağış sonrası hat kontrolü yapılmadan sefer izni verilmemesi','Yeterli yol bakım personeli'],
+dv:'Altı yıl süren yargılama sonunda 25 Nisan 2024\'te 13 sanıktan 9\'una 8 yıl 4 ay ile 17 yıl 6 ay arasında hapis verildi, 4 sanık beraat etti. Dönemin TCDD 1. Bölge Müdürü Nihat Aslan 15 yıl aldı; 4 sanık tutuklandı.',
+de:'Davaya sonradan, bilirkişi raporu üzerine 9 üst düzey görevli daha eklendi.',
+k:[['Bianet: Çorlu\'da karar','https://bianet.org/haber/corlu-tren-katliami-nda-karar-cikti-dort-saniga-beraat-294630'],['Medyascope: Karar çıktı','https://medyascope.tv/2024/04/25/corlu-tren-kazasi-davasinda-karar-cikti/']]},
+{id:'marsandiz',c:'ulasim',t:'Ankara YHT kazası',d:'2018-12-13',dt:'13 Aralık 2018',y:'Marşandiz, Yenimahalle, Ankara',o:9,
+ne:'Ankara–Konya seferini yapan Yüksek Hızlı Tren, gardan çıktıktan dört dakika sonra Marşandiz İstasyonu\'nda, aynı hatta yol kontrolü yapan kılavuz trenle çarpıştı. Üçü makinist 9 kişi öldü, 107 kişi yaralandı.',
+ih:['TCDD Teftiş Kurulu raporuna göre görevli makası tanzim etmeyi unuttu ve YHT kılavuz trenin bulunduğu hatta yönlendirildi.','Davada TCDD yöneticilerine risk analizi soruldu.'],
+on:['Makas ve hat durumunu insan hatasına bırakmayan elektronik sinyalizasyon','Hat sinyalizasyonu tamamlanmadan seferlerin başlatılmaması'],
+dv:'10 sanık “taksirle birden fazla kişinin ölümüne neden olma”dan yargılanıyor. Aralık 2026\'da savcı 9 sanık için 15 yıla kadar hapis istedi. Sekiz yılı geçen davada karar henüz çıkmadı.',
+de:'',
+k:[['Memurlar.net: Savcı mütalaası','https://www.memurlar.net/haber/1186025/ankara-daki-yht-kazasi-davasinda-9-saniga-hapis-talebi.html'],['NTV: Teftiş raporu','https://www.ntv.com.tr/turkiye/9-kisinin-oldugu-yht-kazasinin-nedeni-teftis-raporunda,mOiTjnZcm0KQqziI8IYoGA']]},
+{id:'aladag',c:'yurt',t:'Aladağ yurt yangını',d:'2016-11-29',dt:'29 Kasım 2016',y:'Aladağ, Adana',o:12,
+ne:'Bir derneğe ait kız öğrenci yurdunda çıkan yangında 11\'i çocuk 12 kişi öldü, 24 öğrenci yaralandı. Ölenlerin çoğu dağ köylerinden okumak için gelen ortaokul öğrencileriydi.',
+ih:['Bilirkişi raporuna göre yurdun ruhsatı yoktu.','Yangın tüplerinin ve kaçış imkânlarının yetersizliği yargılamaya konu oldu.','Çocukların ruhsatsız bir yapıda barındırılmasına göz yumulduğu eleştirildi.'],
+on:['Ruhsatsız yurtların kapatılması, çocukların kamu yurtlarında barındırılması','Yangın merdiveni, algılama ve tatbikat','Milli Eğitim ve mülki idarenin düzenli denetimi'],
+dv:'Kozan\'daki ilk kararda kamu görevlilerine ya ceza verilmedi ya da 7 ay 15 gün gibi düşük cezalar verildi. Adana Bölge Adliye Mahkemesi 31 Mayıs 2022\'de kararı kaldırıp 8 kişiye 10 ile 15 yıl arasında hapis verdi; dernek başkanı 15 yıl aldı.',
+de:'TBMM\'de Aladağ Yurt Yangınını Araştırma Komisyonu kuruldu.',
+k:[['Bianet: 8 kişiye hapis','https://bianet.org/haber/aladag-yurt-yangini-davasi-8-kisiye-hapis-cezasi-262629'],['Medyascope: İlk karar','https://medyascope.tv/2019/07/04/aladag-yurt-yangini-davasi-kamu-gorevlilerine-ceza-yok-yurt-ve-dernek-calisanlarina-8-ila-12-yil-arasinda-hapis-cezasi-verildi/']]},
+{id:'kartal',c:'bina',t:'Kartal Yeşilyurt Apartmanı',d:'2019-02-06',dt:'6 Şubat 2019',y:'Kartal, İstanbul',o:21,
+ne:'Orhantepe Mahallesi\'ndeki 7 katlı Yeşilyurt Apartmanı deprem olmadan çöktü. 21 kişi öldü, 14 kişi yaralı kurtarıldı.',
+ih:['Binanın iskânsız olduğu ve üç katının kaçak olduğu ortaya çıktı.','İddianameye göre proje hiç denetlenmemişti.','Ruhsat tarihinden çöktüğü güne kadar Kartal Belediyesi\'nde görev yapan 31 kişi hakkında dava açıldı.'],
+on:['Kaçak katlara izin vermeyen etkin belediye denetimi','Riskli yapıların tespiti ve boşaltılması','İmar affıyla kaçak yapıların kayda alınmaması'],
+dv:'Proje ve uygulama sorumlusu sanıklarla belediye görevlilerinin dosyaları birleştirildi; 34 tutuksuz sanıklı davada savcı bazı sanıklar için 2 ile 15 yıl arası hapis, diğerleri için beraat istedi.',
+de:'Çevredeki 8 riskli bina yıkıldı ve bölgede kentsel dönüşüm kararı alındı.',
+k:[['Medyascope: Proje hiç denetlenmedi','https://medyascope.tv/2019/04/02/kartalda-coken-bina-iddianameye-gore-proje-hic-denetlenmedi/'],['NTV: İstenen cezalar','https://www.ntv.com.tr/turkiye/galeri-yesilyurt-apartmaninin-saniklari-icin-istenen-ceza-belli-oldu-1695710']]},
+{id:'isias',c:'bina',ev:[['isias1','Otel, depremden önce'],['isias2','Otelin enkazı, 6 Şubat 2023']],t:'Grand İsias Otel',d:'2023-02-06',dt:'6 Şubat 2023',y:'Adıyaman',o:72,
+ne:'6 Şubat depremlerinde Adıyaman\'daki Grand İsias Otel yıkıldı. Aralarında voleybol turnuvası için KKTC\'den gelen 26 çocuğun da bulunduğu 72 kişi öldü.',
+ih:['Kamu görevlileri davasının gerekçeli kararında, yetkililerin “daha önce deprem olmadı” diyerek şanslarına güvendikleri belirtildi.','Yapının depreme dayanıksız hâliyle otel olarak kullanılmasına izin verildiği yargılamaya konu oldu.'],
+on:['Konaklama tesislerinde zorunlu deprem performans analizi','Ruhsat ve ek katların sıkı denetimi','Riskli otellerin faaliyetinin durdurulması'],
+dv:'Aralık 2024\'te otel sahipleri dahil 6 sanık bilinçli taksirden 8 ile 17 yıl arası hapis aldı; istinaf onadı, dosya Yargıtay\'da. Yargıtay Cumhuriyet Başsavcılığı Nisan 2026\'da “olası kast” koşullarının oluşmadığı görüşünü bildirdi. Kamu görevlileri davasında Ocak 2026\'da 6 sanıktan 3\'üne 10 yıl hapis verildi.',
+de:'Aileler “Şampiyon Melekleri Yaşatma Derneği”ni kurdu; olası kastla yargılama talebi sürüyor.',
+k:[['Medyascope: İsias kararı','https://medyascope.tv/2024/12/25/isias-otel-davasinda-karar-aciklandi/'],['Evrensel: Gerekçeli karar','https://www.evrensel.net/haber/5968871/72-kisinin-oldugu-isias-otel-davasinda-gerekceli-karari-daha-once-deprem-olmadi-sanslarina-guvendiler'],['Medyascope: Başsavcılık tebliğnamesi','https://medyascope.tv/2026/04/23/yargitay-isias-davasinda-olasi-kast-yok-dedi-aileler-tepki-gosterdi/']]},
+{id:'ronesans',c:'bina',t:'Rönesans Rezidans',d:'2023-02-06',dt:'6 Şubat 2023',y:'Antakya, Hatay',o:269,
+ne:'“Cennetten bir köşe” diye pazarlanan 250 daireli Rönesans Rezidans depremde yıkıldı ve 269 kişiye mezar oldu.',
+ih:['Bilirkişi raporu müteahhitleri ve yapı denetim yetkililerini asli kusurlu, belediye görevlilerini tali kusurlu buldu.','Müteahhit Mehmet Yaşar Coşkun 10 Şubat 2023\'te yanında nakit parayla Karadağ\'a gitmek üzereyken havalimanında yakalandı.'],
+on:['Yapı denetimin müteahhitten bağımsız olması','Zemin ve taşıyıcı sistemin projeye uygunluğunun yerinde denetimi','Belediyenin iskân öncesi gerçek kontrolü'],
+dv:'8 sanık bilinçli taksirden yargılanıyor. Mahkeme Eylül 2026\'da ailelerin “olası kast” talebini reddetti. Kırmızı bültenle aranan ortak Hüseyin Yalçın Coşkun yurt dışında ölü bulundu. Dava sürüyor.',
+de:'',
+k:[['Oksijen: Rönesans davasında neler oluyor','https://gazeteoksijen.com/turkiye/ronesans-rezidans-davasinda-neler-oluyor-269-olum-alti-bilirkisi-raporu-ve-sonuclanmayan-yargilama-293363'],['NTV: Olası kast talebine ret','https://www.ntv.com.tr/turkiye/ronesans-rezidans-davasinda-olasi-kast-talebine-mahkemeden-ret-1743501'],['Evrensel: Bilirkişi raporu','https://www.evrensel.net/haber/5999643/ronesans-rezidans-davasinda-bilirkisi-raporu-saniklar-asli-belediye-gorevlileri-tali-kusurlu']]},
+{id:'kartalkaya',c:'yangin',foto:'kartalkaya',fk:'Fotoğraf: Musa Serdar Terzioğlu / Anadolu',t:'Kartalkaya otel yangını',d:'2025-01-21',dt:'21 Ocak 2025',y:'Kartalkaya, Bolu',o:78,
+ne:'Kayak merkezindeki Grand Kartal Otel\'de gece çıkan yangında, aralarında 34 çocuğun da bulunduğu 78 kişi öldü, 137 kişi yaralandı.',
+ih:['Gerekçeli karara göre yangını ilk öğrenen otel yöneticileri misafirlere haber vermedi ve tahliye için hiçbir şey yapmadı.','Çalışanlar ifadelerinde yangın tüpü aradıklarını ama bulamadıklarını anlattı.','Bir otel müdürünün kimseyi uyarmadan binayı terk ettiği görüntüler ortaya çıktı.'],
+on:['Çalışan yangın alarmı, duman dedektörü ve sprinkler','Duman geçirmez yangın merdivenleri ve kapılar','Personel eğitimi ve tahliye planı; ruhsatta gerçek yangın denetimi'],
+dv:'31 Ekim 2025\'te Bolu 1. Ağır Ceza Mahkemesi otel sahibi Halit Ergül dahil 11 sanığa ağırlaştırılmış müebbet verdi. Sakarya Bölge Adliye Mahkemesi Mayıs 2026\'da kararları onadı. Bir iş başmüfettişi hakkında soruşturma izni verildi.',
+de:'Mahkeme, olayı Yargıtay\'ın “olası kast” saydığı olaylardan daha vahim buldu.',
+k:[['Medyascope: Kartalkaya kararı','https://medyascope.tv/2025/10/31/kartalkaya-davasinda-karar-11-kisiye-agirlastirilmis-muebbet-hapis-cezasi/'],['Medyascope: Gerekçeli karar','https://medyascope.tv/2025/12/08/kartalkaya-yangini-davasinda-gerekceli-karar-aciklandi-saniklar-yangin-aninda-altin-zamani-oteldeki-misafirleri-kurtarmak-icin-kullanmadilar/'],['Karar: İstinaf onadı','https://www.karar.com/sehir-haberleri/kartalkaya-yangini-davasinda-kararlar-onandi-bassavcilik-ve-aile-2049995']]},
+{id:'masquerade',c:'yangin',foto:'masquerade',fk:'Fotoğraf: Anadolu Ajansı',t:'Beşiktaş gece kulübü yangını',d:'2024-04-02',dt:'2 Nisan 2024',y:'Gayrettepe, Beşiktaş, İstanbul',o:29,
+ne:'16 katlı bir binanın bodrum katlarındaki “Masquerade” gece kulübünde tadilat sırasında yangın çıktı. Çoğu tadilatta çalışan işçiler olmak üzere 29 kişi öldü.',
+ih:['İddianamede yanıcı yalıtım malzemeleri içeren tadilatta yangının öngörülebilir olduğu belirtildi.','Bilirkişi incelemesinde 13 kamu görevlisi kusurlu bulundu; ruhsatta imzası bulunan belediye görevlileri de yargılanıyor.'],
+on:['Kapalı alanlarda tadilat öncesi yangın güvenliği izni','Bodrum katlarda ikinci çıkış ve duman tahliyesi','Ruhsat verilen işletmelerin yerinde denetimi'],
+dv:'22 sanıklı davada savcı 5 sanık için müebbet ve 560–701 yıl arasında hapis istedi. Mahkeme yeni bilirkişi raporunu beklemeye karar verdi; dava sürüyor.',
+de:'',
+k:[['Medyascope: Dava başladı','https://medyascope.tv/2024/07/17/besiktasta-29-kisinin-hayatini-kaybettigi-gece-kulubu-yangini-davasi-basladi/'],['Diken: 13 kamu görevlisi kusurlu','https://www.diken.com.tr/besiktasta-29-kisinin-oldugu-gece-kulubu-yangini-13-kamu-gorevlisi-kusurlu-bulundu/'],['Halk TV: Duruşma ertelendi','https://halktv.com.tr/turkiye/29-kisiye-mezar-olmustu-besiktastaki-gece-kulubu-yangini-davasinda-ara-karar-1041672h']]},
+{id:'dilovasi',kz:1,c:'is',t:'Dilovası parfüm fabrikası yangını',d:'2025-11-08',dt:'8 Kasım 2025',y:'Dilovası, Kocaeli',o:7,
+p:['Tuğba Taşdemir','Nisanur Taşdemir','Cansu Esetoğlu','Hanım Gülek','Esma Gikan','Şengül Yılmaz','Tuncay Yıldız'],pf:['tugba','nisanur','cansu','hanim','esma','sengul','tuncay'],
+ne:'Ravive Kozmetik\'e ait parfüm dolum tesisinde sabah çıkan yangında üçü çocuk 7 işçi öldü. Ölen kızlardan ikisi kuzendi.',
+ih:['Yangın merdiveninin maliyeti yüksek bulunduğu için yaptırılmadığı ortaya çıktı.','Ölen işçilerin sigorta girişlerinin öldükleri gün yapıldığı anlaşıldı.','İddianameye göre olaydan sonra sorumluların kaçırılması ve suçun başkasına yıkılması planlandı.'],
+on:['Yanıcı madde depolanan yerlerde zorunlu yangın merdiveni ve söndürme sistemi','Çocukların tehlikeli işlerde çalıştırılmasının fiilen önlenmesi','Kayıt dışı istihdamın denetlenmesi'],
+dv:'İddianamede firma sahipleri dahil 4 sanık için “olası kastla öldürme”den 7\'şer kez müebbet istendi; 16 sanık yargılanıyor. Belediye görevlileri hakkında ayrı dava açıldı, eski zabıta müdürü tutuklandı. Dava sürüyor.',
+de:'',
+k:[['Bianet: Yangın merdiveni yaptırılmamış','https://bianet.org/haber/dilovasinda-7-kisinin-oldugu-fabrika-yangin-merdivenini-maliyeti-yuksek-diye-yaptirilmamis-318082'],['NTV: Öldükleri gün sigortalı yapıldılar','https://www.ntv.com.tr/galeri/turkiye/iscileri-oldukleri-gun-sigortali-yaptirdilar-1701377'],['Sözcü: İstenen cezalar','https://www.sozcu.com.tr/7-isci-hayatini-kaybetmisti-fabrika-davasinda-istenen-cezalar-belli-oldu-p270856']]},
+{id:'hendek',c:'is',t:'Hendek havai fişek fabrikası patlaması',d:'2020-07-03',dt:'3 Temmuz 2020',y:'Hendek, Sakarya',o:7,
+ne:'Büyük Coşkunlar Havai Fişek Fabrikası\'nda 50 km öteden duyulan patlamalar oldu. 7 işçi öldü, 127 kişi yaralandı.',
+ih:['Bilirkişi raporunda yargılanan 7 sanığın tamamı kusurlu bulundu.','Fabrikanın iş güvenliği uzmanı, ödemeyi işverenden alan uzmanın şikâyet etmesinin zorluğunu anlattı.'],
+on:['Patlayıcı üretiminde güvenlik mesafeleri ve miktar sınırları','İşverenden bağımsız iş güvenliği uzmanlığı','Düzenli ve habersiz denetim'],
+dv:'Şubat 2022\'de 7 sanığa 6 yıl 8 ay ile 16 yıl 3 ay arası hapis verildi; fabrika sahipleri 16 yıl 3 ay aldı. Yargıtay sahibine verilen cezayı az bulup olası kast yönünden bozdu. Yerel mahkeme Eylül 2025\'te bozmaya direndi ve fabrika sahibi Yaşar Coşkun tahliye edildi.',
+de:'',
+k:[['Cumhuriyet: Direnme kararı ve tahliye','https://www.cumhuriyet.com.tr/siyaset/hendek-davasinda-pes-dedirten-karar-fabrika-sahibi-yasar-coskun-tahliye-edildi-2438437'],['BirGün: İlk karar','https://www.birgun.net/haber/hendek-is-cinayeti-davasinda-karar-cikti-iki-patrona-16-sar-yil-hapis-378779']]},
+{id:'teleferik',c:'altyapi',foto:'memis',t:'Antalya teleferik kazası',d:'2024-04-12',dt:'12 Nisan 2024',y:'Konyaaltı, Antalya',o:1,p:['Memiş Gümüş'],
+ne:'Tünektepe teleferiğinde bir kabin direğe çarpıp parçalandı. Kabinden düşen Memiş Gümüş öldü, 2\'si çocuk 7 kişi yaralandı. 174 kişi 23 saat boyunca havada mahsur kaldı.',
+ih:['Davada, yapılması gereken 156 bakımın yalnızca 19\'unun yapıldığı ileri sürüldü.','Yıllık periyodik kontrollerin yapılmadığı belirtildi.','Ek bilirkişi raporu 5 sanığı birinci derecede kusurlu buldu.'],
+on:['Bakım kayıtlarının bağımsız denetimi','Periyodik kontrol yapılmadan işletmeye izin verilmemesi'],
+dv:'20 Nisan 2026\'da 12 sanıktan 8\'i 3 yıl 4 ay ile 7 yıl 6 ay arası hapis aldı; Kepez Belediye Başkanı dahil 4 sanık beraat etti.',
+de:'',
+k:[['NTV: Teleferik davasında karar','https://www.ntv.com.tr/gundem/teleferik-kazasi-davasinda-8-saniga-hapis-cezasi-1720948'],['Diken: 156 bakımın 19\'u','https://www.diken.com.tr/?p=1439129']]},
+{id:'izmir',c:'altyapi',t:'Özge Ceren Deniz ve İnanç Öktemay',d:'2024-07-12',dt:'12 Temmuz 2024',y:'Alsancak, Konak, İzmir',o:2,p:['Özge Ceren Deniz, 23','İnanç Öktemay, 44'],pf:['ozge','inanc'],
+ne:'Sağanak yağışta karşıya geçmeye çalışan 23 yaşındaki tıp öğrencisi Özge Ceren Deniz su birikintisinde elektrik akımına kapıldı. Onu kurtarmaya koşan 44 yaşındaki İnanç Öktemay da akıma kapıldı. İkisi de hayatını kaybetti.',
+ih:['Akımın yeraltındaki alçak gerilim kablo tesisindeki kaçaktan kaynaklandığı belirlendi.','Raporlarda olayın öngörülemeyecek bir doğa olayı olmadığı vurgulandı.','Elektrik dağıtım şirketi, taşeronları ve İZSU çalışanları yargılandı.'],
+on:['Yeraltı kablolarının düzenli kaçak taraması','Altyapı çalışmalarında kurumlar arası koordinasyon','Kaçak akım koruma sistemleri'],
+dv:'Ekim 2025\'te İzmir 10. Ağır Ceza Mahkemesi 30 sanığa 4 yıl 2 ay ile 10 yıl arası hapis verdi, 9 sanık beraat etti. İstinaf süreci sürüyor ve tutuklu sanık kalmadı. İZSU\'nun eski ve mevcut genel müdürleri dahil 6 memur ayrı davada yargılanıyor.',
+de:'',
+k:[['NTV: 30 sanığa hapis','https://www.ntv.com.tr/turkiye/izmirde-elektrik-akimi-faciasinda-ceza-yagdi-15-kisiye-hapis-cezasi,qSzLEo44D0WuPGH6AMHflA'],['Evrensel: İstinafta tahliyeler','https://www.evrensel.net/haber/5985331/izmirde-2-kisinin-akima-kapilarak-olumune-iliskin-dava-tutuklu-3-sanik-tahliye-edildi']]},
+{id:'zeren',c:'yurt',t:'Zeren Ertaş',a:22,d:'2023-10-25',dt:'25 Ekim 2023',y:'KYK Güzelhisar Kız Öğrenci Yurdu, Efeler, Aydın',o:1,
+ne:'İçinde 16 öğrencinin bulunduğu asansör arızalanıp aşağı kaymaya başladı. Çıkmaya çalışan 22 yaşındaki üniversite öğrencisi Zeren Ertaş, kabin ile duvar arasına sıkışarak hayatını kaybetti.',
+ih:['Öğrenciler, asansörün daha önce de arızalandığını ve bakımının yapılmadığını söyledi.','Asansörün bakım ve montaj firmaları yargılanarak ceza aldı.'],
+on:['Yurt asansörlerinin bağımsız periyodik denetimi','Arıza bildirildiğinde asansörün hemen kullanıma kapatılması','Yurtlarda kapasitenin altyapıya göre belirlenmesi'],
+dv:'Asansör firmaları davasında istinaf mahkemesi Şubat 2026\'da 4 sanığa hapis verdi; bakım firması yetkilisi 7 yıl 6 ay aldı. Yurt yönetimi dahil 5 kamu görevlisi Nisan 2026\'da beraat etti; istinaf bu kararı onadı ve aile dosyayı Yargıtay\'a taşıdı.',
+de:'Ölümü Türkiye\'nin dört bir yanında yurt protestolarına yol açtı. Yurt müdürü açığa alındı. Mecliste KYK yurtlarındaki ölümlerin araştırılması önergesi reddedildi.',
+k:[['Bianet: Kamu görevlilerine beraat','https://bianet.org/haber/zeren-ertas-davasinda-kamu-gorevlilerine-beraat-devlet-kizimin-canini-aldi-318949'],['Medyascope: İstinaf 4 sanığa hapis verdi','https://medyascope.tv/2026/02/17/kyk-yurdundaki-asansorun-dusmesi-sonucu-hayatini-kaybeden-zeren-ertas-davasi-istinaf-4-saniga-hapis-cezasi-verdi/'],['24 Saat: Beraat onandı','https://www.24saatgazetesi.com/zeren-ertas-davasinda-bes-kamu-gorevlisinin-beraat-karari-onandi']]},
+{id:'kasim',c:'yurt',foto:'kasim',t:'Kasım Bulgan',a:22,d:'2025-09-27',dt:'27 Eylül 2025',y:'Cebelibereket KYK Erkek Yurdu, Osmaniye',o:1,
+ne:'Osmaniye Korkut Ata Üniversitesi hemşirelik son sınıf öğrencisi Kasım Bulgan, yurtta sıcak su olmadığı için soğuk suyla duş aldıktan sonra fenalaştı ve kalp krizi geçirerek hayatını kaybetti. Hemşirelik okuyan oda arkadaşları kalp masajı yaptı.',
+ih:['Ambulansın yaklaşık 17–20 dakika geç ulaştığı belirtildi.','Yurdun asansörleri çalışmadığı için müdahale daha da gecikti.','Öğrenciler sorunları daha önce protesto etmişti.'],
+on:['Yurtlarda çalışır asansör ve sıcak su','Yurtlarda ilk yardım ekipmanı (otomatik defibrilatör)','Acil sağlık ekiplerinin ulaşım sürelerinin iyileştirilmesi'],
+dv:'Bir yargı süreci başlatılıp başlatılmadığına dair kamuya açık bilgi bulunamadı.',
+de:'',
+k:[['Cumhuriyet: İhmaller zinciri','https://www.cumhuriyet.com.tr/turkiye/genc-ogrencinin-olumunde-ihmaller-zinciri-asansor-calismadi-ambulans-17-dakika-gecikti-2439501'],['soL: Üniversitelerde su krizi','https://haber.sol.org.tr/haber/her-yil-baska-sorun-universitelerin-gundemi-su-krizi-401955']]},
+{id:'zumrut',c:'bina',t:'Konya Zümrüt Apartmanı',d:'2004-02-02',dt:'2 Şubat 2004',y:'Selçuklu, Konya',o:92,
+ne:'Kurban Bayramı\'nın ikinci günü akşamı, 1997\'de yapılmış Zümrüt Apartmanı deprem olmadan çöktü. Arama kurtarma 9 gün sürdü; 92 kişi öldü, 30 kişi yaralı kurtarıldı.',
+ih:['Binada “zayıf kat” bulunduğu, zemin katın üstünde sonradan bir asma kat oluşturulduğu teknik raporlara yansıdı.','Müteahhitler yapı kurallarına uymamakla suçlandı.'],
+on:['Yapım sırasında taşıyıcı sistemin yerinde denetimi','Sonradan yapılan kat ve tadilatların izne bağlanması','Mevcut binaların düzenli statik incelemesi'],
+dv:'Yargıtay\'ın bozmasından sonra yeniden görülen davada müteahhit 5 yıl, taşeron 4 yıl, proje sorumlusu 2 yıl, 3 belediye görevlisi 2\'şer yıl hapis aldı.',
+de:'Konya\'da 2025\'te Taşoluk Apartmanı\'nın da çökmesi üzerine mühendisler, mevcut yapıların envanterinin çıkarılması çağrısını yeniledi.',
+k:[['Cumhuriyet: 21 yıl geçti','https://www.cumhuriyet.com.tr/turkiye/92-kisi-hayatini-kaybetmisti-zumrut-apartmani-faciasinin-uzerinden-21-2295378'],['BirGün: Zümrüt davasında karar','https://www.birgun.net/haber/zumrut-davasinda-ceza-yagdi-37997']]},
+{id:'davutpasa',c:'is',t:'Davutpaşa patlaması',d:'2008-01-31',dt:'31 Ocak 2008',y:'Zeytinburnu, İstanbul',o:21,
+ne:'Beş katlı Emek İş Hanı\'ndaki ruhsatsız maytap ve havai fişek atölyesinde art arda patlamalar oldu; binanın üç katı tamamen çöktü. Çoğu işçi 21 kişi öldü, 115 kişi yaralandı.',
+ih:['Atölye kaçak olarak patlayıcı üretiyordu.','Mütalaaya göre işyerinin ruhsatsız çalıştığı olaydan önce tespit edilmiş ve belediyenin ruhsat birimine yazıyla bildirilmişti.'],
+on:['Yerleşim alanında patlayıcı üretiminin fiilen önlenmesi','Ruhsatsız işyeri bildirimlerinin takibi ve kapatılması'],
+dv:'İlk dava 2014\'te sonuçlandı. Yargıtay sonrası düşen cezalar nedeniyle belediye yetkilileri cezaevine hiç girmedi. Anayasa Mahkemesi yaşam hakkının ihlal edildiğine hükmedip yeniden yargılama ve 1,2 milyon TL tazminata karar verdi. Yeniden yargılamada 4 sanığa yine hafif cezalar verildi.',
+de:'Aileler “bir sonraki iş kazası olmasın diye” davayı 15 yıldan fazla takip etti.',
+k:[['Bianet: Yeniden yargılamada hafif cezalar','https://bianet.org/haber/light-sentences-repeated-in-the-retrial-in-davutpasa-explosion-case-289231'],['Medyascope: Dava yeniden görülüyor','https://medyascope.tv/2022/11/01/15-yil-once-21-kisinin-oldugu-davutpasa-patlamasi-davasi-yeniden-goruluyor/'],['Sözcü: Mütalaa','https://www.sozcu.com.tr/davutpasa-patlamasi-davasinda-mutalaa-aciklandi-wp7832849']]},
+{id:'balcilar',c:'yurt',t:'Balcılar yurt çökmesi',d:'2008-08-01',dt:'1 Ağustos 2008',y:'Balcılar, Taşkent, Konya',o:18,
+ne:'12–13 yaşındaki kız öğrencilerin kaldığı ruhsatsız, üç katlı bir Kur\'an kursu binası, içeride sıkışan gazın patlamasıyla çöktü. 17 öğrenci ve 1 eğitmen öldü, 29 kişi yaralandı.',
+ih:['Bina ruhsatsızdı ve kaçak yurt olarak kullanıldığı ileri sürüldü.','Yargıtay kararında öğrencilerin hayatını hiçe sayacak biçimde LPG kullanıldığına dikkat çekildi.'],
+on:['Ruhsatsız yurt ve kursların kapatılması','Çocukların kaldığı binalarda gaz tesisatı denetimi'],
+dv:'9 yıl süren yargılamada 3 kişi ceza aldı. Yargıtay 5 yıllık incelemenin ardından kararı bozdu ve her sanığın kendi kusuruna göre yargılanmasına hükmetti.',
+de:'Ailelerin avukatı, davanın 16 yıl boyunca az sayıda ailenin ısrarıyla sürdüğünü anlattı.',
+k:[['CNN Türk: Yargıtay kararı bozdu','https://www.cnnturk.com/video/turkiye/yargitay-18-kisinin-oldugu-coken-yurt-davasinda-karari-5-yil-sonra-bozuldu-1821209'],['Hürriyet: Konya\'da ikinci bina felaketi','https://www.hurriyet.com.tr/gundem/konyada-ikinci-buyuk-bina-felaketi-9579927']]},
+{id:'karadon',c:'maden',t:'Zonguldak Karadon grizu faciası',d:'2010-05-17',dt:'17 Mayıs 2010',y:'Kilimli, Zonguldak',o:30,
+ne:'TTK Karadon ocağında, yerin 540 metre altında grizu patladı. Galeri açma işini yapan taşeron firmanın 30 işçisi öldü, 11 işçi yaralandı. İki madencinin cenazesi ancak sekiz ay sonra çıkarılabildi.',
+ih:['Bilirkişi raporuna göre son 12 dakikada metan oranı yüzde 4\'ün üzerine çıktığı hâlde çalışma durdurulmadı.','Çalışma Bakanlığı, kontrol sistemlerinin çalışmadığını ve görevlilerin ihmali olduğunu tespit etti.'],
+on:['Metan eşiği aşılınca üretimi otomatik durduran sistem','Taşeron işçilerin de aynı güvenlik eğitim ve denetimine tabi olması'],
+dv:'Mahkeme, aralarında TTK\'dan üç kişinin de bulunduğu 5 sanığa 5 ile 10 yıl arası hapis verdi. Yargıtay Ceza Genel Kurulu, 3 sanığın hapis cezasının adli para cezasına çevrilmesi gerektiği gerekçesiyle kararı bozdu.',
+de:'',
+k:[['Bianet: Ölüm nedeni bir dizi ihmal','https://bianet.org/haber/30-kisinin-olum-nedeni-bir-dizi-ihmal-132311'],['Bianet: 5–10 yıl hapis','https://bianet.org/haber/5-to-10-years-of-prison-for-30-dead-miners-159638'],['DHA: Para cezasına çevirme','https://www.dha.com.tr/gundem/maden-faciasinda-olen-iscinin-esi-para-cezasini-ben-vereyim-esimi-geri-verin-2252543']]},
+{id:'ostim',c:'is',t:'Ostim ve İvedik patlamaları',d:'2011-02-03',dt:'3 Şubat 2011',y:'Ostim ve İvedik OSB, Ankara',o:20,
+ne:'Ankara\'daki Ostim ve İvedik organize sanayi bölgelerinde aynı gün iki ayrı işyerinde patlama ve yangın çıktı. 20 işçi öldü, onlarca kişi yaralandı.',
+ih:['Anayasa Mahkemesi kararına göre patlamanın olduğu işyerleri son kez 2007\'de denetlenmişti; patlamaya kadar hiç denetim yapılmadı.','İşçilere gerekli eğitimlerin verilmediği belirtildi.'],
+on:['Sanayi bölgelerinde düzenli ve habersiz denetim','Tehlikeli gaz tüplerinin depolanma kurallarının uygulanması'],
+dv:'8 Eylül 2015\'te 19 sanıktan 5\'i, işyerlerine gaz sağlayan firmanın yetkilileri, 10 ile 37,5 yıl arası hapis aldı. İşyeri sahipleri dahil diğerleri beraat etti; kamu görevlileri yargılanmadı. Anayasa Mahkemesi 2025 sonunda yaşam hakkının ihlal edildiğine ve kamu kurumlarının sorumluluğuna hükmetti.',
+de:'Yaralı bir işçiye AYM\'nin hükmettiği 30 bin liralık tazminat, “gülünç” bulunarak tepki çekti.',
+k:[['Bianet: AYM\'den yaşam hakkı ihlali','https://bianet.org/haber/aym-den-ostim-patlamasi-karari-yasam-hakki-ihlal-edildi-319300'],['Evrensel: 15 yıl sonra karar','https://www.evrensel.net/haber/5982467/aym-den-ostim-patlamasinda-15-yil-sonra-karar-bir-bacagin-bedeli-30-bin-lira'],['BirGün: Patronlara beraat','https://www.birgun.net/haber/patronlara-beraat-88966']]},
+{id:'torunlar',c:'is',ev:[['torunlar1','Kaza yerinden delil fotoğrafı'],['torunlar2','Asansör boşluğu'],['torunlar3','Asansörün enkazı']],t:'Torun Center asansör faciası',d:'2014-09-06',dt:'6 Eylül 2014',y:'Mecidiyeköy, İstanbul',o:10,
+ne:'Mecidiyeköy\'deki Torun Center inşaatında işçileri taşıyan dış cephe asansörü 32. kattan yere çakıldı. 10 işçi öldü.',
+ih:['Çalışma Bakanlığı müfettişleri üç temel ihmal tespit etti; asansör operatörü 5 gün önce işe başlamış, deneyimsiz biriydi.','Bilirkişi raporu proje sahibi Torunlar GYO\'yu ve asansörü kiralayan firmayı kusurlu buldu; buna rağmen savcılık Torunlar yönetimi hakkında takipsizlik kararı verdi.'],
+on:['İnşaat asansörlerinin her vardiya öncesi kontrolü','Deneyimli, belgeli operatör zorunluluğu','Proje sahibinin de iş güvenliğinden sorumlu tutulması'],
+dv:'4 yıl süren davada 9 sanığa 8 yıl 4 ay hapis verildi, ancak cezalar kişi başı 60.800 TL adli para cezasına çevrildi. 16 sanık beraat etti. Kararlar Yargıtay\'da onandı.',
+de:'',
+k:[['Bianet: 9 sanığa para cezası','https://bianet.org/haber/torun-center-daki-is-cinayetinde-karar-9-saniga-para-cezasi-195471'],['CNN Türk: 3 temel ihmal','https://www.cnnturk.com/turkiye/iste-asansor-faciasindaki-3-temel-ihmal-425947'],['Diken: Torunlar için takipsizlik','https://www.diken.com.tr/?p=93776']]},
+{id:'rizabey',c:'bina',t:'Bayraklı Rıza Bey Apartmanı',d:'2020-10-30',dt:'30 Ekim 2020',y:'Bayraklı, İzmir',o:36,
+ne:'Seferihisar açıklarındaki 6,6 büyüklüğündeki depremde 8 katlı Rıza Bey Apartmanı yıkıldı. Depremin en çok can aldığı bina oldu: 36 kişi öldü, 17 kişi yaralandı.',
+ih:['Savcılığın aldığı bilirkişi raporu ihmalleri ortaya koydu.','Alt kattaki iki dükkânın birleştirildiği ve taşıyıcı elemanlara izinsiz tamirat yapıldığı iddiası yargılamaya konu oldu.','Bir tanık, apartman yöneticisinin binanın sağlam olmadığını söylediğini anlattı.'],
+on:['Zemin kat dükkânlarında taşıyıcı duvar ve kolonlara müdahalenin yasaklanması ve denetimi','Riskli bina tespitinin gerçekten yapılması'],
+dv:'Müteahhit, belediye görevlileri ve tadilat yapanlar dahil davadaki sanık sayısı 20\'ye kadar çıktı. Tutuklu sanık kalmadı; mahkeme yeniden bilirkişi raporu istedi. Kamuya yansıyan bir karar bulunamadı.',
+de:'',
+k:[['soL: Ara karar','https://haber.sol.org.tr/haber/riza-bey-apartmani-davasinda-ara-karar-aciklandi-313399'],['Halk TV: Tutuklu kalmadı','https://halktv.com.tr/turkiye/tutuklu-kalmadi-36-kisinin-olumunun-hesabini-kim-verecek-776161h']]},
+{id:'ebrar',c:'bina',t:'Ebrar Sitesi',d:'2023-02-06',dt:'6 Şubat 2023',y:'Onikişubat, Kahramanmaraş',o:1480,
+ne:'Kahramanmaraş\'taki Ebrar Sitesi\'nin 22 bloğundan 18\'i depremin ilk saniyelerinde yıkıldı. Sitede 1.480 kişi öldü; tek bir sitede en çok can kaybının yaşandığı yerlerden biri oldu.',
+ih:['Her blok için ayrı dava açıldı; müteahhitler bilirkişi raporlarında asli kusurlu gösterildi.','B Blok için 9 kamu görevlisi hakkında da dava açıldı.'],
+on:['Yapı denetimin müteahhitten bağımsız olması','Kooperatif yapılarında da belediye denetiminin eksiksiz yapılması'],
+dv:'Bloklar ayrı ayrı yargılanıyor. B Blok\'ta sitenin kurucusu Tevfik Tepebaşı ve bir yönetici 18 yıl 8\'er ay aldı. Güvenç Apartmanı\'nda müteahhide 17 yıl 6 ay, H Blok\'ta müteahhitlere 14 yıl 5\'er ay verildi. G Blok\'ta müteahhit 17 yıl 4 ay, iki belediye görevlisi “iyi hal” indirimiyle 6 yıl 8\'er ay aldı. E ve K blok davaları sürüyor.',
+de:'',
+k:[['Karar: G Blok gerekçeli karar','https://www.karar.com/guncel-haberler/124-kisinin-oldugu-ebrar-sitesi-davasinda-gerekceli-karar-sorumlu-kamu-2061866'],['NTV: B Blok kararı','https://www.ntv.com.tr/turkiye/109-kisiye-mezar-olan-ebrar-sitesi-b-blok-davasinda-8-yil-8er-ay-hapis-cezasi,KbOB8lpADkOA9AgWiaxCkw'],['NTV: H Blok kararı','https://www.ntv.com.tr/turkiye/72-kisinin-can-verdigi-ebrar-sitesi-h-blok-icin-karar-belli-oldu-muteahhitlere-14-yil-5er-ay-hapis,RIGQjQVW_kigQ1n-iTAePA']]},
+{id:'celtiksuyu',c:'yurt',t:'Çeltiksuyu yatılı okulu',d:'2003-05-01',dt:'1 Mayıs 2003',y:'Çeltiksuyu, Bingöl',o:85,
+ne:'Gece 03.27\'deki 6,4 büyüklüğündeki depremde Çeltiksuyu Yatılı İlköğretim Bölge Okulu\'nun yatakhanesi çöktü. O gece okulda 198 öğrenci ve bir öğretmen kalıyordu; 84 öğrenci ve 1 öğretmen öldü.',
+ih:['Okul 1999–2000 eğitim yılında açılmış, yeni bir devlet binasıydı.','Davada inşaatta malzeme eksik kullanıldığı iddia edildi; bir veli okulda 20 ton beton eksik olduğunu söyledi.','Başbakan Erdoğan olay yerinde “ihmal değil, malzemeden çalma” dedi.'],
+on:['Devlet okullarının yapımında bağımsız ve yerinde denetim','Yatılı okulların deprem performansının düzenli incelenmesi','Diri fay yakınına okul yapılmaması'],
+dv:'Bingöl Ağır Ceza Mahkemesi 6 yıl sonra müteahhit firma ortağına 3,5 yıl, mühendise 2,5 yıl hapis verdi. Yargıtay\'ın ardından gelen kararı aileler büyük tepkiyle karşıladı.',
+de:'Depremin ardından birçok yatılı bölge okulunun hasarlı olduğu ve bazılarının fay hattına çok yakın yapıldığı ortaya çıktı.',
+k:[['Hürriyet: Yargıtay kararı Bingöl\'de','https://www.hurriyet.com.tr/gundem/yargitayin-karari-bingolde-yeni-bir-deprem-etkisi-yaratti-15996002'],['Bianet: Okul enkazı','https://bianet.org/haber/pulumurde-de-yatili-okul-yikilmisti-18673']]},
+{id:'odakoy',c:'maden',t:'Dursunbey Odaköy grizu faciası',d:'2006-06-01',dt:'1 Haziran 2006',y:'Odaköy, Dursunbey, Balıkesir',o:17,
+ne:'Şentaş Madencilik\'e ait kömür ocağında, yerin 700 metre altında grizu patladı. 17 işçi öldü, 7 işçi yaralandı. Ölenlerden bazıları o gün işe yeni başlamıştı; yevmiyeleri 15 YTL\'ydi.',
+ih:['Bakanlık, müfettişlerin daha önce ocakta eksiklikler tespit edip işvereni uyardığını açıkladı.','Kurtarma ekiplerinin başka illerden gelmesinin beklenmesi zaman kaybına yol açtı.'],
+on:['Tespit edilen eksiklik giderilene kadar ocağın kapatılması','Her maden bölgesinde yerel kurtarma ekibi'],
+dv:'Kamuya açık bir dava sonucu bulunamadı.',
+de:'Aynı ocakta 23 Şubat 2010\'da yeniden grizu patladı ve en az 13 işçi daha öldü.',
+k:[['Hürriyet: İlk iş gününde öldüler','https://www.hurriyet.com.tr/gundem/ilk-is-gununde-olduler-yevmiyeleri-15-ytl-idi-4520233'],['BirGün: Takdir-i ilahi değil','https://www.birgun.net/haber/takdir-i-ilahi-degil-takdir-i-idari-27210'],['Bianet: 2010\'da aynı ocakta','https://bianet.org/haber/mining-explosion-four-arrests-in-company-120291']]},
+{id:'tuzla',c:'is',t:'Tuzla tersaneleri',d:'2008-01-01',dt:'2004–2008',y:'Tuzla, İstanbul',o:53,
+ne:'Gemi inşa sektörü büyürken Tuzla tersaneleri “işçi mezarlığı” olarak anılmaya başladı. Yüksekten düşme, elektrik çarpması ve patlamalarla 2004–2007 arasında 35, yalnızca 2008\'de 18 işçi öldü.',
+ih:['Ölümlerin çoğu taşeron işçilerde yaşandı.','Bağımsız izleme komisyonunun raporuna göre ölümler önlenebilir seri iş kazalarıydı.','Resmi değerlendirmede de kâr hırsı dizginlenebilseydi ölümlerin önlenebileceği belirtildi.'],
+on:['Taşeron zincirinde iş güvenliği sorumluluğunun ana firmada olması','Yüksekte çalışmada düşmeyi önleyici sistem','Kapalı tanklarda gaz ölçümü yapılmadan çalışılmaması'],
+dv:'Sendika suç duyurusunda bulundu; TBMM İnsan Haklarını İnceleme Komisyonu alt komisyon kurup rapor hazırladı. Tek tek ölümlerin davaları farklı sonuçlandı.',
+de:'2008\'de tersanelerde iş güvenliğine ilişkin yeni bir yönetmelik çıkarıldı; sendika bunu yetersiz buldu.',
+k:[['TBMM Tuzla raporu','https://www.tbmm.gov.tr/Files/Komisyonlar/insanHaklari/belge/tuzla_raporu.pdf'],['Bianet: Yıllara göre ölümler','https://bianet.org/haber/tuzla-da-bir-isci-daha-oldu-artik-caniniz-yanmiyor-mu-104201'],['Bianet: 8 ayda 18 işçi','https://bianet.org/haber/tersanede-kum-torbasi-yerine-isci-kullanildi-3-olu-13-yarali-108930']]},
+{id:'istanbulsel',c:'altyapi',t:'2009 İstanbul ve Trakya seli',d:'2009-09-09',dt:'9 Eylül 2009',y:'İkitelli, İstanbul ve Tekirdağ',o:31,
+ne:'Seksen yılın en yoğun yağışı Trakya\'yı ve İstanbul\'u vurdu. Ayamama Deresi taştı; İkitelli ve Halkalı sular altında kaldı. İstanbul ve Tekirdağ\'da en az 31 kişi öldü. Servis aracında boğulan 8 kadın tekstil işçisi de ölenler arasındaydı.',
+ih:['Dere yatağına kurulmuş bir TIR garajı şoförlere mezar oldu.','Çevre Mühendisleri Odası, dere yataklarına yerleşim kurulmaması bilgisinin ihmal edildiğini, dere ıslahının geride kaldığını açıkladı.','Başbakan Erdoğan da felaketin en önemli sebebinin dere yataklarındaki yapılaşma olduğunu söyledi.'],
+on:['Dere yataklarında yapılaşmaya izin verilmemesi','Taşkın riski bilinen yerlerde erken uyarı','Dere ıslahının zamanında tamamlanması'],
+dv:'Tekstil işçilerinin ölümüne ilişkin dosyada ilk bilirkişi raporu kusurun yarısını afete verdi; ikinci rapor da tepki çekti. Kamuya yansıyan bir kesin karar bulunamadı.',
+de:'İstanbul Büyükşehir Belediyesi Ayamama Deresi yatağını işgal eden yapıları yıkacağını açıkladı.',
+k:[['Bianet: Sorun yönetemeyenler','https://bianet.org/haber/cevre-muhendisleri-sorun-istanbul-degil-yonetemeyenler-116959'],['Bianet: Dere yataklarını boşaltacağız','https://bianet.org/haber/31-kisi-oldukten-sonra-dere-yataklarini-bosaltacagiz-116960'],['Sabah: Bilirkişi raporu','https://www.sabah.com.tr/Yasam/butun_suc_dogada-1528178']]},
+{id:'bukkoy',c:'maden',t:'Mustafakemalpaşa Bükköy grizu faciası',d:'2009-12-10',dt:'10 Aralık 2009',y:'Bükköy, Mustafakemalpaşa, Bursa',o:19,
+ne:'Bükköy\'deki kömür ocağında grizu patlaması ve ardından gelen göçükte 19 madenci öldü.',
+ih:['Maden Mühendisleri Odası\'nın risk haritasında bölge, önlem alınmazsa ölümcül risk taşıyan alanlar arasında gösterilmişti.','Bir madenci yakını, 2009\'daki patlamada havalandırmanın çok kötü olduğunu anlattı.'],
+on:['Riskli olduğu bilinen ocaklarda havalandırma ve gaz ölçümü','Sığınma odası','Düzenli denetim'],
+dv:'Bursa\'daki davanın ardından Yargıtay sanıklara daha fazla ceza verilmesi gerektiğine hükmetti ve dava yeniden görüldü.',
+de:'Facianın ardından kurulan Maden Şehitleri Aileleri Dayanışma Derneği, beş yıl sonra denetimlerin hâlâ düzenli yapılmadığını söyledi.',
+k:[['Bianet: Devlet riski biliyordu','https://bianet.org/haber/devlet-bursa-daki-madende-olum-riski-oldugunu-biliyordu-118911'],['Bianet: Bükköy\'de güvenlik eskisi gibi','https://bianet.org/haber/19-madencinin-oldugu-bukkoy-de-guvenlik-eskisi-gibi-156571'],['Bianet: Bükköy davası','https://bianet.org/haber/komur-madeninde-hukuk-mucadelesi-boyle-kazanildi-156569']]},
+{id:'bayramotel',c:'bina',t:'Van Bayram Oteli',d:'2011-11-09',dt:'9 Kasım 2011',y:'Van',o:24,
+ne:'23 Ekim 2011\'deki 7,2 büyüklüğündeki Van depreminin ardından 9 Kasım\'daki 5,6 büyüklüğündeki ikinci depremde Bayram Oteli yıkıldı. Aralarında yardım için gelen gönüllülerin ve deprem haberini izleyen iki gazetecinin de bulunduğu 24 kişi öldü.',
+ih:['Mahkeme kararına göre ilk depremden sonra binada hasar tespiti yapılmadı.','Yargıtay\'a göre otel sahibi, ilk depremin ardından “hasarlı-oturulur” denilen eski binayı uzman görüşü almadan işletmeye devam etti.'],
+on:['Büyük depremden sonra otel ve toplu konaklama yerlerinin kesin hasar tespiti yapılmadan açılmaması','Ön hasar formlarının binanın güvenli olduğu anlamına gelmediğinin açıkça bildirilmesi'],
+dv:'Otel sahibine önce 11 yıl 1 ay 10 gün verildi; Yargıtay cezayı az buldu. Yeniden yargılamada 15 yıl 6 ay 20 gün hapis verildi.',
+de:'',
+k:[['CNN Türk: Gerekçeli karar','https://www.cnnturk.com/guncel/bayram-oteli-davasinin-gerekceli-karari-aciklandi-0'],['Diken: Otel sahibine 15 yıl','https://www.diken.com.tr/?p=202728']]},
+{id:'marmarapark',c:'is',t:'Esenyurt şantiye çadırı yangını',d:'2012-03-11',dt:'11 Mart 2012',y:'Esenyurt, İstanbul',o:11,
+p:['Abdurrahman Demir','Ahmet Ahal','Ahmet Keskin','Barış Kıyak','Bayram Ege Pehlivan','Çetin Çoşgun','Fatih Acun','Hakim Alican','İsa Topal','Sevdin Özen','Seyfettin Topal'],
+ne:'Marmara Park AVM inşaatında işçilerin yatakhane olarak kullandığı naylon çadırlarda gece yangın çıktı. Yaklaşık 200 işçinin kaldığı şantiyede 11 işçi çadırdan çıkamayarak yanarak öldü.',
+ih:['İşçiler, barınmaya elverişsiz, acil çıkışı bile olmayan naylon çadırlarda kalmaya zorlandı.','Yangının elektrik tesisatındaki kısa devreden çıktığı belirlendi.','Bir bilirkişi raporu ölen işçileri kusurlu buldu; sonraki raporda şirket ortakları ve iş güvenliği uzmanı kusurlu bulundu.'],
+on:['Şantiyelerde insanca ve yangına dayanıklı barınma','Barınma yerlerinde acil çıkış ve elektrik güvenliği','İşveren ve ana yüklenicinin sorumlu tutulması'],
+dv:'2015\'teki ilk kararda AVM genel müdürü dahil 6 sanık beraat etti. Yargıtay cezaları bozdu, beraatleri onadı; dava yıllarca yeniden görüldü.',
+de:'',
+k:[['Bianet: İşveren beraat etti','https://bianet.org/haber/11-iscinin-oldugu-esenyurt-davasi-nda-isveren-beraat-etti-165931'],['BirGün: Esenyurt\'ta adalet mücadelesi','https://www.birgun.net/haber/esenyurt-ta-adalet-mucadelesi-suruyor-220416'],['Diken: Bilirkişiden U dönüşü','https://www.diken.com.tr/?p=750376']]},
+{id:'kozlu2013',c:'maden',t:'Kozlu metan püskürmesi',d:'2013-01-07',dt:'7 Ocak 2013',y:'Kozlu, Zonguldak',o:8,
+ne:'TTK Kozlu ocağında, yerin 630 metre altında taşeron firmanın galeri açtığı bölümde ani metan püskürmesi oldu. Taşeron firmanın 8 işçisi öldü, 8 işçi yaralandı.',
+ih:['İddianameye göre ocak birinci sınıf gazlı ocaktı ve ani gaz boşalması tehlikesi biliniyordu.','Bu tür yerlerde zorunlu olan kontrol sondajlarının yeterince yapılmadığı belirtildi.'],
+on:['Gazlı ocaklarda zorunlu ilerleme sondajı','Taşeron çalışmalarında asıl işverenin denetimi'],
+dv:'2019\'da taşeron firma yöneticilerine 8 yıl 4 ay, dönemin müessese müdürüne 3 yıl 4 ay hapis verildi; bazı cezalar para cezasına çevrildi. Anayasa Mahkemesi kararıyla dönemin TTK üst yönetimi de yargılanmaya başlandı.',
+de:'Müessese müdürü, para cezasının taksitleri bitmeden TTK genel müdürlüğüne getirildi; Amasra faciası sırasında da bu görevdeydi.',
+k:[['Evrensel: TTK yetkililerine para cezası','https://www.evrensel.net/haber/377607/8-iscinin-oldugu-maden-kazasinda-ttk-yetkililerine-para-cezasi-verildi'],['Cumhuriyet: Yöneticiler yargılanıyor','https://www.cumhuriyet.com.tr/turkiye/odullendirilen-ttk-yoneticileri-yeniden-yargilanacak-madencinin-annesinden-adalet-cagrisi-1995632'],['Sözcü: Taksit bitmeden genel müdür','https://www.sozcu.com.tr/yonettigi-madende-8-isci-oldu-cezayi-24-taksitte-odedi-genel-mudur-oldu-wp7422488']]},
+{id:'sirvan',c:'maden',t:'Şirvan bakır madeni heyelanı',d:'2016-11-17',dt:'17 Kasım 2016',y:'Madenköy, Şirvan, Siirt',o:16,
+ne:'Açık işletme bakır madeninde şev kaydı; 16 işçi toprak altında kaldı. Son işçiye 26 gün sonra ulaşılabildi.',
+ih:['Bilirkişi raporuna göre bir ay önce heyelan uyarısı yapılmış, önlem alınmamıştı.','Aynı madende Temmuz 2016\'da da bir heyelan yaşanmıştı.','Denetim görevini yerine getirmediği saptanan kamu görevlileri hakkında dava açılmadı.'],
+on:['Şev hareketlerinin sürekli izlenmesi ve uyarıda çalışmanın durdurulması','Önceki heyelan sonrası bağımsız inceleme'],
+dv:'11 sanık hakkında taksirle ölüme neden olmaktan dava açıldı; tutuklu sanıkların hepsi ilk duruşmada tahliye edildi.',
+de:'Faciadan sonra madende çalışan 450 taşeron işçinin iş sözleşmesi feshedildi.',
+k:[['BirGün: Şirvan 1 yıldır adalet bekliyor','https://www.birgun.net/haber/sirvan-1-yildir-adalet-bekliyor-190967'],['Medyascope: Yine göçük','https://medyascope.tv/2016/11/18/sirvan-yine-gocuk-yine-cinayet/'],['Bianet: İhmaller derlemesi','https://bianet.org/haber/devletin-korudugu-sirketler-goz-gore-gore-ihmaller-katliamlar-303895']]},
+{id:'olcer',c:'bina',t:'Bozkurt Ölçer Apartmanı',d:'2021-08-11',dt:'11 Ağustos 2021',y:'Bozkurt, Kastamonu',o:20,
+ne:'Batı Karadeniz\'deki selde Ezine Çayı taştı; çayın kenarına üç yıl önce yapılmış 8 katlı Ölçer Apartmanı yıkıldı. 17 kişi öldü, 3 kişi hiç bulunamadı. Ölenler arasında yaz tatili için memleketlerine gelen aileler ve çocuklar vardı.',
+ih:['Bina dere yatağına, sonradan dolgu yapılmış bataklık bir zemine yapıldı; müteahhidin kendi oturduğu bina ise kaya zemindeydi ve ayakta kaldı.','Binanın selden önce riskli olduğu biliniyordu; bir sakin duvardaki çatlak için uyarmıştı.','Taşkın yatağının imara açılmasında belediye ve kamu kurumlarının sorumluluğu tartışıldı.'],
+on:['Dere ve taşkın yataklarının imara kapatılması','Zemin etüdüne göre yapı izni','Dere ıslahında taşkın yatağının daraltılmaması'],
+dv:'Müteahhit hakkında 15 yıla kadar hapis istendi; tutuklanan müteahhit ilk duruşmada tahliye edildi. İmar izni veren kamu görevlileri yargılanmadı.',
+de:'Aynı müteahhidin dere yatağındaki diğer binası olan Rüya Apartmanı selden sonra kontrollü yıkıldı.',
+k:[['NTV: Müteahhide tahliye','https://www.ntv.com.tr/turkiye/kastamonudaki-selde-17-kisinin-oldugu-apartmaninmuteahhidine-tahliye,7WK8KB8nSUisKTF3ynbpgw'],['Halk TV: Bozkurt\'un Veli Göçer\'i','https://halktv.com.tr/makale/bozkurtun-veli-goceri-tahliye-edildi-677082'],['BirGün: Belediye başkanının açıklaması','https://www.birgun.net/haber/bozkurt-belediye-baskani-coken-apartman-toprakta-muteahhitin-evi-kaya-zeminde-insa-edilmis-355757']]},
+{id:'ilic',c:'maden',t:'İliç Çöpler altın madeni',d:'2024-02-13',dt:'13 Şubat 2024',y:'İliç, Erzincan',o:9,
+p:['Adnan Keklik','Kenan Öz','Ramazan Çimen','Uğur Yıldız','Abdurrahman Şahin','Fahrettin Keklik','Mehmet Kazar','Şaban Yılmaz','Hüseyin Kara'],
+ne:'Anagold Madencilik\'e ait Çöpler Altın Madeni\'nde yığın liç alanı çöktü; yaklaşık 10 milyon metreküp siyanürlü toprak kaydı. 9 işçi toprak altında kaldı; cenazelerine aylar içinde, farklı tarihlerde ulaşılabildi.',
+ih:['Bilirkişi raporları şirketin Türkiye yöneticisi ve yönetim kurulu başkanı dahil 13 kişiyi asli, 26 kişiyi tali kusurlu buldu.','Facianın ardından mahkeme madenin genişleme projesine verilen ÇED olumlu kararını iptal etti.','Davada bir bilirkişinin sorumlu şirketin danışmanı olduğu ortaya çıktı.'],
+on:['Yığın liç alanlarının sürekli ve bağımsız izlenmesi','Kayma belirtisinde çalışmanın durdurulması','ÇED süreçlerinde bilimsel ve bağımsız inceleme'],
+dv:'43 sanık “taksirle ölüme neden olma” ve çevreyi kirletmekten yargılanıyor. Savcı 13 sanık için bilinçli taksirden ceza istedi. Mahkeme yeni bilirkişi raporu bekliyor; dava sürüyor.',
+de:'Maden, iki yılı aşkın bir aranın ardından 2026\'da geçici izinle yeniden üretime başladı. Facianın ardından 187 işçi işten çıkarıldı.',
+k:[['Bianet: 2. yılında yargılamalar','https://bianet.org/haber/2-yilinda-ilic-maden-faciasi-yargilamalarinda-son-durum-ne-316690'],['Bianet: İhmaller derlemesi','https://bianet.org/haber/devletin-korudugu-sirketler-goz-gore-gore-ihmaller-katliamlar-303895'],['Cumhuriyet: Yeni bilirkişi kararı','https://www.cumhuriyet.com.tr/turkiye/bilirkisi-sorumlu-sirketin-danismani-cikmisti-9-iscinin-oldugu-ilic-davasinda-yeni-bilirkisi-raporu-karari-2495221']]},
+{id:'zsr',c:'is',t:'Balıkesir mühimmat fabrikası patlaması',d:'2024-12-24',dt:'24 Aralık 2024',y:'Kavaklı, Karesi, Balıkesir',o:11,
+ne:'ZSR Patlayıcı A.Ş.\'nin kapsül üretim bölümünde sabah patlama oldu ve bina çöktü. 8\'i kadın 11 işçi öldü, 7 kişi yaralandı.',
+ih:['Bilirkişi raporuna göre patlama, üretim biriminde üst üste istiflenmiş kapsüllerin infilak etmesiyle gerçekleşti.','Savcılık patlamanın ihmal kaynaklı olduğunu belirtti.','Bakanlar fabrikanın en son Ağustos\'ta denetlendiğini ve sorun bulunmadığını açıkladı.'],
+on:['Patlayıcı malzemenin üretim alanında istiflenmemesi','Kişi ve miktar sınırlarına uyulması','Denetimlerin gerçekten riskleri ölçmesi'],
+dv:'Şirket müdür vekili, patlayıcı mesul müdürü, üretim müdürü ve iş güvenliği müdürü yargılandı; 4 sanığa düşük cezalar verildi. Şirketin üst yöneticileri yargılanmadı.',
+de:'',
+k:[['Bianet: Fabrika en son Ağustos\'ta denetlenmiş','https://bianet.org/haber/bakanlar-balikesirde-patlamanin-yasandigi-fabrika-en-son-agustos-ta-denetlenmis-303002'],['soL: Patronlar yargılanmadı','https://haber.sol.org.tr/haber/11-isci-yasamini-yitirmisti-zrs-fabrikasi-patronlari-yargilanmadi-saniklara-odul-gibi-cezalar'],['Medyascope: İddianame','https://medyascope.tv/2025/02/11/11-iscinin-hayatini-kaybettigi-faciaya-iliskin-iddianame-hazirlandi/']]},
+{id:'kure',c:'maden',t:'Küre bakır madeni yangını',d:'2004-09-08',dt:'8 Eylül 2004',y:'Küre, Kastamonu',o:19,
+ne:'Etibank adına çalışan STFA\'nın yürüttüğü maden tüneli inşaatında, 115 metre derinlikte kaynak yapılırken yangın çıktı. Tüneldeki yoğun duman yüzünden 19 işçi öldü, 19 işçi yaralandı.',
+ih:['Yaralı bir işçiye göre kaynaktan çıkan kıvılcım madene giden bantlara sıçradı ve tutuştu.','Bilirkişi olarak görevlendirilen iş müfettişleri işveren firmayı “yüzde 100 kusurlu” buldu.'],
+on:['Yer altında kaynak öncesi yanıcı malzemenin uzaklaştırılması ve yangın nöbetçisi','Duman yayılmasına karşı kaçış planı ve kendi kendini kurtarma maskesi'],
+dv:'Kamuya açık bir dava sonucu bulunamadı.',de:'',
+k:[['Hürriyet: Tünel yangını faciası','https://www.hurriyet.com.tr/gundem/tunel-yangini-faciasi-19-olu-255930'],['BirGün: Yüzde yüz kusur','https://www.birgun.net/haber/yuzde-yuz-katliam-22138'],['Bianet: Maden yangınında 19 işçi öldü','https://bianet.org/haber/maden-yangininda-19-isci-oldu-42732']]},
+{id:'gediz',c:'maden',t:'Gediz grizu faciası',d:'2005-04-21',dt:'21 Nisan 2005',y:'Gökler, Gediz, Kütahya',o:18,
+ne:'Gökler beldesindeki yeraltı kömür ocağında grizu patladı. Biri maden mühendisi 18 çalışan öldü.',
+ih:['Maden Mühendisleri Odası\'nın raporuna göre ocakta havalandırma bacası yapılmamıştı.','Ocaktaki tek fan, gürültü yaptığı gerekçesiyle gece kapatılıyordu.','Kazadan bir hafta önce madenciler gaz zehirlenmesiyle hastaneye kaldırılmış, buna rağmen önlem alınmamıştı.','İşletmede mühendis ve işçilerin düşük ücretle çalıştırıldığı belirlendi.'],
+on:['Havalandırmanın kesintisiz çalışması','Gaz zehirlenmesi gibi uyarılarda ocağın kapatılması'],
+dv:'Kamuya açık bir dava sonucu bulunamadı.',de:'',
+k:[['BirGün: Göz göre göre ölüme gitmişler','https://www.birgun.net/haber/goz-gore-gore-olume-gitmisler-23265'],['Bianet: Maden Mühendisleri, kazalar artıyor','https://bianet.org/haber/maden-muhendisleri-kazalar-artiyor-60051']]},
+{id:'afyon',c:'diger',ev:[['afyon2','Patlamanın ardından cephanelik'],['afyon1','Hayatını kaybeden 25 asker']],t:'Afyon cephanelik patlaması',d:'2012-09-05',dt:'5 Eylül 2012',y:'Ataköy, Afyonkarahisar',o:25,
+ne:'Kara Kuvvetleri\'ne bağlı mühimmat depo komutanlığında, el bombalarının depolandığı cephanelikte çalışılırken patlama oldu. 2 astsubay, 2 uzman çavuş ve 21 er olmak üzere 25 asker öldü.',
+ih:['Bilirkişi raporuna göre Susurluk\'tan getirilen ve muayene edilmeden depoya konan mühimmatın 45 gün içinde muayene edilmesi gerekirken yapılmadı.','Depolarda maşası koli bandıyla bağlanmış el bombaları bulunduğu tespit edildi.','Mühimmatın birkaç gün içinde, eğitimden geçmemiş askerlerle sayılıp tasnif edilmesi emredildi.'],
+on:['Mühimmatın yalnızca eğitimli personelle, kurallara uygun taşınması','Muayene ve istifleme sürelerine uyulması'],
+dv:'Dava askerî mahkemede başladı, sonra sivil mahkemeye geçti; Afyon 1. Ağır Ceza Mahkemesi üç rütbeliye ceza verdi. Bir raporda depoda bulunmaması gereken bir patlayıcının izine rastlanması sabotaj iddialarını gündeme getirdi.',
+de:'',
+k:[['Diken: 25 asker ihmal ve kusur kurbanı','https://www.diken.com.tr/?p=162940'],['Bianet: Davanın avukatı anlattı','https://bianet.org/haber/25-askerin-oldugu-cephaneligi-kamyon-farlari-aydinlatiyordu-193187'],['Karar: Koli bantlı el bombası','https://www.karar.com/koli-bantli-el-bombasina-25-sehit-11860']]},
+{id:'bocek',c:'diger',t:'Böcek ailesi',d:'2025-11-13',dt:'13 Kasım 2025',y:'Fatih, İstanbul',o:4,
+p:['Servet Böcek','Çiğdem Böcek','Kadir Muhammet Böcek, 6','Masal Böcek, 3'],
+ne:'Almanya\'dan tatile gelen dört kişilik aile, Fatih\'te kaldıkları otelde yapılan ilaçlamada kullanılan zehirli maddeden etkilendi. Anne ve iki çocuk 13 Kasım\'da, baba 17 Kasım\'da hastanede öldü.',
+ih:['Otelde böcek şikâyeti üzerine ruhsatsız bir firmaya ilaçlama yaptırıldı; kullanılan maddede alüminyum fosfit bulunduğu belirlendi.','İddianameye göre aile ambulansa ulaşmaya çalıştı, ancak otelin kapısı kilitli olduğu için dışarı çıkamadı.','Aynı firmanın Nisan 2025\'te bir evde yaptığı ilaçlamanın ardından 3 yaşındaki Karan Yazıcı\'nın da öldüğü ortaya çıktı.'],
+on:['Fosfin üreten ilaçların yalnızca yetkili kişilerce, boş binalarda kullanılması','İlaçlama yapılan odaya ve yakınına kimsenin yerleştirilmemesi','Ruhsatsız ilaçlama firmalarının denetimi'],
+dv:'26 Haziran 2026\'da ilaçlama firmasının sahibi ve oğluna 18\'er yıl, otel sahibine 13 yıl 4 ay hapis verildi.',
+de:'Olayın ardından Fatih\'te ilaçlama nedeniyle zehirlenen başka turistler de olduğu ortaya çıktı.',
+k:[['NTV: Böcek ailesi davasında karar','https://www.ntv.com.tr/turkiye/bocek-ailesi-davasinda-karar-cikti-1730220'],['Medyascope: Karar açıklandı','https://medyascope.tv/2026/06/26/bocek-ailesinin-olumune-iliskin-davada-karar-aciklandi/'],['Milliyet: Aynı firmanın önceki ölümü','https://www.milliyet.com.tr/gundem/7-ay-once-3-yasindaki-karan-simdi-bocek-ailesi-ayni-ilaclama-firmasinin-olum-zinciri-ortaya-cikti-7489235']]},
+{id:'silikozis',c:'is',t:'Kot kumlama işçileri ve silikozis',d:'2009-03-01',dt:'2004–2026',y:'İstanbul atölyeleri, Bingöl Karlıova',o:47,
+ne:'Kotlara eskitme görünümü vermek için merdiven altı atölyelerde kumlama yapan, çoğu 15–25 yaşlarındaki gençler, tedavisi olmayan silikozis hastalığına yakalandı. Kayıt altına alınan hasta sayısı 1.380\'i buldu; en az 47 işçi öldü. Ölümler, yöntem yasaklandıktan yıllar sonra da sürüyor: yalnızca Bingöl Karlıova\'da ölenlerin sayısı 2026\'da 32\'ye çıktı.',
+ih:['Uzmanlara göre ölümler maske ve havalandırmayla önlenebilirdi.','Danıştay, atölyelerde denetim yapılmaması ve önlem alınmaması nedeniyle Çalışma Bakanlığı İş Teftiş Kurulu başkanının sorumlu olduğunu belirtti.','Atölyelerin çoğu kayıt dışı ve denetimsizdi.'],
+on:['Silika tozuna maruz kalan işlerde zorunlu koruma ve sağlık taraması','Kayıt dışı atölyelerin kapatılması','Markaların tedarik zincirinden sorumlu tutulması'],
+dv:'Toplu bir dava yok. Kot kumlama 2009\'da yasaklandı; işçilerin tedavi haklarına ilişkin düzenleme yapıldı.',
+de:'Kot Kumlama İşçileri Dayanışma Komitesi\'nin mücadelesiyle yöntem yasaklandı ve hastalar ücretsiz tedavi hakkı kazandı.',
+k:[['Bianet: Ölümün 47. adı','https://bianet.org/yazi/olumun-47-adi-ismail-sahin-127334'],['Karar: Silikozis can almaya devam ediyor','https://www.karar.com/guncel-haberler/kot-kumlama-yasakti-ama-silikozis-can-almaya-devam-ediyor-bir-isci-daha-2050052'],['Bianet: Maske ve havalandırmayla önlenebilir','https://bianet.org/yazi/kot-kumlamadan-olumler-maske-ve-havalandirmayla-onlenebilir-109199']]},
+{id:'kuryeler',c:'is',t:'Moto kuryeler',d:'2025-12-31',dt:'2021–2025',y:'Türkiye geneli',o:265,
+ne:'Sipariş yetiştirmeye çalışan moto kuryelerin ölümleri resmi istatistiklerde ayrıca sayılmıyor. Kurye Haber, İSİG Meclisi ve Kurye Hakları Derneği\'nin kayıtlarına göre 2021\'de en az 32, 2022\'de 58, 2023\'te 68, 2024\'te 63, 2025\'te 44 kurye çalışırken öldü. 2025\'te ölenlerin yüzde 61\'i 18–28 yaşındaydı; 4\'ü çocuktu.',
+ih:['Hız ve süre baskısı, uzun çalışma saatleri','Kayıt dışı ve sigortasız çalıştırma; ölenlerin yarısı dijital platformlarda çalışıyordu.','Yollardaki çukur ve bozukluklar gibi belediye ihmalleri'],
+on:['Teslimat süresi baskısının yasaklanması','Platform kuryelerinin işçi statüsünde ve sigortalı çalışması','Çocukların kuryelik yapmasının fiilen önlenmesi','Kurye ölümlerinin resmi olarak kayda alınması'],
+dv:'Toplu bir dava yok; tek tek ölümler genellikle trafik kazası olarak işlem görüyor.',
+de:'',
+k:[['BirGün: 2025\'te en az 44 kurye','https://www.birgun.net/haber/2025-te-en-az-44-kurye-yasamini-yitirdi-683999'],['Bianet: 2024\'te 63 ölüm','https://bianet.org/haber/2024te-kuryelik-63-olum-cozulmeyen-sorunlar-303824'],['Bianet: Önceki yılların verileri','https://bianet.org/yazi/1-mayis-a-giderken-moto-kuryeler-ne-istiyor-294819'],['Bianet: Belediye ihmalleri kuryeleri öldürüyor','https://bianet.org/yazi/kostebek-yuvasi-sehirler-belediye-ihmalleri-kuryeleri-olduruyor-318269']]},
+{id:'collolar',c:'maden',fit:1,t:'Çöllolar kömür sahası heyelanı',d:'2011-02-10',dt:'6 ve 10 Şubat 2011',y:'Afşin-Elbistan, Kahramanmaraş',o:11,
+ne:'Afşin-Elbistan B Termik Santrali\'ne kömür sağlayan açık ocakta dört gün arayla iki heyelan oldu. İlkinde 1, ikincisinde 10 işçi toprak altında kaldı. Ölen 11 işçiden 9\'unun cenazesine yıllar sonra bile ulaşılamadı.',
+ih:['İlk heyelandan sonra sahada çalışma sürdürüldü; dört gün sonra çok daha büyük bir kayma yaşandı.','Jeoloji ve Maden Mühendisleri Odaları kaza sonrası organizasyon ve koordinasyonda ciddi zaaflar tespit etti.','Davaya giren son bilirkişi raporu ikinci heyelanın öngörülemez olduğunu ileri sürdü; aileler raporu sanıkları aklamak olarak değerlendirdi.'],
+on:['İlk kaymadan sonra sahanın tamamen boşaltılması','Şev hareketlerinin sürekli izlenmesi'],
+dv:'İşletmeci şirketten 9, EÜAŞ\'tan 14 kişi bilinçli taksirden yargılandı. Yıllar süren davada verilen cezalar aileleri tatmin etmedi; bir ailenin açtığı davada manevi tazminata hükmedildi.',
+de:'Aileler yıllarca “cenazelerimizi verin” diye çağrı yaptı.',
+k:[['BirGün: İşçiler toprak altında, adalet kayıp','https://www.birgun.net/haber/isciler-toprak-altinda-adalet-kayip-101235'],['BirGün: Bilirkişi skandalı','https://www.birgun.net/haber/collolar-davasinda-bilirkisi-skandali-108293'],['Cumhuriyet: Afşin\'de 11 ölüme ceza','https://www.cumhuriyet.com.tr/haber/afsinde-11-olume-24-ay-taksitli-ceza-663223']]},
+{id:'sanko',c:'diger',t:'SANKO Hastanesi yoğun bakım yangını',d:'2020-12-19',dt:'19 Aralık 2020',y:'Gaziantep',o:12,
+ne:'Özel SANKO Üniversitesi Hastanesi\'nin Covid-19 yoğun bakım ünitesinde sabaha karşı yüksek akım oksijen cihazından kaynaklanan patlama ve yangın çıktı. 20 yataklı ünitede yatan hastalardan en az 12\'si öldü.',
+ih:['Merkezi oksijen sistemi yüksek akıma yetmeyince yoğun bakım odalarına büyük oksijen tüpleri getirildiği ortaya çıktı.','Patlama riskine ilişkin Sağlık Bakanlığı uyarı yazısının hastanelere olaydan yalnızca bir gün önce gönderildiği öğrenildi.'],
+on:['Oksijen yoğun ortamlarda tüp ve cihaz güvenliği','Yoğun bakımlarda yangına karşı tahliye planı'],
+dv:'Adli ve idari soruşturma başlatıldı; kamuya açık bir dava sonucu bulunamadı.',de:'',
+k:[['Sözcü: 9 kişi göz göre göre ölmüş','https://www.sozcu.com.tr/hastanedeki-patlamada-9-kisi-goz-gore-gore-olmus-wp6174500'],['BirGün: Bakanlıktan ihmal açıklaması','https://www.birgun.net/haber/koca-dan-hastanedeki-patlamayla-ilgili-ihmal-aciklamasi-327348'],['Posta: Ölü sayısı 12\'ye yükseldi','https://www.posta.com.tr/gaziantepte-yogun-bakimdaki-patlamada-olenlerin-sayisi-12ye-yukseldi-2293877']]},
+{id:'palmiye',c:'bina',t:'Kahramanmaraş Palmiye Sitesi',d:'2023-02-06',dt:'6 Şubat 2023',y:'Kahramanmaraş',o:150,
+ne:'Şehit Abdullah Çavuş Mahallesi\'ndeki 6 bloklu Palmiye Sitesi\'nin 3 bloğu ilk depremde yıkıldı. 150 kişi öldü, 16 kişi yaralandı.',
+ih:['Davada sitenin zemin etüdünün “göz kararıyla” yapıldığı ortaya çıktı.','Bilirkişi raporlarında kamu görevlilerinin de asli kusurlu olduğu belirlendi.'],
+on:['Gerçek zemin etüdü yapılmadan yapı ruhsatı verilmemesi','Kamu görevlilerinin de yargılanması'],
+dv:'Haziran 2025\'te müteahhit Ali Babaoğlu 21 yıl 9 ay, firari müteahhit Hacı Mehmet Ersoy 18 yıl 8 ay hapis aldı. İstinaf cezaları onadı.',de:'',
+k:[['Medyascope: Palmiye Sitesi kararı','https://medyascope.tv/2025/06/26/depremde-151-kisiye-mezar-olan-palmiye-sitesi-davasinda-karar-muteahhitlere-18-yil-ile-21-yil-arasi-degisen-hapis-cezasi/'],['DHA: Davada karar','https://www.dha.com.tr/gundem/150-kisinin-oldugu-palmiye-sitesi-davasinda-2-saniga-hapis-cezasi-2666857'],['NTV: Zemin etüdü göz kararı','https://www.ntv.com.tr/galeri/turkiye/depremde-150-kisiye-mezar-olmustu-zemin-etudu-goz-karari-yapilmis,Y-tFx4td-ESQhEf0GtYNaQ']]},
+{id:'galeria',c:'bina',t:'Diyarbakır Galeria Sitesi',d:'2023-02-06',dt:'6 Şubat 2023',y:'Diyarbakır',o:89,
+ne:'6 Şubat depremlerinde Diyarbakır\'daki Galeria Sitesi yıkıldı; 89 kişi öldü.',
+ih:['Yargılamada binanın yapımında bir ihmaller zinciri olduğu ortaya kondu.'],
+on:['Yapı denetimin bağımsız ve yerinde yapılması','Deprem bölgesinde mevcut binaların performans analizi'],
+dv:'3 müteahhit ve inşaat mühendisi 17 yıl 6\'şar ay hapis aldı.',de:'',
+k:[['NTV: İhmaller zinciri felaketi getirdi','https://www.ntv.com.tr/turkiye/galeri-ihmaller-zinciri-felaketi-getirdi-6-subat-sonrasi-gozler-yargi-surecinde-1710426']]},
+{id:'fuatkoku',c:'bina',t:'Antakya Fuat Koku Sitesi',d:'2023-02-06',dt:'6 Şubat 2023',y:'Odabaşı, Antakya, Hatay',o:69,
+ne:'6 Şubat depremlerinde Antakya\'daki Fuat Koku Sitesi yıkıldı; 69 kişi öldü.',
+ih:['Yakınlarını kaybedenlerin açtığı tazminat davasında ilk bilirkişi raporu belediyeler, bakanlık ve AFAD\'a toplam yüzde 31 kusur verdi.','Yeni raporla kamu kurumlarının kusuru yüzde 20\'ye indirildi.'],
+on:['Belediyelerin iskân ve denetim sorumluluğunu gerçekten yerine getirmesi'],
+dv:'Ceza davası sürüyor; tutuksuz sanıkların bir kısmı duruşmalara katılmadı. İdare mahkemesindeki tazminat davası da devam ediyor.',de:'',
+k:[['Cumhuriyet: Tazminat davasında kusur oranı','https://www.cumhuriyet.com.tr/turkiye/fuat-koku-sitesi-nin-tazminat-davasi-kamu-kurumlarinin-kusuru-yuzde-31-den-yuzde-20-ye-indirildi-2524674'],['BirGün: Deprem davaları','https://www.birgun.net/haber/6-subat-deprem-davalari-tepki-ceken-karar-ve-savunmalar-628757']]},
+{id:'cemilcapar',c:'bina',t:'Antakya Cemil Çapar Apartmanı',d:'2023-02-06',dt:'6 Şubat 2023',y:'Antakya, Hatay',o:52,
+ne:'6 Şubat depremlerinde Antakya\'daki Cemil Çapar Apartmanı yıkıldı; 52 kişi öldü.',
+ih:['Hatay 3. Ağır Ceza Mahkemesi\'nin gerekçeli kararında ölümlere depremin değil, binadaki kusurların yol açtığı vurgulandı.'],
+on:['Projeye uygun yapım ve yerinde denetim'],
+dv:'Hatay 3. Ağır Ceza Mahkemesi kararını verdi; gerekçeli kararda “Deprem değil, kusur öldürdü” tespiti yer aldı. Ekim 2026\'da istinaf, bilirkişi raporları arasındaki çelişkiler giderilmediği ve bazı sanıkların telefon kayıtları incelenmediği için bazı beraat kararlarını bozdu; dosya yeniden yargılanacak.',de:'',
+k:[['BirGün: Deprem değil, kusur öldürdü','https://www.birgun.net/haber/mahkemenin-gerekceli-karari-deprem-degil-kusur-oldurdu-693076'],['Evrensel: İstinaf kararı bozdu','https://www.evrensel.net/haber/6003295/istinaf-cemil-capar-apartmani-davasinda-karari-bozdu-yeniden-bilirkisi-raporu-alinacak-ve-hts-kayitlari-incelenecek']]},
+{id:'zumrutadiyaman',c:'bina',t:'Adıyaman Zümrüt Apartmanı',d:'2023-02-06',dt:'6 Şubat 2023',y:'Merkez, Adıyaman',o:36,
+ne:'Atatürk Bulvarı\'ndaki Zümrüt Apartmanı 6 Şubat depremlerinde yıkıldı; 36 kişi öldü, 19 kişi yaralandı.',
+ih:['Sanıklar arasında kamu görevlileri de vardı; mahkeme bir kısmını kusurlu buldu.'],
+on:['Belediye denetimlerinin gerçek risk tespitine dayanması'],
+dv:'Ağustos 2026\'da kamu görevlileri dahil 5 sanığa “iyi hal” indirimiyle 6 yıl 8 ay ile 13 yıl 4 ay arası hapis verildi; 6 sanık beraat etti.',de:'',
+k:[['Evrensel: 5 sanığa iyi hal indirimi','https://www.evrensel.net/haber/5998134/36-kisinin-oldugu-zumrut-apartmani-davasi-5-saniga-iyi-hal-indirimi-verildi']]},
+{id:'trendgarden',c:'bina',t:'Malatya Trend Garden Rezidans',d:'2023-02-06',dt:'6 Şubat 2023',y:'Yeşilyurt, Malatya',o:31,
+ne:'6 Şubat depremlerinde Malatya\'daki Trend Garden Rezidans yıkıldı; 31 kişi öldü, 5 kişi yaralandı.',
+ih:['Mahkeme müteahhidi, statik proje müellifini ve rezidans sahiplerini kusurlu buldu.'],
+on:['Statik projenin bağımsız denetimi','Uygulamanın projeye uygunluğunun şantiyede kontrolü'],
+dv:'Mayıs 2025\'te müteahhit ve statik proje müellifi 12 yıl 6\'şar ay, rezidans sahipleri 17 yıl 6\'şar ay hapis aldı. Yurt dışındaki firari sanığa da gıyabında 17 yıl 6 ay verildi.',de:'',
+k:[['Evrensel: Firari sanığa gıyabında ceza','https://www.evrensel.net/haber/5991783/trend-garden-rezidans-davasi-firari-saniga-giyabinda-17-yil-6-ay-hapis']]},
+{id:'ergun',c:'bina',t:'Malatya Ergün Apartmanı',d:'2023-02-06',dt:'6 Şubat 2023',y:'Yeşilyurt, Malatya',o:27,
+ne:'6 Şubat depremlerinde Malatya\'daki Ergün Apartmanı yıkıldı; 27 kişi öldü, 21 kişi yaralandı.',
+ih:['Mahkeme binanın yapımında sorumluluğu bulunan 7 sanığı kusurlu buldu.'],
+on:['Yapı denetimin müteahhitten bağımsızlığı'],
+dv:'7 sanığa hapis verildi; 3 sanığın hükümle birlikte tutuklanmasına karar verildi.',de:'',
+k:[['NTV: Ergün Apartmanı kararı','https://www.ntv.com.tr/turkiye/27-kisi-olmustu-ergun-apartmani-davasinda-7-saniga-hapis-1708454']]},
+{id:'yildizailesi',c:'bina',fit:1,t:'Emir ve Atlas',d:'2023-02-06',dt:'6 Şubat 2023',y:'Antakya, Hatay',o:6,p:['Emir, 10','Atlas, 13'],
+ne:'Antakya\'da kaçak yapılmış bir bina 6 Şubat depreminde yıkıldı ve 6 kişi öldü. Ölenler arasında 10 yaşındaki Emir ile 13 yaşındaki ağabeyi Atlas da vardı.',
+ih:['Bina kaçak olarak yapılmıştı.'],
+on:['Kaçak yapıların yıkılması ya da güçlendirilmesi','İmar barışıyla kaçak binaların yasallaştırılmaması'],
+dv:'Davanın tek tutuklu sanığı olan müteahhide cezada indirim uygulandı ve bir yıl dolmadan tahliye edildi. Anne karara tepki gösterdi.',de:'',
+k:[['NTV: Müteahhide ödül gibi ceza','https://www.ntv.com.tr/turkiye/alti-kisi-oldu-bir-yil-hapis-yatmadi-muteahhide-odul-gibi-cezaya-acili-anneden-tepki-1706946']]},
+{id:'hamidiye',c:'bina',t:'Kahramanmaraş Hamidiye Sitesi',d:'2023-02-06',dt:'6 Şubat 2023',y:'Kahramanmaraş',o:146,
+ne:'Hamidiye Sitesi\'nin 1A ve 1C blokları 6 Şubat depremlerinde yıkıldı. Mahkeme kayıtlarına göre 146 kişi öldü; bazı haberlerde bu sayı 148 olarak geçiyor.',
+ih:['Sitenin müteahhidi aynı dönemde belediyenin Fen İşleri Müdürü olarak da çalışıyordu.','Müteahhit duruşmada asıl müteahhidin kendisi olduğunu, kardeşinin kooperatif başkanlığının yalnızca kâğıt üzerinde kaldığını söyledi.'],
+on:['Belediye görevlilerinin denetledikleri işlerde müteahhit olamaması','İmar kararlarının teknik denetimin yerine geçmemesi'],
+dv:'Mayıs 2026\'da müteahhit Ahmet Kara 21 yıl hapis aldı; aralarında beş belediye çalışanının da olduğu 15 sanık beraat etti. Gerekçeli kararda kamu görevlilerinin beraatine imar komisyonu kararı gerekçe gösterildi. Kara, Ebrar Sitesi Güvenç Apartmanı davasında da 17 yıl 6 ay almıştı.',
+de:'Müşteki avukatları tek sanığa ceza verilip diğerlerinin beraat etmesine tepki gösterdi.',
+k:[['Cumhuriyet: Beraat kararının gerekçesi','https://www.cumhuriyet.com.tr/turkiye/depremde-148-kisiye-mezar-olan-hamidiye-sitesi-davasinda-kamu-gorevlilerine-verilen-beraat-kararinin-gerekcesi-aciklandi-2523186'],['İşçi Haber: Hamidiye kararı','https://www.iscihaber.net/gundem/kahramanmaras-depremlerinde-146-kisini-oldugu-hamidiye-sitesi-davasinda-karar-aciklandi/227320'],['BirGün: Asıl müteahhit bendim','https://www.birgun.net/haber/hamidiye-sitesi-davasinda-tutuklu-ahmet-kara-asil-muteahhit-bendim-kardesim-kagit-uzerinde-baskan-654113']]},
+{id:'bilge',c:'bina',t:'Osmaniye Bilge Sitesi',d:'2023-02-06',dt:'6 Şubat 2023',y:'Esenevler, Osmaniye',o:105,
+ne:'İki bloklu Bilge Sitesi\'nin A Bloku 6 Şubat depreminde saniyeler içinde yıkıldı. 27\'si bebek ve çocuk olmak üzere 105 kişi öldü, 6 kişi yaralandı.',
+ih:['Fenni mesul, belediyenin kat maliklerine binayı 1998 deprem yönetmeliğine göre güçlendirme tebligatı yaptığını, ancak güçlendirmenin yapılmadığını söyledi.','Binanın yapıldığı dönemde imar biriminde görevli olan, sonradan belediye başkanı olan Kadir Kara da yargılandı.'],
+on:['Güçlendirme tebligatlarının takip edilip uygulatılması','Riskli yapıların zorunlu olarak boşaltılması'],
+dv:'Dönemin imar görevlisi ve sonraki belediye başkanı Kadir Kara, bir belediye çalışanı ve iki fenni mesul 21\'er yıl aldı; Kara karardan iki gün sonra tahliye edildi, sonra yeniden tutuklandı. İstinaf 21\'er yıllık cezaları onadı; yeniden yargılamada müteahhitlere 15 yıl verildi. Haziran 2026\'da Yargıtay Cumhuriyet Başsavcılığı Kara ve bir belediye çalışanı için beraat istedi; son karar Yargıtay\'da.',
+de:'Tahliye kararları Meclis gündemine taşındı.',
+k:[['Diken: Dört sanığa 21\'er yıl','https://www.diken.com.tr/?p=1519440'],['Evrensel: Yargıtay savcısı beraat istedi','https://www.evrensel.net/haber/5987414/bilge-sitesi-davasi-yargitay-savcisi-21-yil-alan-mhp-li-eski-belediye-baskanina-beraat-istedi'],['NTV: Fenni mesulün savunması','https://www.ntv.com.tr/galeri/turkiye/105-kisiye-mezar-olan-bilge-sitesinin-fenni-mesulu-sucu-kat-maliklerine-atti,JSt1e1rnm06fwy9Ah4VgKA']]},
+{id:'hisami',c:'bina',t:'Diyarbakır Hisami Apartmanı',d:'2023-02-06',dt:'6 Şubat 2023',y:'Diyarbakır',o:100,
+ne:'Diyarbakır\'daki Hisami Apartmanı 6 Şubat depremlerinde yıkıldı; 100 kişi öldü.',
+ih:['Mahkeme sanıkları bilinçli taksirle birden fazla kişinin ölümüne neden olmaktan sorumlu buldu.'],
+on:['Projeye uygun yapım ve bağımsız yapı denetimi'],
+dv:'Sanıklar 17 yıl 6\'şar ay hapis aldı.',de:'',
+k:[['Habertürk: Hisami Apartmanı kararı','https://www.haberturk.com/100-kisiye-mezar-olmustu-hisami-apartmani-davasinda-karar-cikti-3722556']]},
+{id:'alpargun',c:'bina',t:'Adana Hasan Alpargün Apartmanı',d:'2023-02-06',dt:'6 Şubat 2023',y:'Güzelyalı, Çukurova, Adana',o:96,
+ne:'Depremin merkezinden uzaktaki Adana\'da, Hasan Alpargün Apartmanı ilk depremde yıkıldı; 96 kişi öldü.',
+ih:['Yerel mahkeme iki kez müteahhidin ölümleri öngörüp kabullendiğine, yani “olası kast”la hareket ettiğine hükmetti.'],
+on:['Uzak illerde de deprem yönetmeliğine eksiksiz uyulması','Denetim raporlarının yerinde doğrulanması'],
+dv:'Adana 12. Ağır Ceza Mahkemesi Eylül 2024\'te müteahhide olası kasttan 62 kez müebbet ve 865 yıl hapis verdi. İstinaf kararı bozdu; yerel mahkeme Ekim 2025\'te aynı cezada direndi. Nisan 2026\'da istinaf ikinci kez bozdu ve suçu bilinçli taksir sayarak cezayı 22 yıl 6 aya indirdi.',
+de:'Aileler “adalet enkaz altında” diyerek karara tepki gösterdi. Yerel mahkemenin olası kast kararı, diğer deprem davaları için emsal olarak görülmüştü.',
+k:[['Medyascope: İlk karar','https://medyascope.tv/2024/09/27/alpargun-apartmani-davasinda-karar-cikti/'],['BirGün: İstinaf ikinci kez bozdu','https://www.birgun.net/haber/istinaf-olasi-kast-kararini-ikinci-kez-bozdu-hasan-alpargun-apartmani-davasinda-cezai-indirim-707166'],['Milliyet: 62 kez müebbetten 22 yıla','https://www.milliyet.com.tr/gundem/yaptigi-apartman-96-kisiye-mezar-olmustu-karar-degisti-62-kez-muebbetten-22-yila-7574633']]},
+{id:'tutar',c:'bina',t:'Adana Tutar Apartmanı',d:'2023-02-06',dt:'6 Şubat 2023',y:'Adana',o:63,
+ne:'Adana\'daki Tutar Apartmanı 6 Şubat depremlerinde yıkıldı; 63 kişi öldü.',
+ih:['Mahkeme, zemin kattaki dairede tadilat yaptırdıkları öne sürülen iki kişi hakkında savcılığa suç duyurusunda bulunulmasına karar verdi.'],
+on:['Taşıyıcı sistemi etkileyen tadilatların yasaklanması ve denetlenmesi'],
+dv:'Ekim 2025\'te üç tutuklu sanık 15\'er yıl hapis aldı.',de:'',
+k:[['NTV: Tutar Apartmanı kararı','https://www.ntv.com.tr/turkiye/63-kisiye-mezar-olmustu-tutar-apartmani-davasinda-3-saniga-15er-yil-hapis,pFiNb_Hwz0-kHq6YEBqySA']]},
+{id:'emre',c:'bina',t:'Gaziantep Emre Apartmanı',d:'2023-02-06',dt:'6 Şubat 2023',y:'Batıkent, Şehitkamil, Gaziantep',o:49,
+ne:'Gaziantep\'teki Emre Apartmanı 6 Şubat depremlerinde yıkıldı; 49 kişi öldü.',
+ih:['Müteahhitler, mühendis ve mimar binanın yıkılmasından sorumlu bulundu.'],
+on:['Proje müelliflerinin ve şantiye denetiminin gerçekten bağımsız olması'],
+dv:'Sanıklar 16 yıl 3 ay ile 17 yıl 6 ay arasında hapis ve 2 yıl meslekten men aldı; mahkeme tutuklu sanıkların tahliyesine karar verdi.',de:'Tahliye kararı ailelerin tepkisini çekti.',
+k:[['Sözcü: Emre Apartmanı davasında tahliye','https://www.sozcu.com.tr/49-kisiye-mezar-olan-emre-apartmani-davasinda-saniklara-tahliye-p266071']]},
+{id:'serdarbey',c:'bina',t:'Kahramanmaraş Serdarbey Apartmanı',d:'2023-02-06',dt:'6 Şubat 2023',y:'Kahramanmaraş',o:48,
+ne:'Kahramanmaraş\'taki Serdarbey Apartmanı 6 Şubat depremlerinde yıkıldı; 48 kişi öldü.',
+ih:['Binanın müteahhidi tutuksuz yargılandı.'],
+on:['Yapı denetimin müteahhitten bağımsız olması'],
+dv:'Ekim 2024\'te müteahhit Ali Serdar Kazancı 13 yıl 4 ay hapis aldı.',de:'',
+k:[['NTV: Serdarbey Apartmanı kararı','https://www.ntv.com.tr/turkiye/48-kisiye-mezar-olan-sedarbey-apartmani-davasinda-karar-cikti-muteahhide-13-yil-4-ay-hapis,PyZthRNdzEWMyXvKaZsRmA']]},
+{id:'saidbey',c:'bina',t:'Kahramanmaraş Said Bey Sitesi',d:'2023-02-06',dt:'6 Şubat 2023',y:'Dulkadiroğlu, Kahramanmaraş',o:46,
+ne:'Said Bey Sitesi 6 Şubat depremlerinde yıkıldı; 46 kişi öldü. Haberlerin bir kısmında sayı 45 olarak geçiyor.',
+ih:['Gerekçeli kararda sanıkların deprem bölgesinde olduklarını bildikleri halde görevlerini yerine getirmedikleri vurgulandı.','Müteahhit binanın zemin yüzünden yıkıldığını savundu.'],
+on:['Deprem bölgesinde zemin etüdünün ve yapım denetiminin eksiksiz yapılması'],
+dv:'Sanıklara 5 ile 11 yıl arasında hapis verildi; cezalarda adli sicillerinin temiz olması gerekçesiyle indirim uygulandı.',de:'',
+k:[['Evrensel: Said Bey gerekçeli karar','https://www.evrensel.net/haber/6008754/said-bey-sitesi-davasinda-gerekceli-karar-aciklandi-46-kisiye-mezar-olan-binada-temiz-sicil-indirimi'],['BirGün: Deprem davaları','https://www.birgun.net/haber/6-subat-deprem-davalari-tepki-ceken-karar-ve-savunmalar-628757']]},
+{id:'samibey',c:'bina',t:'Adana Sami Bey Apartmanı',d:'2023-02-06',dt:'6 Şubat 2023',y:'Güzelyalı, Çukurova, Adana',o:40,
+ne:'Adana\'daki Sami Bey Apartmanı 6 Şubat depremlerinde yıkıldı; 40 kişi öldü, 2 kişi yaralandı. Bir aile tek başına 17 yakınını kaybetti.',
+ih:['Hayatta kalanlardan biri binanın “depreme dayanıklı” diye pazarlandığını anlattı.','Müteahhit depremin ertesi günü yurt dışına kaçtı; aylar sonra Tayland\'dan iade edildi.'],
+on:['Satış reklamlarında yapılan dayanıklılık iddialarının denetlenmesi'],
+dv:'Dava sürüyor; müteahhit Abdullah Aybaba tutuklu. Diğer sanık müteahhit yurt dışında firari.',de:'',
+k:[['Evrensel: Tutukluluğa devam','https://www.evrensel.net/haber/5999177/40-kisinin-oldugu-sami-bey-apartmani-davasi-muteahhitin-tutukluluguna-devam-karari'],['Duvar English: Depreme dayanıklı diye satıldı','https://www.duvarenglish.com/feb-6-survivor-says-collapsed-building-that-killed-40-marketed-as-quake-resistant-news-64503']]},
+{id:'dundar',c:'bina',t:'Diyarbakır Dündar Apartmanı',d:'2023-02-06',dt:'6 Şubat 2023',y:'Diyarbakır',o:38,
+ne:'Diyarbakır\'daki Dündar Apartmanı 6 Şubat depremlerinde yıkıldı; 38 kişi öldü.',
+ih:['Mahkeme binanın iki müteahhidini kusurlu buldu.'],
+on:['Yapı denetimin müteahhitten bağımsız olması'],
+dv:'Mayıs 2024\'te iki tutuklu müteahhit 13 yıl 4\'er ay hapis aldı.',de:'',
+k:[['NTV: Dündar Apartmanı kararı','https://www.ntv.com.tr/turkiye/38-kisiye-mezar-olan-dundar-apartmani-davasinda-karar,ybZDiXzVeEihvBxtVtx3TQ']]},
+{id:'ezgi',c:'bina',t:'Kahramanmaraş Ezgi Apartmanı',d:'2023-02-06',dt:'6 Şubat 2023',y:'Kahramanmaraş',o:35,
+ne:'Kahramanmaraş\'taki Ezgi Apartmanı 6 Şubat depremlerinde yıkıldı; 35 kişi öldü.',
+ih:['Binanın zemin katındaki pastanenin işletmecileri kolon kestikleri gerekçesiyle yargılandı.','Belediyenin imar ve şehircilik birimindeki görevliler de ceza aldı.'],
+on:['Ticari dükkânlarda taşıyıcı kolonlara dokunulmasının denetlenmesi ve yasaklanması'],
+dv:'Depremden sonra yaklaşık iki yıl firari kalan ve her biri için yüzlerce yıl hapis istenen pastane işletmecileri 8\'er yıl aldı ve tahliye edildi; savcılık tahliyeye itiraz etti. Fenni mesule 6 yıl 8 ay, üç belediye görevlisine 4 yıl 5 ay 10 gün hapis verildi.',de:'',
+k:[['NTV: 8\'er yıl hapis ve tahliye','https://www.ntv.com.tr/gundem/ezgi-apartmani-saniklarina-8er-yil-hapis-ve-tahliye-1741296'],['Habertürk: Ezgi Apartmanı kararı','https://www.haberturk.com/gundem/ezgi-apartmani-davasinda-karar-3911694']]},
+{id:'bulutlar',c:'bina',t:'Malatya Bulutlar Sitesi',d:'2023-02-06',dt:'6 Şubat 2023',y:'Malatya',o:31,
+ne:'Malatya\'daki Bulutlar Sitesi\'nin A ve B blokları 6 Şubat depremlerinde yıkıldı; 31 kişi öldü.',
+ih:['Mahkeme müteahhidin yanında üç belediye görevlisini de kusurlu buldu.'],
+on:['Belediye ruhsat ve iskân denetiminin gerçekten yapılması'],
+dv:'Müteahhit 11 yıl 6 ay, dönemin üç belediye görevlisi 7 yıl 6\'şar ay hapis aldı; üç sanık beraat etti.',de:'',
+k:[['Diken: Bulutlar Sitesi kararı','https://www.diken.com.tr/31-kisinin-oldugu-bulutlar-sitesi-davasi-uc-saniga-beraat-muteahhite-115-yil-hapis/']]},
+{id:'beluk',c:'bina',t:'Adana Beluk Apartmanı',d:'2023-02-06',dt:'6 Şubat 2023',y:'Güzelyalı, Çukurova, Adana',o:10,
+ne:'Adana\'daki Beluk Apartmanı\'nın A Bloku 6 Şubat depremlerinde yıkıldı; 10 kişi öldü.',
+ih:['Mahkeme kusurlu imalat ve ruhsat sürecindeki ihmalleri tespit etti; ruhsat ve denetimde görev alan belediye çalışanları da yargılandı.','Gerekçeli kararda sanıkların sonucu öngördüğü, ama kabullendiklerine dair delil bulunmadığı yazıldı.'],
+on:['Ruhsat sürecinde teknik kontrollerin eksiksiz yapılması'],
+dv:'Temmuz 2026\'da üç sanık 15\'er yıl hapis aldı ve tutuklandı; iki belediye görevlisi 6\'şar yıl aldı, üç sanık beraat etti. Mahkeme olası kast talebini kabul etmedi; sanıklar pişmanlık göstermediği için iyi hal indirimi de uygulanmadı.',de:'',
+k:[['Evrensel: Beluk Apartmanı kararı','https://www.evrensel.net/haber/5990782/beluk-apartmani-davasinda-karar-cikti-uc-saniga-15-yil-hapis-ve-tutuklama'],['Cumhuriyet: Gerekçeli karar','https://www.cumhuriyet.com.tr/turkiye/depremde-yikilan-beluk-apartmani-kararinin-gerekcesi-aciklandi-sonucu-ongorduler-ancak-kabullendiklerine-dair-delil-yok-2525847']]},
+{id:'atillaeren',c:'bina',t:'Antakya Atilla Eren Apartmanı',d:'2023-02-06',dt:'6 Şubat 2023',y:'Aşağıekinci, Antakya, Hatay',o:219,
+ne:'Atilla Eren Apartmanı 6 Şubat depremlerinde yıkıldı ve 219 kişiye mezar oldu.',
+ih:['İddianamedeki bilirkişi raporuna göre binada kullanılan betonun kalitesi, olması gerekenin yarısı kadardı.','Binanın müteahhit firması Öz Burak İnşaat\'ın Hatay\'da yaptığı Buket Apartmanı, Akademi City, Elçiler Apartmanı ve Alya Uçar Apartmanı da depremde yıkıldı. Aileler müteahhide “ölüm müteahhidi” diyor.','Firari sanık müteahhit Ahmet Canbaz\'ın Antalya\'da ifadesi alındıktan sonra serbest bırakıldığı ortaya çıktı.'],
+on:['Beton kalitesinin şantiyede bağımsız laboratuvarlarca test edilmesi','Aynı firmanın diğer yapılarının da riskli yapı taramasına alınması'],
+dv:'Hatay 5. Ağır Ceza Mahkemesi\'nde, 3\'ü tutuklu 11 sanık bilinçli taksirle birden fazla kişinin ölümüne neden olmaktan yargılanıyor. Dava sürüyor.',de:'',
+k:[['Cumhuriyet: Beton kalitesi yarısı','https://www.cumhuriyet.com.tr/turkiye/depremde-219-kisiye-mezar-olmustu-atilla-eren-apartmani-davasinda-2224792'],['BirGün: Sanıklardan tahliye talebi','https://www.birgun.net/haber/depremde-219-kisiye-mezar-olan-atilla-eren-apartmani-davasinda-saniklardan-tahliye-talebi-646796'],['soL: Firari müteahhit serbest bırakılmış','https://haber.sol.org.tr/haber/219-kisinin-oldugu-atilla-eren-apartmani-davasi-firari-muteahhit-ifadenin-ardindan-serbest']]},
+{id:'buket',c:'bina',t:'Antakya Buket Apartmanı',d:'2023-02-06',dt:'6 Şubat 2023',y:'Aşağıekinci, Antakya, Hatay',o:94,
+ne:'İnönü Bulvarı\'ndaki Buket Apartmanı 6 Şubat depremlerinde yerle bir oldu; 94 kişi öldü.',
+ih:['Binanın müteahhidi Hikmet Günsay\'ın firması Öz Burak İnşaat, Atilla Eren Apartmanı\'nı da yapmıştı.','Müteahhit savunmasında suçu olmadığına inandığını söyledi.'],
+on:['Yapı denetim firmalarının müteahhitten bağımsızlığı'],
+dv:'Müteahhitler, şantiye şefi ve yapı denetim yetkilileri yargılanıyor. Müteahhit Nisan 2025\'te “uzun tutukluluk” gerekçesiyle bu davada tahliye edildi; Atilla Eren davasındaki tutukluluğu sürüyor.',de:'',
+k:[['Cumhuriyet: Uzun tutukluluk gerekçesiyle tahliye','https://www.cumhuriyet.com.tr/turkiye/depremde-94-kisinin-hayatini-kaybettigi-buket-apartmaninin-muteahhidi-2319238'],['Diken: Buket Apartmanı davası','https://www.diken.com.tr/?p=1565744']]},
+{id:'hakimbey',c:'bina',t:'Malatya Hakimbey Apartmanı',d:'2023-02-06',dt:'6 Şubat 2023',y:'Battalgazi, Malatya',o:78,
+ne:'Battalgazi\'deki Hakimbey Apartmanı 6 Şubat\'taki ilk depremde yıkıldı. Aralarında milli basketbolcu Nilay Aydoğan\'ın da bulunduğu 78 kişi öldü.',
+ih:['Binada ölenlerden birinin depremden üç yıl önce, 26 Ocak 2020\'de verdiği bir dilekçe davada gündeme geldi; mahkemenin istediği belge Çevre ve Şehircilik İl Müdürlüğü\'nden gönderilmedi.','Aileler binanın otopark kısmının su aldığını anlattı.','Bölge İdare Mahkemesi, il çevre ve şehircilik müdürü hakkında soruşturma izni verilmesine karar verdi.'],
+on:['Yurttaşların bina güvenliği başvurularına zamanında yanıt verilmesi','Bürokratların da sorumluluğunun soruşturulabilmesi'],
+dv:'Aralık 2025\'te tutuksuz yargılanan 6 sanıktan ikisi 17 yıl 6\'şar ay, ikisi 10\'ar yıl hapis aldı; iki sanık beraat etti.',de:'Aileler soruşturmanın eksik kaldığını söyledi.',
+k:[['DHA: Hakimbey kararı','https://www.dha.com.tr/gundem/78-kisinin-oldugu-hakimbey-apartmani-davasinda-4-sanik-ceza-aldi-2-saniga-ise-beraat-2784524'],['Sözcü: Davada yeni gelişme','https://www.sozcu.com.tr/hakimbey-apartmani-davasinda-yeni-gelisme-p171167'],['24 Saat: Çevre şehircilik müdürü için soruşturma izni','https://www.24saatgazetesi.com/deprem-sorusturmalarinda-ilk-istinaf-malatya-cevre-sehircilik-muduru-icin-sorusturma-izni-istedi']]},
+{id:'hunkar',c:'bina',t:'Kahramanmaraş Hünkar Apartmanı',d:'2023-02-06',dt:'6 Şubat 2023',y:'Kayabaşı, Dulkadiroğlu, Kahramanmaraş',o:77,
+ne:'Deliklitaş Caddesi\'ndeki Hünkar Apartmanı 6 Şubat depremlerinde yıkıldı; 77 kişi öldü. Bazı haberlerde sayı 84 olarak geçiyor.',
+ih:['Statik proje müellifi binanın yıkılmasını depremin ivmesine bağladı.'],
+on:['Kamu görevlilerinin ruhsat ve denetimdeki sorumluluğunun da yargılanması'],
+dv:'Mayıs 2026\'da müteahhit Osman Kala 12 yıl 2 ay 20 gün hapis aldı; kamu görevlileri dahil diğer sanıklar beraat etti.',de:'Aileler cezanın az olmasına ve kamu görevlilerinin ceza almamasına tepki gösterip karara itiraz edeceklerini açıkladı.',
+k:[['Habertürk: Müteahhide 12 yıl','https://www.haberturk.com/77-kisiye-mezar-olan-binanin-muteahhidine-12-yil-hapis-3884137'],['soL: Kamu görevlilerine beraat','https://haber.sol.org.tr/haber/hunkar-apartmani-davasinda-karar-muteahhit-osman-kalaya-12-yil-hapis-kamu-gorevlilerine']]},
+{id:'yonca',c:'bina',t:'Osmaniye Yonca Sitesi B Blok',d:'2023-02-06',dt:'6 Şubat 2023',y:'Merkez, Osmaniye',o:52,
+ne:'Osmaniye\'deki Yonca Sitesi\'nin B Bloku 6 Şubat depremlerinde yıkıldı; 52 kişi öldü.',
+ih:['İddianamedeki bilirkişi görüşüne göre bina; projelendirmedeki eksiklikler, yetersiz malzeme, uygulama ve işçilik hataları ile yetersiz yapı denetimi yüzünden yıkıldı.','Müteahhit, zemin etüdü yaptırmayan belediyeyi suçladı; belediye görevlileri de sorumluluğu kabul etmedi.'],
+on:['Zemin etüdü yapılmadan ruhsat verilmemesi'],
+dv:'İmar müdürlüğündeki eski görevliler de davaya dahil edildi. Mahkeme, aralarında kamu görevlilerinin de olduğu 4 sanığa 12 ile 15 yıl arasında hapis verdi.',de:'',
+k:[['24 Saat: Yonca Sitesi kararı','https://www.24saatgazetesi.com/depremde-52-kisiye-mezar-olmustu-yonca-sitesi-davasinda-kamu-gorevlilerinin-de-oldugu-4-saniga-12-15-yil-hapis-cezasi'],['Memurlar.net: İddianame','https://www.memurlar.net/haber/1090322/depremde-52-kisiye-mezar-olan-yonca-sitesi-iddianamesi-kan-dondurdu.html']]},
+{id:'furkan',c:'bina',t:'Nizip Furkan Apartmanı',d:'2023-02-06',dt:'6 Şubat 2023',y:'Nizip, Gaziantep',o:51,
+ne:'Nizip\'teki Furkan Apartmanı 6 Şubat depremlerinde yıkıldı; 51 kişi öldü.',
+ih:['Savcılık apartmanın müteahhitleri ve mühendisleri hakkında 22 yıl 6\'şar aya kadar hapis istedi.'],
+on:['Proje ve şantiye denetiminin bağımsız yapılması'],
+dv:'Temmuz 2024\'te mühendis iyi hal indirimiyle 16 yıl 8 ay hapis aldı; diğer sanıkların bir kısmı beraat etti. Karar açıklanırken aileler sinir krizi geçirdi.',de:'',
+k:[['Milliyet: Beraat kararları tepkiye yol açtı','https://www.milliyet.com.tr/gundem/51-kisinin-oldugu-furkan-apartmani-davasinda-karar-cikti-beraat-kararlari-tepkiye-yol-acti-7158401']]},
+{id:'badisaba',c:'bina',t:'Kahramanmaraş Bad-ı Saba Konutları',d:'2023-02-06',dt:'6 Şubat 2023',y:'Güneşevler, Dulkadiroğlu, Kahramanmaraş',o:42,
+ne:'Vezir Hoca Bulvarı\'ndaki Bad-ı Saba Konutları\'nın A Bloku 6 Şubat\'taki ilk depremde yıkıldı; 42 kişi öldü, 17 kişi yaralandı.',
+ih:['Binanın müteahhidi aynı zamanda statik proje müellifi ve şantiye şefiydi; yani kendi yaptığı işi kendisi denetliyordu.','Bilirkişi raporunda müteahhit asli kusurlu bulundu.','Müteahhit, deprem döneminde iktidar partisinin Dulkadiroğlu ilçe başkanıydı.'],
+on:['Müteahhitlik, proje müellifliği ve şantiye şefliğinin aynı kişide toplanmasının yasaklanması'],
+dv:'12 sanıklı davada tüm sanıklar için 22 yıl 6\'şar aya kadar hapis isteniyor. Davanın tek tutuklu sanığı olan müteahhit, Ağustos 2026\'da ev hapsi ve yurt dışı çıkış yasağıyla tahliye edildi. Dava sürüyor.',de:'Üç çocuğunu ve annesini kaybeden bir baba tahliyeye tepki gösterdi.',
+k:[['BirGün: Tek tutuklu sanık tahliye edildi','https://www.birgun.net/haber/42-kisinin-oldugu-bad-i-saba-konutlari-davasi-tek-tutuklu-sanik-tahliye-edildi-727149'],['Cumhuriyet: Tahliye kararı','https://www.cumhuriyet.com.tr/turkiye/depremde-42-kisi-olmustu-bad-i-saba-konutlari-davasinda-tahliye-karari-2526028'],['Memurlar.net: Müteahhit tahliye oldu','https://www.memurlar.net/haber/1174480/42-canin-kaybinda-yargilanan-muteahhit-tahliye-oldu.html']]},
+{id:'ozlembayraktar',c:'bina',t:'Türkoğlu Özlem Bayraktar Apartmanı',d:'2023-02-06',dt:'6 Şubat 2023',y:'Türkoğlu, Kahramanmaraş',o:29,
+ne:'Türkoğlu\'ndaki Özlem Bayraktar Apartmanı 6 Şubat depremlerinde yıkıldı; 29 kişi öldü, 13 kişi yaralandı.',
+ih:['Üç ayrı üniversiteden akademisyenlerin hazırladığı bilirkişi raporları müteahhit ve şantiye şefi başta olmak üzere sanıkları kusurlu buldu.','Müteahhidin avukatı, müvekkilinin 14 bina yaptığını ve yalnızca birinin yıkıldığını savundu.'],
+on:['Yapı denetimin müteahhitten bağımsız olması'],
+dv:'Davanın tek tutuklu sanığı olan müteahhit Kadir Atmaca da tahliye edildi. Dava sürüyor.',de:'',
+k:[['24 Saat: Tek tutuklu sanık tahliye edildi','https://www.24saatgazetesi.com/ozlem-bayraktar-apartmani-davasinda-tek-tutuklu-sanik-olan-muteahhit-kadir-atmaca-da-tahliye-edildi'],['BirGün: Deprem davaları','https://www.birgun.net/haber/6-subat-deprem-davalari-tepki-ceken-karar-ve-savunmalar-628757']]},
+{id:'silifke',c:'mesem',pf:['silifke_cemal','silifke_mehmet','silifke_alperen'],t:'Silifke gençlik kampında boğulan üç öğrenci',d:'2025-06-01',dt:'1 Haziran 2025',y:'Silifke, Mersin',o:3,p:['Cemal Emre Kurt, 17','Mehmet Erdem Akdeniz, 17','Alperen Bayraktar, 17'],
+ne:'Ankara Sincan Erkunt Mesleki Eğitim Merkezi öğrencileri, Gençlik ve Spor Bakanlığı\'na bağlı Maliye Gençlik Kampı\'na getirildi. Denize giren öğrencilerden 6\'sı akıntıya kapıldı. Cemal Emre Kurt ile Mehmet Erdem Akdeniz boğuldu; hastaneye kaldırılan Alperen Bayraktar da birkaç gün sonra öldü.',
+ih:['Öğrenciler kamp alanındaki güvenlik şeridini aşarak denize girdi; Bakan Tekin öğrencilerin “bir boşluktan faydalanarak” kamp alanından uzaklaştığını söyledi.','Eğitim sendikaları, kamp müdürü ve cankurtaranın bölgedeki akıntıyı bildiğini öne sürdü.','Mecliste kaç öğretmenin refakat ettiği ve kampta kaç sertifikalı cankurtaran olduğu soruldu.'],
+on:['Kamplarda yeterli sayıda sertifikalı cankurtaran ve sürekli gözetim','Akıntılı bölgelerde denize girişin fiziksel olarak engellenmesi'],
+dv:'Adli ve idari soruşturma başlatıldı; kamuya açık bir dava sonucu bulunamadı.',de:'',
+k:[['Halk TV: Bakanlığın kampı öğrencilere mezar oldu','https://halktv.com.tr/gundem/bakanligin-kampi-ogrencilere-mezar-oldu-iki-ogrenci-bogularak-oldu-943943h'],['soL: Üçüncü öğrenci de öldü','https://haber.sol.org.tr/haber/mesemde-yine-olum-bu-kez-bakanligin-genclik-kampinda-3-ogrenci-denizde-bogularak-yasamini'],['Cumhuriyet: Meclis gündeminde','https://www.cumhuriyet.com.tr/siyaset/meb-in-kampinda-hayatini-kaybeden-2-ogrenci-meclis-gundeminde-2407042']]},
+{id:'omergirgin',c:'cocuk',t:'Ömer Girgin',a:15,d:'2023-12-11',dt:'Aralık 2023',y:'Körfez, Kocaeli',o:1,
+ne:'Körfez\'deki bir kaporta-boya atölyesinde çırak olarak çalışıyordu. 30 Kasım\'da atölyede ısınmak için sobayı yakarken dökülen tiner parladı ve Ömer alevler içinde kaldı. 11 gün hastanede kaldıktan sonra öldü. Cenazesi memleketi Ağrı\'da toprağa verildi.',
+ih:['Ömer stajyer değildi; kaporta atölyesinde sigortasız çırak olarak çalıştırılıyordu.','Habere göre olaydan yalnızca beş gün önce işe başlamıştı.','Yanıcı tiner, ısınmak için soba yakılan bir ortamda bulunuyordu.'],
+on:['15 yaşındaki çocukların sigortasız çalıştırılmasının denetimle önlenmesi','Boya atölyelerinde açık alevli ısıtmanın yasaklanması'],
+dv:'Kamuya açık bir dava sonucu bulunamadı.',de:'Ailesi, yoksulluk yüzünden okuyamadığını anlattı.',
+k:[['soL: Ulaş, Ömer, Zekai ve Arda','https://haber.sol.org.tr/haber/ulas-omer-zekai-ve-arda-daha-kac-cocuk-stajda-olecek-389278'],['Nokta: Körfez\'de soba yüzünden hayatını kaybetti','https://www.noktagazetesi.com.tr/korfezde-oldu-soba-yuzunden-hayatini-kaybetti'],['İSİG: Bir çocuk işçinin ardından','https://isigmeclisi.org/20954-bir-cocuk-iscinin-ardindan-odesmeden-bitmez-bu-omur']]},
+{id:'necipfazil',c:'cocuk',t:'Necip Fazıl Çırak',a:17,d:'2025-04-18',dt:'Nisan 2025',y:'Atakum, Samsun',o:1,
+ne:'Özel bir meslek lisesinin elektrik-elektronik bölümünde 12. sınıf öğrencisiydi. Staj yaptığı elektrik firmasının çalıştığı bir inşaatta seyyar merdivende çalışırken ikinci kattan birinci kata düştü ve hastanede öldü.',
+ih:['17 yaşındaki stajyer, inşaatta seyyar merdivenle yüksekte çalıştırıldı.'],
+on:['Stajyerlerin yüksekte çalışmasının yasaklanması','İnşaatlarda korkuluk ve iskele zorunluluğunun denetlenmesi'],
+dv:'Kamuya açık bir dava sonucu bulunamadı.',de:'',
+k:[['Halk TV: İnşaattan düşen stajyer','https://halktv.com.tr/gundem/insaattan-dusen-17-yasindaki-stajyer-lise-ogrencisi-yasamini-yitirdi-930641h'],['İz Gazete: 17 yaşındaki öğrenciye veda','https://www.izgazete.net/stajda-insaattan-duserek-hayatini-kaybetmisti-17-yasindaki-ogrenciye-veda']]},
+{id:'turhan',c:'cocuk',t:'Turhan Karabulut',a:16,d:'2025-06-28',dt:'28 Haziran 2025',y:'Isparta',o:1,
+ne:'Isparta Endüstri Meslek Lisesi öğrencisiydi. Okullar kapanınca staj yapmaya başladığı traktör bayisinde, tamire getirilen bir traktörün römork aparatıyla uğraşırken boynu traktörle aparat arasına sıkıştı.',
+ih:['16 yaşındaki stajyer, ağır iş makinesinin hareketli parçalarında çalıştırıldı.'],
+on:['Stajyerlerin ağır makine bakım-onarımından uzak tutulması','Staj yerlerinde usta gözetiminin zorunlu tutulması'],
+dv:'Soruşturma başlatıldı; kamuya açık bir dava sonucu bulunamadı.',de:'',
+k:[['Türkiye: Römorka sıkışan stajyer','https://www.turkiyegazetesi.com.tr/3-sayfa/16-yasindaydi-traktorun-romorkuna-boynu-sikisan-stajyer-hayatini-kaybetti-1126977']]},
+{id:'mehmetdalli',c:'cocuk',t:'Mehmet Dallı',a:17,d:'2025-07-10',dt:'Temmuz 2025',y:'Tavşanlı, Kütahya',o:1,
+ne:'Tavşanlı Mesleki ve Teknik Anadolu Lisesi metal bölümü 12. sınıf öğrencisiydi. Staj yaptığı metal firmasıyla bir ilaç fabrikası inşaatının çatısında metal çatı malzemesi kurarken düştü. 15 gün yoğun bakımda kaldıktan sonra öldü.',
+ih:['17 yaşındaki stajyer, fabrika inşaatında çatı montajında çalıştırıldı.'],
+on:['Stajyerlerin çatı ve yüksekte çalışmasının yasaklanması','Çatı işlerinde yaşam hattı ve emniyet kemeri zorunluluğu'],
+dv:'Kamuya açık bir dava sonucu bulunamadı.',de:'',
+k:[['Hürriyet: İnşaattan düşen stajyer','https://www.hurriyet.com.tr/gundem/aci-haber-insattan-dusen-stajyer-ogrenci-yasam-mucadelesini-kaybetti-42869034'],['soL: Bir meslek liseli daha','https://haber.sol.org.tr/haber/bir-meslek-liseli-daha-cinayetinde-yasamini-yitirdi-komunist-ogretmenlerden-aciklama-399693']]},
+{id:'esmanur',c:'cocuk',kz:1,t:'Esma Nur Aydın',a:17,d:'2025-08-05',dt:'5 Ağustos 2025',y:'Tuzla, İstanbul',o:1,
+ne:'Lise öğrencisiydi. 22 Temmuz sabahı staj yaptığı işyerine gitmek için yaya geçidinden karşıya geçerken hızla gelen bir cip ona çarptı. Sürücü olay yerinden kaçtı. Esma Nur 14 gün yoğun bakımda kaldıktan sonra öldü. Ailesinin tek çocuğuydu.',
+ih:['Kaza tespit tutanağında sürücü tam kusurlu, Esma Nur kusursuz bulundu.'],
+on:['Okul ve sanayi bölgelerindeki yaya geçitlerinde hız denetimi'],
+dv:'Sürücü olaydan iki gün sonra yakalandı. İddianamede sürücü için 6 yıla kadar hapis istendi.',de:'',
+k:[['NTV: Esmanur kusursuz, sürücü tam kusurlu','https://www.ntv.com.tr/turkiye/staja-giden-genc-kizi-hayattan-koparan-kaza-esmanur-kusursuz-cansu-tam-kusurlu-cikti,-zxhO2oDB0aARZtr7A65Zg'],['İşçi Haber: Yoğun bakımda can verdi','https://www.iscihaber.net/istanbul/lise-ogrencisi-yogun-bakimda-can-verdi-firar-eden-surucu-yakalandi/174049']]},
+{id:'hilalozdemir',c:'cocuk',kz:1,t:'Hilal Özdemir',a:15,d:'2025-08-30',dt:'30 Ağustos 2025',y:'Sarıyer, İstanbul',o:1,
+ne:'Lise öğrencisiydi. Boğaziçi Üniversitesi Güney Kampüsü\'ndeki bir düğün organizasyonunda günübirlik garson olarak çalışıyordu. Ayrılmak istediği 20 yaşındaki eski sevgilisi kampüse “düğüne geldim” diyerek girdi ve onu ruhsatsız bir tabancayla öldürdü.',
+ih:['15 yaşındaki bir çocuk, organizasyon şirketinde günübirlik garson olarak çalıştırılıyordu.','24 suç kaydı olan saldırgan, güvenlik görevlilerine yalan söyleyerek ve aracıyla kampüse silahla girebildi.','Ailesi, Hilal\'in takip edildiğini daha önce fark etmişti.'],
+on:['Çocukların gece organizasyonlarında çalıştırılmasının önlenmesi','Takip ve tehdit şikâyetlerinde koruma tedbirinin hızla uygulanması','Kampüs girişlerinde araç ve silah kontrolü'],
+dv:'Saldırgan aynı silahla kendini öldürdüğü için ceza davası açılmadı.',de:'Öğrenciler ve kadın örgütleri İstanbul ve Ankara\'da yürüdü; Ankara\'daki eyleme polis müdahale etti.',
+k:[['Sözcü: Kadınlar Hilal için yürüdü','https://www.sozcu.com.tr/kadinlar-katledilen-hilal-icin-yurudu-p218396'],['CNN Türk: Katil kampüse böyle girmiş','https://www.cnnturk.com/video/turkiye/hilal-ozdemirin-katili-bogazicine-dugune-geldim-diyerek-girmis-2330348'],['DHA: Son yolculuğuna uğurlandı','https://www.dha.com.tr/gundem/eski-sevgilisi-tarafindan-oldurulen-hilal-ozdemir-son-yolculuguna-ugurlandi-2710441']]},
+{id:'zahra',c:'cocuk',kz:1,t:'Zahra Hosseini',a:17,d:'2025-12-22',dt:'Aralık 2025',y:'Karaman OSB',o:1,
+ne:'Afganistanlı bir çocuk işçiydi. Karaman Organize Sanayi Bölgesi\'ndeki bir soğuk hava deposu ve üretim tesisinde çalışırken eşarbını plastik enjeksiyon makinesine kaptırdı. İSİG Meclisi, 2025\'te çalışırken ölen 91. çocuk olarak duyurdu.',
+ih:['Makinenin hareketli parçalarında koruyucu bulunmadığı anlaşılıyor.','Göçmen bir çocuk, sanayi tesisinde makine başında çalıştırılıyordu.'],
+on:['Makinelerde koruyucu kapak ve acil durdurma','Göçmen çocukların kayıt dışı çalıştırılmasının denetlenmesi'],
+dv:'Kamuya açık bir dava sonucu bulunamadı.',de:'',
+k:[['Evrensel: Eşarbını makineye kaptıran Zahra','https://www.evrensel.net/haber/589828/calisirken-olen-91-cocuk-esarbini-makineye-kaptiran-zahra-hayatini-kaybetti']]},
+{id:'sahinkardesler',c:'cocuk',kz:1,t:'Zerda ve Gülseren Şahin',d:'2026-07-02',dt:'2 Temmuz 2026',y:'Gemerek, Sivas',o:2,p:['Zerda Şahin, 13','Gülseren Şahin, 15'],
+ne:'Kahramanmaraş Andırın\'dan aileleriyle mevsimlik tarım işçisi olarak gelen kız kardeşler, yazları çadırda kalıyordu. Ablaları Gülistan\'la birlikte çamaşır yıkamak için Kızılırmak kıyısına gittiler; akıntı birden şiddetlenince suya kapıldılar. Gülistan kurtarıldı, Zerda ile Gülseren kurtarılamadı.',
+ih:['Mevsimlik işçi aileleri çadırlarda, temiz suya ve çamaşır imkânına erişimi olmadan yaşıyordu.','13 ve 15 yaşındaki iki çocuk, aileleriyle birlikte tarlada çalışmak için okuldan uzakta tutuluyordu.'],
+on:['Mevsimlik işçi barınma alanlarında su, tuvalet ve çamaşır imkânı','Mevsimlik işçi çocuklarının eğitime erişiminin sağlanması'],
+dv:'Soruşturma başlatıldı; kamuya açık bir dava sonucu bulunamadı.',de:'Zerda\'nın sık uğradığı güzellik merkezinin sahibi, onun okumak istediğini ve “bizimkilerin yaşadığı hayatı yaşamayacağım” dediğini anlattı.',
+k:[['Habertürk: Zerda 13 yaşındaydı','https://www.haberturk.com/son-dakika-zerda-13-yasindaydi-kizilirmakta-camasir-yikarken-akintiya-kapilarak-hayatini-kaybetmisti-son-goruntusu-ortaya-cikti-3897031'],['İşçi Haber: Gülseren\'in cansız bedeni bulundu','https://www.iscihaber.net/sivas/sivas-kizilirmakta-kaybolan-15-yasindaki-cocugun-cansiz-bedenine-ulasildi/244103']]},
+{id:'emirhansarisu',c:'cocuk',t:'Emirhan Sarısu',a:14,d:'2026-07-18',dt:'18 Temmuz 2026',y:'Gölcük, Kocaeli',o:1,
+ne:'8. sınıfı yeni bitirmişti. Babasıyla birlikte çalıştığı bir inşaatın 4. katından merdiven boşluğuna düştü ve hastanede öldü.',
+ih:['14 yaşındaki bir çocuk inşaatta çalıştırılıyordu.','Merdiven boşluğunda korkuluk yoktu.','MEB, Emirhan\'ın henüz bir okula ya da MESEM\'e kayıtlı olmadığını söyleyerek ölümünü kendi sayımına almadı.'],
+on:['Merdiven boşluklarına korkuluk zorunluluğunun denetlenmesi','Çocukların inşaatlarda çalıştırılmasının fiilen önlenmesi'],
+dv:'Kamuya açık bir dava sonucu bulunamadı.',de:'Emirhan\'ın ölümü üzerine verilen soru önergesine bakanlığın yanıtı, MESEM\'de iki yılda 37 öğrencinin öldüğünü ortaya çıkardı.',
+k:[['Evrensel: 14 yaşındaki Emirhan','https://www.evrensel.net/haber/5992849/bu-yil-tespit-edilebilen-37-cocuk-olumu-14-yasindaki-emirhan-insaattan-duserek-yasamini-yitirdi'],['24 Saat: MESEM kapsamında sayılmadı','https://www.24saatgazetesi.com/mesemlerde-iki-yilda-9-bin-950-is-kazasi-37-ogrenci-hayatini-kaybetti']]},
+{id:'yigitsoyler',c:'cocuk',t:'Yiğit Söyler',a:17,d:'2026-09-20',dt:'Eylül 2026',y:'Manavgat, Antalya',o:1,
+ne:'Çıraklık eğitim merkezi öğrencisiydi. Eski staj yerinden ayrılmış, yeni staj yerine başlamadan önce para biriktirmek için bir restoranda 15 günlüğüne motosikletli kurye olmuştu. İlk iş gününde, arızalandığı için yolun ortasında duran ve tescil kaydı olmayan bir forkliftin vinç çatalına çarptı.',
+ih:['Tescilsiz bir forklift, arızalı halde yolun ortasında bırakılmıştı.','17 yaşındaki bir çocuk, ilk gününde trafikte motosikletli kurye olarak çalıştırıldı.'],
+on:['Tescilsiz iş makinelerinin trafikte bulunmasının denetlenmesi','18 yaş altındakilerin kurye olarak çalıştırılmasının sınırlandırılması'],
+dv:'Forklift sürücüsü gözaltına alındı; soruşturma sürüyor.',de:'',
+k:[['Nefes: 15 günlüğüne işe giren öğrenci','https://www.nefes.com.tr/15-gunlugune-ise-giren-ogrenci-hayatini-kaybetti-153923']]},
+{id:'halimeokkali',c:'diger',kz:1,t:'Halime Okkalı',a:6,d:'2026-09-27',dt:'Eylül 2026',y:'Hilvan, Şanlıurfa',o:1,
+ne:'6 yaşındaki Halime, Hilvan\'daki bir fıstık fabrikasının üretim alanında bir makinenin altında kalarak öldü. Altı yaşında bir çocuk çalışamaz; Halime bir işçi değil, fabrikada korunmasız bırakılmış bir çocuktu. İSİG Meclisi, kreş olmadığı için mi orada bulunduğunu sordu.',
+ih:['6 yaşında bir çocuk, fabrikanın üretim alanında, çalışan makinelerin yanında bulunabiliyordu.','Fabrikada çalışan ailelerin çocukları için kreş ya da güvenli bir bakım alanı olmadığı anlaşılıyor.'],
+on:['Fabrikalarda ve mevsimlik işlerde çalışan ailelerin çocukları için kreş','Üretim alanlarına çocuk girişinin engellenmesi'],
+dv:'Kamuya açık bir dava sonucu bulunamadı.',de:'',
+k:[['Evrensel: 6 yaşındaki çocuk fıstık fabrikasında','https://www.evrensel.net/haber/6002352/6-yasindaki-cocuk-fistik-fabrikasinda-hayatini-kaybetti']]},
+{id:'aysegul',c:'cocuk',kz:1,t:'Ayşegül Güleşci',a:12,d:'2026-10-15',dt:'Ekim 2026',y:'Haymana, Ankara',o:1,
+ne:'12 yaşındaki Ayşegül çiftçi bir ailenin çocuğuydu. Haymana\'da tarlada traktöre bağlı mibzerle tohum ekilirken traktörden düştü ve mibzerin altında kaldı. İSİG Meclisi onu Ekim 2026\'da çalışırken hayatını kaybeden çocuklar arasında kaydetti.',
+ih:['12 yaşında bir çocuk, ekim sırasında çalışan traktörün üzerindeydi.'],
+on:['Çocukların tarım makinelerinin bulunduğu alanlardan uzak tutulması'],
+dv:'Kamuya açık bir dava sonucu bulunamadı.',de:'',
+k:[['Haber Erk: Ayşegül\'ün ölümü','https://www.habererk.com/haber/turkiye-de-cocuk-isciligi-alarmi-12-yasindaki-aysegul-un-olumu-yurekleri-dagladi_362754/']]},
+{id:'hema2026',c:'maden',pf:['hema_muhittin','hema_emre','hema_ferdi'],t:'Amasra HEMA ocağında metan parlaması',d:'2026-12-07',dt:'7 Aralık 2026',y:'Amasra, Bartın',o:3,p:['Muhittin Ergin, 41','Emre Doğan, 27','Ferdi Karga, 31'],
+ne:'Hattat Holding\'e bağlı Hattat Enerji ve Maden A.Ş.\'nin (HEMA) Tarlaağzı köyündeki taşkömürü ocağında, akşam 19.00 sularında eksi 410 kotundaki söküm ayaklarında metan parlaması oldu ve ardından göçük meydana geldi. Ocakta 16.00-24.00 vardiyasında 60 işçi vardı; 16 işçi yaralı çıkarıldı. Ağır yanan Emre Doğan 8 Aralık\'ta Ankara\'da, Ferdi Karga 9 Aralık\'ta Kocaeli\'de, iki çocuk babası Muhittin Ergin de yaklaşık dört gün sonra İstanbul\'da hastanede öldü.',
+ih:['Metanın hangi koşullarda parladığı ve güvenlik ihmali olup olmadığı soruşturmayla netleşecek; işletmenin üst yöneticileri ve iş güvenliği sorumluları tutuklandı.','Basına yansıyan bilgilere göre aynı ocakta Haziran 2026\'daki göçükte de 27 yaşındaki Mert Ali Arslantürk ölmüştü (ayrı kayıt).','Ocak, 2022\'de 42 madencinin öldüğü TTK Amasra-A sahasından ayrı; Amasra-B sahası 2005\'teki rödevans sözleşmesiyle özel şirkete verilmişti.'],
+on:['Söküm ayaklarında sürekli ve bağımsız metan ölçümü, eşik aşılınca üretimin otomatik durdurulması','Etkili havalandırma ve metan drenajı','Rödevanslı özel ocakların bağımsız ve habersiz denetimi'],
+dv:'Bartın Cumhuriyet Başsavcılığı soruşturma başlattı. 10 Aralık\'ta işletme genel müdürü Ö.G., işletme müdürü Ö.Ç., daimi nezaretçi N.K. ve iş güvenliği uzmanı T.T. tutuklandı; ardından iş sağlığı ve güvenliği müdürü S.Y. de tutuklandı. Tutuklu sayısı 5. Soruşturma sürüyor.',de:'Yaralı 13 madencinin tedavisi sürüyor.',
+k:[['NTV: Bir acı haber daha','https://www.ntv.com.tr/gundem/bartinda-maden-ocagindaki-parlamadan-bir-aci-haber-daha-1754964'],['Yeniçağ: Tutuklu sayısı 5\'e yükseldi','https://www.yenicaggazetesi.com/bartinda-3-iscinin-oldugu-maden-faciasinda-tutuklu-sayisi-5e-yukseldi-1097747h.htm'],['Diken: Dört gözaltı ve HEMA\'nın sicili','https://www.diken.com.tr/bartinda-maden-ocagi-patlamasi-dort-gozalti/'],['İstiklal: Can kaybı 3\'e yükseldi','https://www.istiklal.com.tr/genel/maden-ocagindaki-gocukte-can-kaybi-3e-yukseldi-1112982h'],['Milli Gazete: Ocak kime ait','https://www.milligazete.com.tr/amasradaki-hema-maden-ocagi-kime-ait-hattat-enerji-hangi-holdingin-mehmet-hattat-kim-amasra-b-sahasi-nerede']]},
+{id:'mertali',c:'maden',t:'Mert Ali Arslantürk',a:27,d:'2026-06-30',dt:'30 Haziran 2026',y:'Amasra, Bartın',o:1,
+ne:'Hattat Holding\'e ait HEMA maden ocağında, eksi 410 kotunda galeri açma çalışması sırasında tavandan kayalar düştü ve göçük oluştu. Altında kalan Mert Ali\'yi çalışma arkadaşları çıkardı; Amasra Devlet Hastanesi\'ne kaldırıldı ama kurtarılamadı. Üç yıldır bu ocakta çalışıyordu. Eşi yedi aylık hamileydi; iki ay sonra baba olacaktı.',
+ih:['Çalışma arkadaşları Evrensel\'e, göçükte ölmesinin eksik önlemin ve kâr için acele ettirilmenin sonucu olduğunu söyledi.','Galeri açılan bölgede tavan tahkimatının yeterli olup olmadığı soruşturmanın konusu.','Aynı ocakta beş ay sonra, 7 Aralık 2026\'da metan parlamasında üç işçi daha öldü.'],
+on:['Galeri ilerlerken tavanın anında ve yeterli tahkimatı','Üretim hızı baskısının iş güvenliğinin önüne geçmemesi','Ölümlü kazadan sonra ocağın bağımsız denetimi ve sonuçlarının kamuya açıklanması'],
+dv:'Soruşturma başlatıldı; kamuya açık bir sonuç bulunamadı.',de:'Kozcağız\'a bağlı Bakioğlu köyünde toprağa verildi.',
+k:[['Evrensel: HEMA\'da iş cinayeti','https://www.evrensel.net/haber/5990524/amasra-hemada-is-cinayeti-atesci-olarak-calisan-27-yasindaki-isci-ihmal-kurbani'],['Yeniçağ: Son yolculuğuna uğurlandı','https://www.yenicaggazetesi.com/gocukte-yasamini-yitiren-madenci-son-yolculuguna-ugurlandi-1046670h.htm'],['Bursa Hakimiyet: 2 ay sonra baba olacaktı','https://www.bursahakimiyet.com.tr/gundem/bartin-da-gocukte-hayatini-kaybeden-madencinin-2-ay-sonra-baba-olacagi-ortaya-cikti-1660862'],['DHA: Toprağa verildi','https://www.dha.com.tr/yerel-haberler/bartin/merkez/gocukte-yasamini-yitiren-madenci-topraga-verild-2902049']]},
+];
+const MS=[
+['ulas','Ulaş Dumlu',17,'2023-12-01','Aralık 2023','Ereğli, Konya','ERMES Bilim Teknik Koleji elektrik bölümü son sınıf öğrencisiydi. Staj yaptığı elektrik firmasıyla Ereğli Şeker Fabrikası\'na arıza için gitti; elektrik direğine çıktığı sırada fabrikanın arıtma havuzuna düştü.'],
+['erolcan','Erol Can Yavuz',15,'2023-12-15','2023–24 eğitim yılı','Kütahya','Kütahya MESEM 9. sınıf öğrencisiydi. Staj yaptığı mobilya atölyesinde üzerine sunta bloklar devrildi.'],
+['arda','Arda Tonbul',14,'2024-01-10','Ocak 2024','İstanbul','Staj yaptığı metal atölyesinde başı sac büküm makinesine sıkıştı. Arkadaşları atölyede neden kamera olmadığını sordu; babası “başka çocukların canı yanmasın” dedi.'],
+['muratcan','Murat Can Eryılmaz',17,'2024-02-10','Şubat 2024','Kilis','Kilis MESEM 12. sınıf öğrencisiydi. Çalıştırıldığı 13 katlı bir inşaatın 8. katından düştü; 72 gün tedavi gördüğü Malatya\'daki hastanede öldü.'],
+['zekai','Zekai Dikici',16,'2024-03-01','2023–24 eğitim yılı','Alaşehir, Manisa','Elektrik tesisatı bölümü öğrencisiydi. Akşam 19.00 sularında bir inşaatta elektrik tesisatı döşerken 5. kattan düştü.'],
+['alperenenes','Alperen Enes Ural',17,'2024-05-20','Mayıs 2024','Soma, Manisa','Hafta sonu bir inşaatta doğal gaz borusu döşerken yüksekten düştü ve kurtarılamadı.'],
+['alperenk','Alperen Kocayavuz',15,'2024-07-15','Temmuz 2024','Çubuk, Ankara','Mesleki ve teknik lise öğrencisiydi. Stajyer olarak çalıştığı inşaatta yüksekten düşerek hayatını kaybetti.'],
+['engin','Engin Tuncay',17,'2026-04-18','18 Nisan 2026','Malatya','Tesisat bölümü öğrencisiydi. Çalıştığı şantiyede yüksekten düştü. Okul arkadaşı, can güvenlikleri olmadığı için korktuklarını anlattı.'],
+['mahir','Mahir Buğra Karagön',16,'2026-05-01','1 Mayıs 2026','İskenderun, Hatay','Resmi tatil olmasına rağmen staj yaptığı pastaneye çağrıldı ve elektrik akımına kapıldı. Ailesi, ölümünün ardından pastanenin sipariş almaya devam ettiğini anlattı.'],
+['yigit','Yiğit Mehmet Kesme',16,'2026-07-11','Temmuz 2026','Düziçi, Osmaniye','Sanayi sitesinde traktör tamiri yapılırken hidrolik aksama sıkıştı.'],
+['halil','Halil İbrahim Yağız',null,'2026-10-30','2026 sonbaharı','Şehitkamil, Gaziantep','MESEM\'deki ilk gününde, file kurulmamış bir şantiyede baretsiz çalıştırılırken 6. kattan düştü. Bir saati bile dolmamıştı.'],
+['omercakar','Ömer Çakar',17,'2023-12-27','Aralık 2023','Kayapınar, Diyarbakır','Kayapınar Şehit Abdulvahap Çokur Mesleki ve Teknik Anadolu Lisesi 10. sınıf öğrencisiydi. MESEM kapsamında staj yaptığı klimacı onu 21 Aralık\'ta Oto Galericiler Sitesi\'ne klima montajına götürdü. Hiçbir güvenlik önlemi alınmadan çıkarıldığı yerden düştü, 6 gün sonra hastanede öldü.',{k:[['soL: Ulaş, Ömer, Zekai ve Arda','https://haber.sol.org.tr/haber/ulas-omer-zekai-ve-arda-daha-kac-cocuk-stajda-olecek-389278'],['İSİG: 2023-24\'te ölen 9 öğrenci','https://isigmeclisi.org/21055-isverenlere-denetim-sart-bu-yil-mesem-kapsaminda-calistirilan-9-ogr']]}],
+['erendag','Eren Dağ',16,'2024-07-31','31 Temmuz 2024','Karapınar, Konya','Karapınar Mesleki Eğitim Merkezi öğrencisiydi. Çalıştığı sondaj firmasıyla Akören\'deki bir tarlada kuyu pompası işi yaparken, vinç elektrik tellerine değdi ve akıma kapıldı.',{dv:'Karapınar 1. Asliye Ceza Mahkemesi\'nde, olaydan 10 ay sonra görülen ilk duruşmaya ne savcı ne de sanıklar geldi; salonda yalnızca aile vardı. Baba, sanıkların en ağır cezayı almasını istedi.',k:[['soL: İlk duruşmada yalnızca aile vardı','https://haber.sol.org.tr/haber/mesemli-eren-dagin-olumunden-sonra-ilk-durusma-ne-savci-ne-saniklar-geldi-yalnizca-aile-hazir'],['Duvar English: MESEM\'de 11. ölüm','https://www.duvarenglish.com/amp/yet-11th-child-worker-killed-in-turkeys-state-run-vocational-training-centers-news-64740']]}],
+['karaoluk','Muammer Samet Karaoluk',14,'2024-10-15','2024 sonbaharı','Salihli, Manisa','MESEM kapsamında Salihli Eski Sanayi Sitesi\'ndeki bir plastik doğrama atölyesinde çalışıyordu. İşyerinde 21 yaşındaki bir çalışan, iş yeri sahibine ait ruhsatlı av tüfeğini ona gösterirken tüfek ateş aldı.',{ih:['14 yaşındaki bir çocuğun çalıştırıldığı işyerinde dolu bir av tüfeği erişilebilir durumdaydı.'],on:['Çocukların çalıştırıldığı işyerlerinde silah ve benzeri tehlikeli eşyanın bulundurulmaması','Öğretmenlerin işyerlerini düzenli ziyareti'],k:[['Dayanışma: Eğitim-İş\'ten tepki','https://www.dayanisma-datca.org/mesem-li-cocuk-iscilerin-olumune-egitim-is-sendikasindan-tepki'],['Bengütürk: Tüfekle vurulan çocuk öldü','https://www.benguturk.com/yerel-haberler/manisada-tufekle-vurulan-cocuk-oldu-171202h']]}],
+['kucukuzun','Yunus Emre Küçükuzun',17,'2024-11-15','Kasım 2024','Konya','Selçuklu 100. Yıl Mesleki Eğitim Merkezi 11. sınıf öğrencisiydi. Sanayide çalıştığı gıda atölyesinde üzerine platin levha devrildi.',{k:[['İSİG Meclisi: Yunus Emre Küçükuzun','https://x.com/isigmeclisi/status/1859975934138626528']]}],
+['kazanci','Efe Baran Kazancı',14,'2024-11-21','21 Kasım 2024','Kilimli, Zonguldak','Zonguldak Mesleki Eğitim Merkezi 9. sınıf öğrencisiydi. Yanında çalıştığı elektrik ustasıyla işe giderken, bindikleri otomobil kapalı bariyerli hemzemin geçitten geçmeye çalıştı ve ray bakımı yapan lokomotifle çarpıştı.',{ih:['14 yaşındaki çocuk, iş saatinde ustasıyla birlikte işten işe taşınıyordu.','Araç, bariyeri kapalı hemzemin geçitten geçmeye çalıştı.'],on:['Hemzemin geçitlerde bariyer kurallarına uyulması','MESEM öğrencilerinin işyeri dışındaki işlere götürülmesinin denetlenmesi'],k:[['Halk TV: 14 yaşındaki çocuk işçi','https://halktv.com.tr/gundem/mesem-ogrencisi-14-yasindaki-cocuk-isci-is-cinayeti-kurbani-oldu-890647h'],['İSİG: Kasım 2024 raporu','https://www.isigmeclisi.org/21127-kasim-ayinda-164-yilin-ilk-on-bir-ayinda-en-az-1708-isci-hayatini-kayb']]}],
+['ardasilahli','Arda Silahlı',17,'2025-03-07','Mart 2025','Adapazarı, Sakarya','Borsa İstanbul Sakarya Mesleki ve Teknik Anadolu Lisesi son sınıf öğrencisiydi. MESEM kapsamında staj yaptığı işyerinde yaşamını yitirdi; ölümünün intihar olduğu açıklandı.',{ih:['Eğitim Sen, Arda\'nın ölümünü bireysel bir trajedi değil, staj sisteminin yarattığı baskının sonucu olarak değerlendirdi.'],on:['Staj yapan çocuklar için psikolojik destek ve şikâyet mekanizması','Öğretmenlerin işyerlerini düzenli ziyareti'],k:[['Halk TV: MESEM öğrencisi Arda Silahlı','https://halktv.com.tr/gundem/17-yasindaki-mesem-ogrencisi-calistigi-is-yerinde-yasamina-son-verdi-919866h']]}],
+['serafettin','Şerafettin Başarır',15,'2025-05-03','Mayıs 2025','Lapseki, Çanakkale','Küçük sanayi sitesinde tamirci çırağı olarak çalışıyordu. İşyerinde elindeki balata spreyi alev aldı; vücudunun yüzde 85\'i yandı ve 10 gün sonra hastanede öldü.',{dv:'Dava sürüyor. Davayı izleyenlere göre işveren, çocuğun patlayıcı maddenin yanında sigara içtiğini öne sürerek sorumluluğu ona yüklemeye çalıştı; duruşmalar hakimin mazeretleri nedeniyle uzadı.',k:[['soL: 15 yaşındaki Şerafettin','https://haber.sol.org.tr/haber/15-yasindaki-serafettin-cinayetinde-hayatini-kaybetti-397989'],['İSİG: MESEM\'de ölen çocukların yargı süreçleri','https://www.isigmeclisi.org/21526-mesem-de-olen-cocuklarin-yargi-surecleri-1-hakim-mazeretli-oluyor-dosy']]}],
+['dirmilli','Arda Dirmilli',17,'2025-08-22','Ağustos 2025','Fethiye, Muğla','Fethiye\'de çıraklık eğitim merkezinde okuyor, bir sıhhi tesisatçının yanında çalışıyordu. Ustasının kullandığı otomobil 12 Ağustos\'ta Seydikemer yolunda bir otomobille çarpıştı. Usta ertesi gün, Arda 10 gün sonra hastanede öldü.',{ih:['17 yaşındaki çırak, iş için ustasının aracıyla yolculuk ediyordu.'],on:['Çırakların işyerleri arasında taşınmasının güvenli koşullara bağlanması'],k:[['Ege Postası: Arda 10 günlük yaşam savaşını kaybetti','https://www.egepostasi.com/haber/17-yasindaki-Arda-feci-kazada-agir-yaralanmisti-10-gunluk-yasam-savasini-kaybetti/368773']]}],
+['yagiz','Yağız Yıldız',17,'2025-09-05','Eylül 2025','Karabük','MESEM İzabe ve Haddecilik Alanı 11. sınıf öğrencisiydi. KARDEMİR\'de staj yaparken devrilen hurda sarma makinesinin altında kaldı.',{ih:['Stajyerlerin bulunmaması gereken Kontinü Kütük Haddehanesi\'nde görevlendirildiği öne sürüldü.','Fabrikada işçi eksikliği olduğu iddia edildi.'],k:[['Medyascope: Kardemir\'de stajyer öldü','https://medyascope.tv/2025/09/06/kardemirde-staj-yapan-17-yasindaki-stajyer-ogrenci-is-kazasinda-hayatini-kaybetti/'],['soL: MESEM\'de bir ölüm daha','https://haber.sol.org.tr/haber/mesemde-bir-olum-daha-17-yasindaki-ogrenci-cinayetinde-hayatini-kaybetti-401061']]}],
+['alperenuygun','Alperen Uygun',16,'2025-11-15','Kasım 2025','Anamur, Mersin','Türkiye\'nin ilk MESEM projeli okullarından Rüştü Kazım Yücelen Mesleki Eğitim Merkezi\'nin öğrencisiydi. Çalıştırıldığı asansör firmasıyla gittiği inşaatta üçüncü kattan asansör boşluğuna düştü.',{k:[['soL: 16 yaşındaki Alperen','https://haber.sol.org.tr/haber/cocuk-isci-cinayetleri-durmuyor-simdi-de-16-yasindaki-mesemli-alpereni-kaybettik-403209'],['24 Saat: Asansör boşluğuna düştü','https://www.24saatgazetesi.com/mesem-stajinda-can-kaybi-16-yasindaki-hasan-uygun-hayatini-kaybetti']]}],
+['kendirci','Muhammed Kendirci',15,'2025-11-19','19 Kasım 2025','Bozova, Şanlıurfa','MESEM kapsamında çalıştığı marangoz atölyesinde 14 Kasım\'da kalfası tarafından kompresörle eziyet edildi. 5 gün sonra hastanede öldü.',{ih:['Çocuk, işyerinde kalfasının şiddetine uğradı.','Hastanede delil niteliğindeki pantolonunu çöpe attıkları gerekçesiyle bir hemşire ve iki temizlik personeli açığa alındı.'],on:['Çocukların çalıştığı işyerlerinde şiddete karşı denetim ve şikâyet hattı','Öğretmenlerin işyerlerini düzenli ziyareti'],dv:'Kalfa önce serbest bırakıldı, itiraz üzerine tutuklandı. Soruşturma sürüyor.',k:[['DHA: Kompresörle eziyet edilen çırak öldü','https://www.dha.com.tr/gundem/sanliurfada-kompresorle-eziyet-edilen-cirak-oldu-2761132'],['NTV: 3 hastane çalışanı açığa alındı','https://www.ntv.com.tr/turkiye/kompresorle-eziyet-edilen-muhammedin-olumune-iliskin-3-hastane-calisani-aciga-alindi-1699261']]}],
+['erengundogdu','Eren Gündoğdu',15,'2026-08-24','24 Ağustos 2026','Çerkezköy, Tekirdağ','Bir elektrikçinin yanında çalışan MESEM öğrencisiydi. Kızılpınar\'daki bir inşaatta kablo çekerken elektrik akımına kapıldı.',{k:[['Sözcü: 15 yaşındaki Eren','https://www.sozcu.com.tr/insaat-firmasinda-stajyer-olarak-calisan-15-yasindaki-eren-akima-kapilip-hayatini-kaybetti-p352355'],['Cumhuriyet: Bu yıl 4 öğrenci öldü','https://www.cumhuriyet.com.tr/turkiye/mesem-lere-yonelik-tartismalar-devam-ederken-is-kazalarinin-da-onune-gecilemiyor-bu-yil-4-ogrenci-yasamini-yitirdi-2546502']]}],
+['bugrahan','Buğrahan Sağdıç',17,'2025-10-01','2025','Yeşilyurt, Malatya','Lise son sınıf öğrencisiydi ve MESEM kapsamında stajyer olarak çalışıyordu. Sabah 08.45\'te işyerine giderken Özsan Sanayi Sitesi yakınındaki köprünün altında tren yolundan karşıya geçmeye çalıştı ve yük treni çarptı.',{ih:['Sanayi sitesine giden yolda güvenli bir yaya geçidi yoktu; işçiler ve stajyerler raylardan geçiyordu.'],on:['Sanayi bölgelerine giden yollarda hemzemin yaya geçidi ya da üst geçit'],k:[['Malatya Gazeteciler Cemiyeti: Trenin çarptığı Buğrahan','https://www.malatyagazetecilercemiyeti.org/d/15694/trenin-carptigi-bugrahan-kurtarilamadi']]}],
+['firatuzum','Fırat Üzüm',17,'2026-05-20','20 Mayıs 2026','Pervari, Siirt','Bir köyde evin çatısında tadilat yaparken, çatıya çıkarmaya çalıştıkları metal sac yakındaki elektrik tellerine değdi ve akıma kapıldı. Bakanlığın açıkladığı 37 MESEM ölümü arasında yer aldığı bildirildi.',{ih:['Çatı tadilatı, enerji hatlarına çok yakın bir yerde, hat kesilmeden yapıldı.'],on:['Enerji hatlarının yakınında çalışmadan önce hattın kestirilmesi','Stajyerlerin çatı işlerinden uzak tutulması'],k:[['Artı Siirt: Siirt\'te de bir öğrenci listede','https://www.artisiirt.com/milli-egitim-bakani-yusuf-tekin-acikladi-mesem-lerde-2-yilda-37-ogrenci-hayatini-kaybetti-siirt-te-de-bir-ogrenci-listede/51857'],['Evrensel: Pervari\'de iş cinayeti','https://www.evrensel.net/haber/5985006/siirt-pervaride-is-cinayeti-elektrik-akimina-kapilan-1-isci-hayatini-kaybetti-1-isci-yaralandi']]}]
+];
+const MK=[['Bianet: MESEM\'de ölen çocuklar','https://bianet.org/haber/bakan-mesemlerdeki-olumlerden-haberdar-degil-299848'],['Evrensel: 1,5 yılda 37 öğrenci','https://www.evrensel.net/haber/6000000/milli-egitim-bakani-yusuf-tekin-acikladi-1-5-yilda-37-ogrenci-is-cinayetlerinde-can-verdi'],['Medyascope: MESEM dosyası','https://medyascope.tv/2024/09/17/medyascope-egitim-dosyasini-aciyor-7-mesemin-hayattan-kopardigi-cocuklar/']];
+const extra={engin:['Evrensel: Engin\'i arkadaşı anlattı','https://www.evrensel.net/haber/5981708/is-cinayetinde-olen-mesem-li-engin-i-arkadasi-anlatti-korkuyoruz-cunku-can-guvenligimiz-yok'],mahir:['Evrensel: Mahir Buğra\'nın ailesi','https://www.evrensel.net/haber/5982775/hayatini-kaybeden-mesem-ogrencisi-mahir-bugra-nin-ailesi-cocugumuzu-morga-koyduk-onlar-siparis-almaya-devam-etti'],yigit:['soL: Yiğit Mehmet Kesme','https://haber.sol.org.tr/haber/traktor-tamir-ettirilen-16-yasindaki-mesem-ogrencisi-hayatini-kaybetti-411619'],halil:['Evrensel: Hangi çocuk 6. kata gönderilir?','https://www.evrensel.net/haber/6007587/hangi-cocuk-santiyede-6nci-kata-gonderilir'],arda:['Evrensel: Arda Tonbul\'un arkadaşları','https://www.evrensel.net/haber/508247/hayatini-kaybeden-mesemli-arda-tonbulun-arkadaslari-arkadasimizi-sucluyorlar'],alperenenes:['Evrensel: MESEM cehennemi','https://www.evrensel.net/haber/519134/mesem-cehennemi']};
+for(const m of MS){const x=m[7]||{};K.push({id:m[0],c:'mesem',t:m[1],a:m[2],d:m[3],dt:m[4],y:m[5]||'Yer bilgisi yok',o:1,ne:m[6],
+ ih:x.ih||['Çocuk, yetişkinler için bile riskli bir işte, tam güvenlik önlemi olmadan çalıştırıldı.','MEB\'e göre aynı dönemde iş güvenliği kurallarına uymayan binlerce işletme tespit edildi.'],
+ on:x.on||['18 yaş altındakilerin yüksekte çalışma, ağır makine ve elektrik işlerinden fiilen uzak tutulması','Öğretmenlerin işyerlerini düzenli ziyareti','Kurallara uymayan işletmelerin programdan çıkarılması'],
+ dv:x.dv||'Kamuya açık bir dava sonucu bulunamadı.',de:'MEB, denetimler sonucunda 23 binden fazla işletmeyle sözleşmeyi feshettiğini açıkladı.',k:[...(x.k||[]),...(extra[m[0]]?[extra[m[0]]]:[]),...MK]})}
+{const d=K.find(e=>e.id==='dirmilli');if(d)d.ev=[['dirmilli','Arda Dirmilli, 17'],['dirmilli_kaza','Kazanın ardından ustasının aracı']]}
+
+const F=['halil','yigit','mahir','engin','alperenk','alperenenes','zekai','muratcan','arda','erolcan','ulas','zeren','ronesans','ebrar','rizabey','ostim','karadon','balcilar','davutpasa','zumrut','zsr','ilic','kuryeler','bocek','olcer','sirvan','kozlu2013','marmarapark','bayramotel','bukkoy','istanbulsel','silikozis','tuzla','odakoy','gediz','kure','celtiksuyu','amasra','hendek','kartal','marsandiz','corlu','aladag','ermenek','soma','pamukova','palmiye','galeria','fuatkoku','cemilcapar','zumrutadiyaman','trendgarden','ergun','yildizailesi','hamidiye','bilge','hisami','alpargun','tutar','emre','serdarbey','saidbey','samibey','dundar','ezgi','bulutlar','beluk','sanko','collolar','atillaeren','buket','hakimbey','hunkar','yonca','furkan','badisaba','ozlembayraktar','aysegul','halimeokkali','yigitsoyler','erengundogdu','emirhansarisu','sahinkardesler','firatuzum','kendirci','alperenuygun','bugrahan','yagiz','hilalozdemir','esmanur','mehmetdalli','turhan','serafettin','necipfazil','zahra','ardasilahli','kucukuzun','mertali','kazanci','karaoluk','erendag','omercakar','omergirgin'];
+K.forEach(e=>{if(!e.foto&&F.includes(e.id))e.foto=e.id;e.foto=e.foto||''});
+const src=n=>`foto/${n}.jpg`;
+
+const $=s=>document.querySelector(s);
+const ini=n=>n.split(/[\s,]+/).filter(w=>w&&isNaN(w)).slice(0,2).map(w=>w[0]).join('');
+const yr=d=>+d.slice(0,4);
+const indiv=e=>e.a!==undefined;
+function photo(e,big){
+ const tag=big?'':`<span class="tag">${CAT[e.c]}</span>`;
+ if(e.ev&&!big)return `<div class="ph mo ev">${tag}${e.ev.map(([f,c])=>`<img src="${src(f)}" alt="${c}" loading="lazy">`).join('')}</div>`;
+ if(e.pf&&!big)return `<div class="ph mo" style="grid-template-columns:repeat(${Math.min(e.pf.length,4)},1fr)">${tag}${e.pf.map((f,i)=>`<img src="${src(f)}" alt="${e.p[i]}" loading="lazy">`).join('')}</div>`;
+ if(e.foto)return `<div class="ph${e.fit?' fit':''}">${tag}<img src="${src(e.foto)}" alt="${e.t}" loading="lazy"><i class="flame"></i></div>`;
+ const inner=(indiv(e)||e.ini)&&!e.pf?`<div class="ini">${e.ini||ini(e.t)}</div>`:`<div class="n">${e.o}<small>can</small></div>`;
+ return `<div class="ph">${tag}${inner}<i class="flame"></i></div>`;
+}
+let cat='all';
+$('#chips').innerHTML=[['all','Tümü'],['subat','6 Şubat 2023'],['kiz','Kız çocukları'],...Object.entries(CAT)].map(([k,v])=>`<button data-c="${k}" aria-pressed="${k==='all'}">${v}</button>`).join('');
+function render(){
+ const q=$('#q').value.trim().toLocaleLowerCase('tr'),s=$('#sort').value;
+ let L=K.filter(e=>(cat==='all'||e.c===cat||(cat==='subat'&&e.d==='2023-02-06')||(cat==='kiz'&&e.kz))&&(!q||[e.t,e.y,e.ne,(e.p||[]).join(' ')].join(' ').toLocaleLowerCase('tr').includes(q)));
+ L.sort((a,b)=>s==='old'?a.d.localeCompare(b.d):s==='olu'?b.o-a.o:b.d.localeCompare(a.d));
+ $('#grid').innerHTML=L.map(e=>`<button class="card" data-id="${e.id}">${photo(e)}<div class="cb"><h3>${e.t}</h3><div class="meta">${e.dt} · ${e.y}${e.a?` · ${e.a} yaşında`:''}</div><div class="meta">${indiv(e)?'':e.o+' kişi hayatını kaybetti'}</div><div class="dv"><b>Dava:</b> ${e.dv.split(/(?<!\d)\. /)[0].replace(/\.$/,'')}.</div></div></button>`).join('');
+ $('#empty').hidden=L.length>0;
+}
+function open(id){
+ const e=K.find(x=>x.id===id);if(!e)return;
+ const sec=(h,b)=>b?`<div><h3>${h}</h3>${b}</div>`:'';
+ const ul=a=>`<ul>${a.map(x=>`<li>${x}</li>`).join('')}</ul>`;
+ $('#dc').innerHTML=`<div class="dh">${photo(e,1)}<div class="t"><h2>${e.t}</h2><div class="meta">${e.dt} · ${e.y}${e.a?` · ${e.a} yaşındaydı`:''}<br>${indiv(e)?'':e.o+' kişi hayatını kaybetti · '}${CAT[e.c]}</div></div></div>
+ <div class="db">${e.pf?`<div class="gal">${e.p.map((n,i)=>e.pf[i]?`<figure><img src="${src(e.pf[i])}" alt="${n}"><figcaption>${n}</figcaption></figure>`:'').join('')}</div>${e.p.length>e.pf.length?`<div class="ppl">${e.p.slice(e.pf.length).map(n=>`<span>${n}</span>`).join('')}</div>`:''}`:e.p?`<div class="ppl">${e.p.map(n=>`<span>${n}</span>`).join('')}</div>`:''}
+ ${e.ev?`<div class="gal ev">${e.ev.map(([f,c])=>`<figure><img src="${src(f)}" alt="${c}"><figcaption>${c}</figcaption></figure>`).join('')}</div>`:''}
+ ${sec('Ne oldu',`<p>${e.ne}</p>`)}${sec('Konuşulan ihmaller',ul(e.ih))}${sec('Alınabilecek önlemler',ul(e.on))}
+ <div class="case"><h3>Dava ve yargı süreci</h3><p>${e.dv}</p></div>${sec('Sonrasında',e.de?`<p>${e.de}</p>`:'')}
+ ${sec('Kaynaklar',`<div class="src">${e.k.map(([t,u])=>`<a href="${u}" target="_blank" rel="noopener">${t}</a>`).join('')}</div>`)}
+ ${e.fk?`<p class="meta">${e.fk}</p>`:''}</div>`;
+ const d=$('#dlg');if(!d.open)d.showModal();
+ if(location.hash!=='#k-'+id)history.replaceState(null,'','#k-'+id);
+}
+function close(){$('#dlg').close()}
+$('#dlg').addEventListener('close',()=>{if(location.hash.startsWith('#k-'))history.replaceState(null,'',location.pathname+location.search)});
+$('#x').onclick=close;
+$('#dlg').addEventListener('click',ev=>{if(ev.target.id==='dlg')close()});
+$('#grid').addEventListener('click',ev=>{const c=ev.target.closest('.card');if(c)open(c.dataset.id)});
+$('#chips').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;cat=b.dataset.c;for(const x of $('#chips').children)x.setAttribute('aria-pressed',x===b);render()});
+$('#q').addEventListener('input',render);$('#sort').addEventListener('change',render);
+
+const SUBAT=53537,tot=K.filter(e=>e.d!=='2023-02-06').reduce((s,e)=>s+e.o,0)+SUBAT;
+$('#nCan').textContent=tot.toLocaleString('tr');$('#nOlay').textContent=K.length;
+$('#nYil').textContent=(Math.max(...K.map(e=>yr(e.d)))-Math.min(...K.map(e=>yr(e.d)))+1);
+const W=$('#wall'),order=[...K].sort((a,b)=>a.d.localeCompare(b.d));
+let bk=0;W.innerHTML=order.map(e=>e.d==='2023-02-06'?(bk++?'':`<s class="blk" data-id="subat"><b>${SUBAT.toLocaleString('tr')}</b><em>6 Şubat 2023 depremleri</em></s>`):`<s data-id="${e.id}"></s>`.repeat(e.o)).join('');
+const R=$('#readout'),def=R.innerHTML;
+function hi(id){W.classList.toggle('on',!!id);for(const s of W.children)s.classList.toggle('h',s.dataset.id===id);
+ if(id==='subat'){R.innerHTML=`<b>6 Şubat 2023 depremleri</b> · 11 il · ${SUBAT.toLocaleString('tr')} can (İçişleri Bakanlığı). Tıklayın, bina kartlarını görün.`;return}
+ const e=K.find(x=>x.id===id);R.innerHTML=e?`<b>${e.t}</b> · ${e.dt} · ${e.o} ${indiv(e)?'can':'can'}`:def}
+W.addEventListener('mouseover',ev=>{const s=ev.target.closest('s');if(s)hi(s.dataset.id)});
+W.addEventListener('mouseleave',()=>hi(null));
+W.addEventListener('click',ev=>{const s=ev.target.closest('s');if(!s)return;if(s.dataset.id==='subat')$('#subatGo').click();else open(s.dataset.id)});
+
+render();
+const fromHash=()=>{const h=location.hash;if(h.startsWith('#k-'))open(h.slice(3))};
+addEventListener('hashchange',fromHash);fromHash();
+$('#nMesem').textContent=K.filter(e=>e.c==='mesem'&&e.o===1).length;
+{const L=K.filter(e=>e.d==='2023-02-06'),n=L.reduce((a,e)=>a+e.o,0),f=x=>x.toLocaleString('tr-TR');const b=$('#subatBar');b.dataset.v=f(n)+' kişi';b.style.width=Math.max(2,n/53537*100).toFixed(1)+'%';$('#subatNote').textContent=`Bu sayfadaki ${L.length} kayıtta ${f(n)} kişi var; 53.537 can içindeki payı yaklaşık %${(n/53537*100).toFixed(0)}. Yıkılan diğer binaların hikâyeleri henüz burada değil.`;
+$('#subatGo').onclick=()=>{const c=$('#chips button[data-c=subat]');c.click();$('#kayitlar').scrollIntoView({behavior:'smooth'})}}
+
+}
+
+</script>
+</body>
+</html>
