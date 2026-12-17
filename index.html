@@ -3824,8 +3824,8 @@ const yr=d=>+d.slice(0,4);
 const indiv=e=>e.a!==undefined;
 function photo(e,big){
  const tag=big?'':`<span class="tag">${CAT[e.c]}</span>`;
- if(e.ev&&!big)return `<div class="ph mo ev">${tag}${e.ev.map(([f,c])=>`<img src="${src(f)}" alt="${c}" loading="lazy">`).join('')}</div>`;
- if(e.pf&&!big)return `<div class="ph mo" style="grid-template-columns:repeat(${Math.min(e.pf.length,4)},1fr)">${tag}${e.pf.map((f,i)=>`<img src="${src(f)}" alt="${e.p[i]}" loading="lazy">`).join('')}</div>`;
+ if(e.ev&&!big)return `<div class="ph mo ev">${tag}${e.ev.map(([f,c])=>`<img src="${src(f)}" alt="${c}" loading="lazy">`).join('')}<i class="flame"></i></div>`;
+ if(e.pf&&!big)return `<div class="ph mo" style="grid-template-columns:repeat(${Math.min(e.pf.length,4)},1fr)">${tag}${e.pf.map((f,i)=>`<img src="${src(f)}" alt="${e.p[i]}" loading="lazy">`).join('')}<i class="flame"></i></div>`;
  if(e.foto)return `<div class="ph${e.fit?' fit':''}">${tag}<img src="${src(e.foto)}" alt="${e.t}" loading="lazy"><i class="flame"></i></div>`;
  const inner=(indiv(e)||e.ini)&&!e.pf?`<div class="ini">${e.ini||ini(e.t)}</div>`:`<div class="n">${e.o}<small>can</small></div>`;
  return `<div class="ph">${tag}${inner}<i class="flame"></i></div>`;
