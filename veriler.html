@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Unutmadık · Veriler</title>
+<meta name="claude:search" content="Unutmadık anma sitesinin veri sayfası. İş cinayetlerinin yıllara göre dağılımı ile sitedeki kayıtların yıl, kategori, il, yaş ve dava durumuna göre dökümünü koyu zeminli sade çubuk grafiklerle gösterir. Bir veri özeti ya da istatistik panosu gibidir.">
+<meta name="theme-color" content="#0f1114">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='5' fill='%23ebe8e3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0f1114;--card:#16191e;--ink:#ebe8e3;--mut:#a3a6ad;--line:#2a2e35;--night:#0c0e11;--glow:#f1e7d6;--bar:#d9cfbd;--k:#f1e7d6;--s:#f0a640;--o:#9db8d6;--n:#ff5a5f}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Spectral,Georgia,serif;font-weight:600;line-height:1.08;margin:0;color:#f3ead9}
+a{color:inherit}.w{max-width:1240px;margin:0 auto;padding:0 20px}
+:focus-visible{outline:3px solid var(--n);outline-offset:2px}
+header{background:var(--night);color:var(--glow);border-bottom:1px solid #22262d}
+header .w{display:flex;align-items:center;gap:20px;height:60px}
+.logo{flex:none;font-family:Spectral,serif;font-size:21px;font-weight:600;text-decoration:none;display:flex;gap:10px;align-items:center}
+.logo i{width:10px;height:10px;border-radius:50%;background:var(--glow);box-shadow:0 0 12px 3px #f6d9a8aa}
+header nav{margin-inline-start:auto;display:flex;gap:18px;font-size:15px;overflow-x:auto}
+header nav a{flex:none;text-decoration:none;opacity:.8;white-space:nowrap}header nav{scrollbar-width:none}header nav a:hover,header nav a[aria-current]{opacity:1}
+.top{background:var(--night);padding:44px 0 40px;border-bottom:1px solid #22262d}
+.top h1{font-size:clamp(34px,5vw,52px);max-width:18em}
+.top p{color:#c9c3b8;max-width:44em}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:24px;margin-top:28px}
+.kpi b{display:block;font:600 44px/1 Spectral,serif;color:#fff}.kpi b.r{color:var(--n)}
+.kpi span{font-size:14px;color:#a8a296}
+.note{font-size:14px;color:#a8a296;border-inline-start:3px solid #3a3f48;padding-inline-start:12px;margin-top:22px;max-width:60em}
+section.s{padding:48px 0;border-bottom:1px solid var(--line)}
+.s h2{font-size:clamp(26px,3.4vw,36px);margin-bottom:8px}
+.s .lead{color:var(--mut);max-width:50em;margin:0 0 22px}
+.src{font-size:13px;color:#8c867b;margin-top:14px}.src a{color:#c9c3b8}
+/* sütun grafik */
+.cols{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:3px;align-items:end;height:260px;border-bottom:1px solid #4a4f58;position:relative}
+.cols div{height:100%;display:flex;align-items:flex-end;cursor:default}
+.cols i{display:block;width:100%;background:var(--bar);border-radius:4px 4px 0 0;min-height:2px}
+.cols div.hl i{background:var(--n)}.cols div.pt i{background:repeating-linear-gradient(135deg,var(--bar) 0 4px,#6f6a60 4px 7px)}
+.cols div:hover i,.cols div:focus i{filter:brightness(1.2);outline:2px solid #fff;outline-offset:1px}
+.xl{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:3px;font-size:13px;color:var(--mut);margin-top:6px}
+.xl span{text-align:center;white-space:nowrap;overflow:visible}
+.ann{position:absolute;font-size:13px;color:#f3ead9;background:#0f1114e6;padding:2px 8px;border-radius:4px;white-space:nowrap;pointer-events:none}
+.seg{display:flex;gap:6px;margin:0 0 16px}.seg button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 16px;min-height:40px;cursor:pointer}.seg button[aria-pressed=true]{background:var(--glow);color:#14161a;border-color:var(--glow);font-weight:600}
+/* yatay çubuk */
+.rows{display:grid;gap:10px;max-width:860px}
+.row{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 5.5em;gap:12px;align-items:center;font-size:15px}
+.row .t{color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.row .b{height:22px;display:flex}.row .b i{display:block;height:100%;background:var(--bar);border-radius:0 4px 4px 0}
+.row .v{text-align:end;font-variant-numeric:tabular-nums;color:var(--mut)}.row .v b{color:var(--ink)}
+.stk{display:flex;gap:2px;height:22px}.stk i{display:block;height:100%}.stk i:first-child{border-radius:4px 0 0 4px}.stk i:last-child{border-radius:0 4px 4px 0}
+.big .stk{height:44px}
+.st-k{background:var(--k)}.st-s{background:var(--s)}.st-o{background:var(--o)}.st-n{background:var(--n)}
+.leg{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:15px;margin:0 0 16px}.leg span{display:inline-flex;align-items:center;gap:8px}.leg i{width:12px;height:12px;border-radius:3px;display:inline-block}
+.dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;margin:14px 0 30px;max-width:860px}.dl b{display:block;font:600 30px/1.1 Spectral,serif;color:#fff}.dl span{font-size:14px;color:var(--mut)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:minmax(0,8em) minmax(0,1fr) 4.5em}.cols{height:200px}}
+#dCat .row{grid-template-columns:minmax(0,11em) minmax(0,1fr) 8em}@media(max-width:860px){#dCat .row{grid-template-columns:minmax(0,7em) minmax(0,1fr) 6.5em}}
+#tip{position:fixed;z-index:9;pointer-events:none;background:#fff;color:#111;font-size:14px;padding:6px 10px;border-radius:6px;box-shadow:0 4px 18px #0008;opacity:0;transition:opacity .12s;max-width:260px}
+details{margin-top:18px}summary{cursor:pointer;color:var(--mut);font-size:15px}
+.tw{overflow-x:auto;margin-top:10px}table{border-collapse:collapse;font-size:14px;min-width:420px}td,th{padding:5px 14px 5px 0;border-bottom:1px solid var(--line);text-align:end;font-variant-numeric:tabular-nums}td:first-child,th:first-child{text-align:start}th{color:#f3ead9;font-weight:600}
+footer{padding:24px 0 40px;font-size:14px;color:var(--mut)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="w"><a class="logo" href="index.html"><i></i>Unutmadık</a><nav><a href="index.html#kayitlar">Kayıtlar</a><a href="index.html#mesem">MESEM</a><a href="index.html#subat">6 Şubat</a><a href="index.html#isig">İş cinayetleri</a><a href="veriler.html" aria-current="page">Veriler</a><a href="index.html#hakkinda">Hakkında</a></nav></div></header>
+
+<section class="top"><div class="w">
+ <h1 id="h1">Kayıtların yarısından fazlasında bugün hâlâ bir yargı sonucu yok</h1>
+ <p>Bu sayfa iki tür veriyi bir arada gösteriyor: İSİG Meclisi'nin yıllara göre tuttuğu iş cinayeti sayıları ve bu sitedeki kayıtların yıl, kategori, il, yaş ve dava durumuna göre dökümü.</p>
+ <div class="kpi">
+  <div><b id="kK">–</b><span>kayıt</span></div>
+  <div><b id="kC">–</b><span>can, kayıtlarda tek tek anlatılan</span></div>
+  <div><b id="kN" class="r">–</b><span id="kNs">kayıtta yargı sonucu yok</span></div>
+  <div><b id="kY">–</b><span>18 yaşından küçük çocuk</span></div>
+ </div>
+ <p class="note">Kayıtlar bir örneklem değil; haberlere yansıyan ve kaynağı bulunabilen olaylardan derlendi. Son yıllar daha iyi kapsanıyor. Bu yüzden kayıt grafikleri Türkiye'deki ölümlerin dağılımını değil, bu sitedeki kayıtların dağılımını gösterir. Türkiye geneli için aşağıdaki İSİG serisine bakın.</p>
+</div></section>
+
+<section class="s"><div class="w">
+ <h2>İş cinayetleri yıl yıl: 2002'den bu yana en az 38.427 işçi</h2>
+ <p class="lead">En kötü yıl 2.427 ölümle 2020 oldu. 6331 sayılı İş Sağlığı ve Güvenliği Kanunu'nun yürürlüğe girdiği 2012'den sonra da yıllık ölüm sayısı düşmedi; 2014'ten bu yana her yıl en az 1.700 işçi hayatını kaybetti.</p>
+ <div class="cols" id="isig" role="img" aria-label="Yıllara göre iş cinayetleri sütun grafiği"></div>
+ <div class="xl" id="isigX"></div>
+ <p class="src">Taralı sütunlar eksik yıllar: 2002 yalnızca son iki ay (3 Kasım'dan itibaren), 2026 Kasım başına kadar. 2002–2011 SGK, 2012 ve sonrası İSİG Meclisi verisi; hepsi “en az” sayılardır. Kaynaklar: <a href="https://bianet.org/haber/2023te-en-az-1932-isci-is-cinayetlerinde-hayatini-kaybetti-290622" target="_blank" rel="noopener">bianet, İSİG 2023 raporu</a> · <a href="https://www.evrensel.net/haber/446797/akp-iktidarinda-en-az-28-bin-380-isci-hayatini-kaybetti" target="_blank" rel="noopener">Evrensel, İSİG 19 yıl raporu</a> · <a href="https://www.cumhuriyet.com.tr/haberleri/isci-sagligi-ve-is-guvenligi-meclisi" target="_blank" rel="noopener">Cumhuriyet, İSİG 2024</a> · <a href="https://bianet.org/haber/2025te-en-az-2-bin-105-isci-calisirken-oldu-315432" target="_blank" rel="noopener">bianet, İSİG 2025</a> · <a href="https://tr.euronews.com/2026/11/10/turkiyede-isci-olumleri-bu-yil-en-az-1947-2016dan-bu-yana-21956-isci-oldu" target="_blank" rel="noopener">Euronews, İSİG 2026</a></p>
+ <details><summary>Tablo olarak göster</summary><div class="tw"><table id="isigT"></table></div></details>
+</div></section>
+
+<section class="s"><div class="w">
+ <h2>Bu sitedeki kayıtlar yıl yıl</h2>
+ <p class="lead" id="yLead">Can sayısında 2023 öne çıkıyor; bunun nedeni 6 Şubat depremlerinde yıkılan ve dava konusu olan binaların kartları.</p>
+ <div class="seg" id="seg"><button data-m="k" aria-pressed="true">Kayıt sayısı</button><button data-m="c" aria-pressed="false">Can sayısı</button></div>
+ <div class="cols" id="yr" role="img" aria-label="Yıllara göre kayıtlar sütun grafiği"></div>
+ <div class="xl" id="yrX"></div>
+ <details><summary>Tablo olarak göster</summary><div class="tw"><table id="yrT"></table></div></details>
+</div></section>
+
+<section class="s"><div class="w">
+ <h2 id="dH">Dava durumu</h2>
+ <p class="lead">Her kaydın “Dava ve yargı süreci” metnine göre dört gruptan birine ayrıldı. “Karar verildi” ilk derece kararı da dahil herhangi bir mahkeme kararını kapsar; kararın kesinleştiği anlamına gelmez.</p>
+ <div class="leg" id="leg"></div>
+ <div class="big" id="dAll"></div>
+ <div class="dl" id="dNum"></div>
+ <h3 style="font-size:22px;margin-bottom:14px">Kategoriye göre</h3>
+ <div class="rows" id="dCat"></div>
+</div></section>
+
+<section class="s"><div class="w two">
+ <div>
+  <h2>Kategoriler</h2>
+  <p class="lead">Kayıt sayısına göre. Sağdaki sayı o kategorideki can sayısı.</p>
+  <div class="rows" id="cat"></div>
+ </div>
+ <div>
+  <h2>En çok kayıt olan iller</h2>
+  <p class="lead">Olayın yaşandığı ile göre ilk 15 il. Birden çok ili kapsayan olaylar dahil değil.</p>
+  <div class="rows" id="il"></div>
+ </div>
+</div></section>
+
+<section class="s"><div class="w">
+ <h2 id="aH">Yaş</h2>
+ <p class="lead">Tek bir kişiye ait kayıtlarda, yaşı bilinenler. Toplu olaylarda ölenlerin yaşları bu grafikte yok.</p>
+ <div class="rows" id="age"></div>
+</div></section>
+
+<footer><div class="w">Unutmadık · Veriler sitedeki kayıtlardan her güncellemede yeniden üretilir. <a href="index.html">Anma sayfasına dön</a></div></footer>
+<div id="tip" role="tooltip"></div>
+
+<script>
+{
+const $=s=>document.querySelector(s),f=n=>n.toLocaleString('tr-TR'),pc=(a,b)=>Math.round(a/b*100);
+const CAT={maden:'Maden',yangin:'Yangın',ulasim:'Ulaşım',bina:'Bina ve deprem',yurt:'Yurt / KYK',mesem:'MESEM',cocuk:'Çocuk işçi / stajyer',is:'İş cinayeti',altyapi:'Altyapı',siddet:'Şiddet',saldiri:'Önlenmeyen saldırılar',bakim:'Bakım ve sağlık',diger:'Diğer'};
+const STL={k:'Karar verildi',s:'Dava sürüyor',o:'Soruşturma aşamasında',n:'Yargı sonucu yok'};
+const IL='Adana Adıyaman Afyonkarahisar Ağrı Aksaray Amasya Ankara Antalya Ardahan Artvin Aydın Balıkesir Bartın Batman Bayburt Bilecik Bingöl Bitlis Bolu Burdur Bursa Çanakkale Çankırı Çorum Denizli Diyarbakır Düzce Edirne Elazığ Erzincan Erzurum Eskişehir Gaziantep Giresun Gümüşhane Hakkari Hatay Iğdır Isparta İstanbul İzmir Kahramanmaraş Karabük Karaman Kars Kastamonu Kayseri Kırıkkale Kırklareli Kırşehir Kilis Kocaeli Konya Kütahya Malatya Manisa Mardin Mersin Muğla Muş Nevşehir Niğde Ordu Osmaniye Rize Sakarya Samsun Siirt Sinop Sivas Şanlıurfa Şırnak Tekirdağ Tokat Trabzon Tunceli Uşak Van Yalova Yozgat Zonguldak'.split(' ');
+const ISIG=[[2002,146],[2003,811],[2004,843],[2005,1096],[2006,1601],[2007,1044],[2008,866],[2009,1171],[2010,1454],[2011,1710],[2012,878],[2013,1235],[2014,1886],[2015,1730],[2016,1970],[2017,2006],[2018,1923],[2019,1736],[2020,2427],[2021,2170],[2022,1843],[2023,1932],[2024,1897],[2025,2105],[2026,1947]];
+const tip=$('#tip');
+function tipOn(el){el.addEventListener('pointermove',e=>{const t=e.target.closest('[data-tip]');if(!t){tip.style.opacity=0;return}tip.textContent=t.dataset.tip;const x=Math.min(e.clientX+14,innerWidth-tip.offsetWidth-8);tip.style.left=x+'px';tip.style.top=(e.clientY-44)+'px';tip.style.opacity=1});el.addEventListener('pointerleave',()=>tip.style.opacity=0);el.addEventListener('focusin',e=>{const t=e.target.closest('[data-tip]');if(!t)return;const r=t.getBoundingClientRect();tip.textContent=t.dataset.tip;tip.style.left=Math.min(r.left,innerWidth-tip.offsetWidth-8)+'px';tip.style.top=(r.top-44)+'px';tip.style.opacity=1});el.addEventListener('focusout',()=>tip.style.opacity=0)}
+function cols(el,xl,data,lab,cls){const m=Math.max(...data.map(d=>d[1]));el.innerHTML=data.map((d,i)=>`<div tabindex="0" class="${cls?cls(d):''}" data-tip="${lab(d)}"><i style="height:${(d[1]/m*100).toFixed(1)}%"></i></div>`).join('');xl.innerHTML=data.map(d=>`<span>${d[0]%5===0||d[0]===data[0][0]?d[0]:''}</span>`).join('');tipOn(el)}
+const rowH=(t,v,m,val,tp)=>`<div class="row" data-tip="${tp}"><span class="t" title="${t}">${t}</span><span class="b"><i style="width:${Math.max(.6,v/m*100).toFixed(1)}%"></i></span><span class="v">${val}</span></div>`;
+
+// İSİG
+cols($('#isig'),$('#isigX'),ISIG,d=>`${d[0]}: en az ${f(d[1])} işçi${d[0]===2002?' (son iki ay)':d[0]===2026?' (Kasım başına kadar)':''}`,d=>d[0]===2020?'hl':(d[0]===2002||d[0]===2026)?'pt':'');
+{const el=$('#isig'),i=ISIG.findIndex(d=>d[0]===2020),a=document.createElement('span');a.className='ann';a.textContent='2020: 2.427';a.style.left=`calc(${(i/ISIG.length*100).toFixed(1)}% - 40px)`;a.style.top='-4px';el.appendChild(a)}
+$('#isigT').innerHTML='<tr><th>Yıl</th><th>Ölen işçi (en az)</th></tr>'+ISIG.map(d=>`<tr><td>${d[0]}</td><td>${f(d[1])}</td></tr>`).join('');
+
+fetch('veri.json').then(r=>r.json()).then(V=>{
+ const tot=V.reduce((a,e)=>a+e.o,0),nN=V.filter(e=>e.st==='n').length,ind=V.filter(e=>e.ind&&e.a!=null&&!isNaN(e.a)),kid=ind.filter(e=>e.a<18).length;
+ $('#kK').textContent=f(V.length);$('#kC').textContent=f(tot);$('#kN').textContent=f(nN);$('#kNs').textContent=`kayıtta yargı sonucu yok (%${pc(nN,V.length)})`;$('#kY').textContent=f(kid);
+ // yıllar
+ const y0=Math.min(...V.map(e=>+e.d.slice(0,4))),y1=Math.max(...V.map(e=>+e.d.slice(0,4))),Y=[];
+ for(let y=y0;y<=y1;y++){const L=V.filter(e=>+e.d.slice(0,4)===y);Y.push([y,L.length,L.reduce((a,e)=>a+e.o,0)])}
+ let mode='k';const drawY=()=>cols($('#yr'),$('#yrX'),Y.map(d=>[d[0],mode==='k'?d[1]:d[2],d]),d=>`${d[0]}: ${d[2][1]} kayıt · ${f(d[2][2])} can`);
+ drawY();$('#seg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;mode=b.dataset.m;for(const x of $('#seg').children)x.setAttribute('aria-pressed',x===b);drawY()});
+ $('#yrT').innerHTML='<tr><th>Yıl</th><th>Kayıt</th><th>Can</th></tr>'+Y.map(d=>`<tr><td>${d[0]}</td><td>${d[1]}</td><td>${f(d[2])}</td></tr>`).join('');
+ // dava
+ const ks=['k','s','o','n'],cnt=L=>ks.map(k=>L.filter(e=>e.st===k).length);
+ const stk=(c,n)=>`<div class="stk">${ks.map((k,i)=>c[i]?`<i class="st-${k}" style="width:${(c[i]/n*100).toFixed(2)}%" data-tip="${STL[k]}: ${c[i]} kayıt (%${pc(c[i],n)})"></i>`:'').join('')}</div>`;
+ $('#leg').innerHTML=ks.map(k=>`<span><i class="st-${k}"></i>${STL[k]}</span>`).join('');
+ const ca=cnt(V);$('#dAll').innerHTML=stk(ca,V.length);
+ $('#dNum').innerHTML=ks.map((k,i)=>`<div><b>%${pc(ca[i],V.length)}</b><span>${STL[k]} · ${ca[i]} kayıt</span></div>`).join('');
+ const cats=Object.keys(CAT).map(c=>[c,V.filter(e=>e.c===c)]).filter(x=>x[1].length>=5).sort((a,b)=>b[1].filter(e=>e.st==='n').length/b[1].length-a[1].filter(e=>e.st==='n').length/a[1].length);
+ $('#dCat').innerHTML=cats.map(([c,L])=>{const n=cnt(L);return `<div class="row"><span class="t">${CAT[c]}</span>${stk(n,L.length)}<span class="v"><b>%${pc(n[3],L.length)}</b> sonuçsuz</span></div>`}).join('');
+ tipOn($('#dAll'));tipOn($('#dCat'));
+ // kategoriler
+ const cc=Object.keys(CAT).map(c=>{const L=V.filter(e=>e.c===c);return[c,L.length,L.reduce((a,e)=>a+e.o,0)]}).filter(x=>x[1]).sort((a,b)=>b[1]-a[1]);
+ $('#cat').innerHTML=cc.map(x=>rowH(CAT[x[0]],x[1],cc[0][1],`<b>${x[1]}</b> · ${f(x[2])}`,`${CAT[x[0]]}: ${x[1]} kayıt, ${f(x[2])} can`)).join('');tipOn($('#cat'));
+ // iller
+ const pv={};for(const e of V){const p=(e.y||'').split(/[,/]/).pop().trim();if(IL.includes(p))pv[p]=(pv[p]||0)+1}
+ const P=Object.entries(pv).sort((a,b)=>b[1]-a[1]).slice(0,15);
+ $('#il').innerHTML=P.map(([p,n])=>rowH(p,n,P[0][1],`<b>${n}</b>`,`${p}: ${n} kayıt`)).join('');tipOn($('#il'));
+ // yaş
+ const B=[[0,5,'0–5'],[6,11,'6–11'],[12,17,'12–17'],[18,29,'18–29'],[30,44,'30–44'],[45,64,'45–64'],[65,200,'65 ve üstü']];
+ const A=B.map(([a,b,l])=>[l,ind.filter(e=>e.a>=a&&e.a<=b).length]),am=Math.max(...A.map(x=>x[1]));
+ $('#age').innerHTML=A.map(([l,n])=>rowH(l+' yaş',n,am,`<b>${n}</b>`,`${l} yaş: ${n} kişi (%${pc(n,ind.length)})`)).join('');tipOn($('#age'));
+ $('#aH').textContent=`Yaşı bilinen ${ind.length} kişiden ${kid}'i çocuk`;
+}).catch(()=>{$('#kK').textContent='?';$('#yLead').textContent='Kayıt verisi yüklenemedi. Sayfayı yenileyin.'});
+}
+</script>
+</body>
+</html>
