@@ -86,9 +86,9 @@ header nav a{text-decoration:none;opacity:.8}header nav a:hover{opacity:1}
 .list{padding:28px 0 60px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:16px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;cursor:pointer;display:flex;flex-direction:column;text-align:start;padding:0;color:var(--ink);transition:border-color .2s,transform .2s}
-.card:hover{border-color:#5a5446;transform:translateY(-2px)}.card:hover .ph img{filter:grayscale(.55) sepia(.12) brightness(1)}.card:hover .flame{box-shadow:0 0 16px 6px #f6d9a8bb}
+.card:hover{border-color:#5a5446;transform:translateY(-2px)}.card:hover .flame{box-shadow:0 0 16px 6px #f6d9a8bb}
 .ph{aspect-ratio:4/3;background:#14171c;color:var(--glow);display:grid;place-items:center;position:relative;overflow:hidden}
-.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 22%;filter:grayscale(1) sepia(.14) brightness(.9) contrast(1.05);transition:filter .3s}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 22%;filter:grayscale(1) contrast(1.05)}
 .ph::after{content:'';position:absolute;inset:auto 0 0 0;height:38%;background:linear-gradient(transparent,#16191ecc);pointer-events:none}
 .ph.fit img{object-fit:contain}
 .ph.mo{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;place-items:stretch}.ph.mo{grid-auto-rows:minmax(0,1fr)}.ph.mo img{position:static;height:100%}
