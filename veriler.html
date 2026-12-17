@@ -142,8 +142,7 @@ function cols(el,xl,data,lab,cls){const m=Math.max(...data.map(d=>d[1]));el.inne
 const rowH=(t,v,m,val,tp)=>`<div class="row" data-tip="${tp}"><span class="t" title="${t}">${t}</span><span class="b"><i style="width:${Math.max(.6,v/m*100).toFixed(1)}%"></i></span><span class="v">${val}</span></div>`;
 
 // İSİG
-cols($('#isig'),$('#isigX'),ISIG,d=>`${d[0]}: en az ${f(d[1])} işçi${d[0]===2002?' (son iki ay)':d[0]===2026?' (Kasım başına kadar)':''}`,d=>d[0]===2020?'hl':(d[0]===2002||d[0]===2026)?'pt':'');
-{const el=$('#isig'),i=ISIG.findIndex(d=>d[0]===2020),a=document.createElement('span');a.className='ann';a.textContent='2020: 2.427';a.style.left=`calc(${(i/ISIG.length*100).toFixed(1)}% - 40px)`;a.style.top='-4px';el.appendChild(a)}
+cols($('#isig'),$('#isigX'),ISIG,d=>`${d[0]}: en az ${f(d[1])} işçi${d[0]===2002?' (son iki ay)':d[0]===2026?' (Kasım başına kadar)':''}`,d=>(d[0]===2002||d[0]===2026)?'pt':'');
 $('#isigT').innerHTML='<tr><th>Yıl</th><th>Ölen işçi (en az)</th></tr>'+ISIG.map(d=>`<tr><td>${d[0]}</td><td>${f(d[1])}</td></tr>`).join('');
 
 fetch('veri.json').then(r=>r.json()).then(V=>{
