@@ -38,3 +38,67 @@ Son güncelleme: 20 Aralık 2026.
 ## Çalışma düzeni
 16. **ChatGPT ve Claude aynı depoda.** İkisi aynı anda çalışırsa değişiklikler çakışabilir. AGENTS.md'ye "işe başlamadan önce son hali çek, bitince hemen gönder" kuralı eklenebilir. Bir araç çalışırken depoda küçük bir "şu an çalışılıyor" notu da tutulabilir.
 17. **Fotoğraf kaynağı kuralı.** ChatGPT Wikimedia'dan yer fotoğrafları eklemişti; bunlar kaldırıldı. AGENTS.md'ye açıkça eklenebilir: "Fotoğrafı yalnızca site sahibi gönderir; ajanlar internetten fotoğraf eklemez."
+
+---
+
+# Büyük hedef: Türkiye tarihinde kaynak gösterilen bir arşiv olmak
+(21 Aralık 2026. Yalnızca fikir, hiçbiri uygulanmadı.)
+
+## A. Önce güven temeli (yeni bölümlerden önce gelmeli)
+18. **Yöntem sayfası.** Şunları açıkça yazan bir sayfa:
+    - neyin girip neyin girmediği
+    - kaynak sıralaması: resmî belge ve mahkeme kararı > ajans > gazete > sosyal medya
+    - "iddia" ile "tespit"in nasıl ayrıldığı
+    - isim kuralları
+
+    Kaynak gösterilen her arşivin ilk sayfası budur.
+19. **Düzeltme politikası ve değişiklik kaydı.** Her kayıtta "ilk yayın / son değişiklik" tarihi olmalı, düzeltmeler açıkça not edilmeli. Hatayı açıkça düzelten site güvenilir sayılır.
+20. **Atıf yapılabilirlik.**
+    - Her kayda kalıcı bir adres.
+    - "Bu kaydı kaynak göster" düğmesi (hazır atıf metni).
+    - Kaynak bağlantılarının arşiv kopyası.
+    - Yılda bir veri setinin Zenodo gibi bir yerde kalıcı numarayla (DOI) yayınlanması. Akademisyenler ve gazeteciler ancak böyle atıf yapar.
+21. **Açık veri.** Tüm bölümler için CSV/JSON indirme ve açık lisans (ör. CC BY). Araştırmacı veriyi alıp kullandıkça site kaynak haline gelir.
+22. **Tek ölçü.** Aynı tür olay kimin döneminde, kimin yaptığıyla olursa olsun aynı ölçütle girer. Saldırılarda failin kim olduğuna bakılmaksızın aynı kriter uygulanır. Taraflı görünen bir arşive kaynak olarak güvenilmez. Konsept AKP dönemi olsa da her kayıt kendi kaynağıyla tek başına ayakta durmalı.
+
+## B. Yeni bölümler
+23. **Vaatler.** İki katman:
+    - **Ölçülebilir hedefler (en sağlam başlangıç).** Orta Vadeli Program, kalkınma planları ve bütçe hedefleri (enflasyon, büyüme, işsizlik, cari açık) ile gerçekleşen TÜİK/TCMB rakamlarının yan yana konması. Yoruma yer bırakmaz.
+    - **Seçim vaatleri.** Seçim beyannameleri ve resmî açıklamalardan, tarih ve birincil kaynakla. Durum etiketleri: "yerine getirildi / kısmen / gerçekleşmedi / sürüyor / ölçülemiyor". Her etiketin dayanağı yazılmalı.
+24. **Sözler arşivi ("o gün ne denmişti").** Bir olaydan sonra verilen sözler: "bir daha yaşanmayacak", "sorumlular yargılanacak". Sonra ne olduğuyla bağlanır. Mevcut ihmal kayıtlarıyla en doğal bağ budur: aynı tür facianın tekrarlandığı yerde eski söz görünür. Yalnızca birebir, birincil kaynaklı (video ya da resmî metin) alıntılar kullanılmalı.
+25. **Krizler.** Ekonomik krizler (kur şokları, enflasyon dönemleri), afetler, salgın gibi dönemler. Her kriz için:
+    - zaman çizelgesi
+    - o dönemde alınan kararlar
+    - resmî verilerle göstergeler
+    - o gün yapılan açıklamalar
+26. **Saldırılar bölümünü tamamlamak.** Mevcut sekme 25 kayıt. 2002 sonrası tüm büyük saldırılar aynı ölçütle girebilir. Her kayıtta istihbarat uyarısı olup olmadığı ve dava sonucu (mevcut yapıdaki "önlenebilir miydi" ve "ne oldu" alanları) yer almalı.
+27. **Yargı takibi ayrı bir görünüm olarak.** Tüm bölümlerdeki davalar tek listede: açıldı / sürüyor / karar / Yargıtay / AYM / AİHM. "Yaklaşan duruşmalar" da burada olur.
+
+## C. Bölümleri birbirine bağlamak
+28. **Ortak zaman çizelgesi.** Vaat, kriz, saldırı ve ihmal aynı eksende görünür. "Tarihte bugün" tüm bölümlere genişler.
+29. **Çapraz bağlar.** Örnekler: bir deprem kaydı ↔ o deprem sonrası verilen sözler ↔ imar affı vaadi ↔ ilgili davalar. Sitenin asıl değeri bu bağlantılarda olur; tek tek olaylar başka yerde de var.
+30. **Kişi ve kurum sayfaları (dikkatli).** Bakanlık, şirket, belediye gibi kurumlar için "bu kurumla ilgili kayıtlar". Kişiler için yalnızca kamu görevlileri ve yalnızca kaynaklı resmî eylemler. İsim kuralları burada da geçerli.
+
+## D. Teknik altyapı
+31. **Tek HTML dosyası bu büyüklüğü taşımaz.** Sayfa şimdiden 512 dosya sınırına dayandı. Önerilen yapı:
+    - GitHub Pages üzerinde, her bölümün verisi ayrı dosyalarda (JSON/YAML)
+    - her kayıt için ayrı sayfa üreten statik bir site (arama motorlarında görünür, atıf yapılabilir)
+    - ortak arama
+
+    Buradaki sayfa bir vitrin olarak kalabilir.
+32. **Çoklu yansı.** Erişim engeli ihtimaline karşı içeriğin birden fazla yerde (yansı siteler, arşiv kopyaları) tutulması.
+
+## E. İş akışı
+33. **İki aşamalı yayın.** Yeni kayıt önce "taslak" olarak girer, ikinci bir kontrolden (insan ya da ayrı bir ajan) geçtikten sonra yayınlanır. Kaynak gösterilen bir site için tek kişinin yazıp yayınlaması risklidir.
+34. **Bölüm bölüm ilerlemek.** Önerilen sıra:
+    1. güven temeli (A)
+    2. ölçülebilir hedefler (23'ün ilk katmanı)
+    3. sözler arşivi
+    4. krizler
+    5. seçim vaatleri
+
+    Her bölüm küçük ama eksiksiz başlamalı.
+
+## F. Riskler
+35. **Hukuki risk.** Siyasi içerikli bir arşiv Türkiye'de hakaret davası ve erişim engeli riskiyle karşılaşabilir. Yayın öncesinde bir avukata danışılması iyi olur. Metinler yorumsuz ve kaynaklı kaldıkça risk azalır.
+36. **Kapsam büyüdükçe kalite düşer.** Bugünkü standart, yani her kayıtta kaynak, isim kuralları ve tarafsız dil, yeni bölümlerde de aynen korunmalı. Az ama sağlam kayıt, çok ama zayıf kayıttan iyidir.
