@@ -74,6 +74,9 @@ header nav a{text-decoration:none;opacity:.8}header nav a:hover{opacity:1}
 .tools input{flex:1 1 200px;min-height:44px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:0 14px;font-size:16px}
 .tools select{min-height:44px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:0 10px}
 .modes{display:flex;width:100%;border-bottom:1px solid var(--line);gap:4px}.modes button{flex:none;background:none;border:0;border-bottom:3px solid transparent;color:var(--mut);font:600 clamp(20px,2.4vw,26px) Spectral,serif;padding:6px 14px 10px;min-height:44px;cursor:pointer}.modes button span{font:400 14px "Source Sans 3",sans-serif;margin-inline-start:8px;color:var(--mut)}.modes button[aria-selected=true]{color:#f3ead9;border-bottom-color:var(--glow)}.modes button:hover{color:var(--ink)}.mnote{flex:0 0 100%;margin:0;font-size:14px;color:#c9c3b8}
+.tools .w>*{min-width:0}.tools .chips{width:100%}.tools button,.tools select{min-height:44px}.tools select{font-size:16px}
+.refine{display:flex;width:100%;gap:8px;flex-wrap:wrap}.refine button{cursor:pointer;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);padding:6px 12px;font-size:16px}#today{color:var(--glow)}#today[aria-pressed=true]{background:var(--glow);color:var(--bg)}#reset{margin-left:auto}
+@media(max-width:620px){.tools .w{gap:8px}.tools #q{flex:1 1 100%;width:100%}.tools #sort{width:100%}.refine{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.refine select{min-width:0}#today{grid-column:1/-1}#reset{grid-column:1/-1;width:100%}.modes button{flex:1;min-width:0;padding:4px}.modes button span{display:block;margin:0}.yh{flex-wrap:wrap}.card h3,.dh h2{overflow-wrap:anywhere}}
 @media(max-width:900px){.tools{position:static}}
 </style>
 <div class="tools" id="kayitlar"><div class="w">
@@ -82,6 +85,7 @@ header nav a{text-decoration:none;opacity:.8}header nav a:hover{opacity:1}
  <div class="chips scroll" id="chips"></div>
  <input id="q" type="search" placeholder="İsim, yer ya da olay ara" aria-label="Ara">
  <select id="sort" aria-label="Sırala"><option value="new">En yeni</option><option value="old">En eski</option><option value="olu">Can kaybı</option></select>
+ <div class="refine"><button id="today" aria-pressed="false">Tarihte bugün</button><select id="year" aria-label="Yıl"><option value="">Tüm yıllar</option></select><select id="city" aria-label="İl"><option value="">Tüm iller</option></select><button id="reset" hidden>Filtreleri temizle</button></div>
  <p id="cnt" aria-live="polite"></p>
 </div></div>
 
@@ -3999,14 +4003,30 @@ const ST=dv=>{const d0=dv.toLocaleLowerCase('tr'),d=d0.replace(/[^.;]*(istendi|i
 const stH=e=>{const[c,l]=ST(e.dv);return `<span class="st st-${c}"><i></i>${l}</span>`};
 let cat='all',mode='ihmal';
 $('#chips').innerHTML=[['all','Tümü'],['subat','6 Şubat 2023'],['isci','Tüm işçiler'],['kiz','Kız çocukları'],...Object.entries(CAT).filter(([k])=>k!=='saldiri')].map(([k,v])=>`<button data-c="${k}" aria-pressed="${k==='all'}">${v}</button>`).join('');
+const fold=v=>v.toLocaleLowerCase('tr').normalize('NFD').replace(/\p{M}/gu,'').replaceAll('ı','i');
+const provinces='Adana Adıyaman Afyonkarahisar Ağrı Amasya Ankara Antalya Artvin Aydın Balıkesir Bilecik Bingöl Bitlis Bolu Burdur Bursa Çanakkale Çankırı Çorum Denizli Diyarbakır Edirne Elazığ Erzincan Erzurum Eskişehir Gaziantep Giresun Gümüşhane Hakkari Hatay Isparta Mersin İstanbul İzmir Kars Kastamonu Kayseri Kırklareli Kırşehir Kocaeli Konya Kütahya Malatya Manisa Kahramanmaraş Mardin Muğla Muş Nevşehir Niğde Ordu Rize Sakarya Samsun Siirt Sinop Sivas Tekirdağ Tokat Trabzon Tunceli Şanlıurfa Uşak Van Yozgat Zonguldak Aksaray Bayburt Karaman Kırıkkale Batman Şırnak Bartın Ardahan Iğdır Yalova Karabük Kilis Osmaniye Düzce'.split(' ');
+const places=new Map(K.map(e=>[e,new Set((e.y||'').split(/[^\p{L}]+/u).map(w=>({Lice:'Diyarbakır',Antep:'Gaziantep',Urfa:'Şanlıurfa'}[w]||w)))]));
+const yearBox=$('#year'),cityBox=$('#city'),todayBtn=$('#today');
+for(const y of [...new Set(K.map(e=>yr(e.d)))].sort((a,b)=>b-a))yearBox.add(new Option(y,y));
+for(const p of provinces.sort((a,b)=>a.localeCompare(b,'tr')))if(K.some(e=>places.get(e).has(p)))cityBox.add(new Option(p,p));
+let todayOnly=false;
+const zone={timeZone:'Europe/Istanbul'};
 function render(){
- const q=$('#q').value.trim().toLocaleLowerCase('tr'),s=$('#sort').value;
- let L=K.filter(e=>(mode==='sal'?e.c==='saldiri':e.c!=='saldiri')&&(mode==='sal'||cat==='all'||e.c===cat||(cat==='subat'&&e.d==='2023-02-06')||(cat==='kiz'&&e.kz)||(cat==='isci'&&WK.includes(e.c)))&&(!q||[e.t,e.y,e.ne,(e.p||[]).join(' ')].join(' ').toLocaleLowerCase('tr').includes(q)));
+ const now=new Date(),date=now.toLocaleDateString('sv-SE',zone);
+ const anniversary=e=>/^\d{1,2} \p{L}+ \d{4}/u.test(e.dt)&&e.d<date&&e.d.slice(5)===date.slice(5);
+ const matches=K.filter(anniversary);
+ todayBtn.textContent='Tarihte bugün · '+now.toLocaleDateString('tr-TR',{...zone,day:'numeric',month:'long'})+' ('+matches.filter(e=>(e.c==='saldiri')===(mode==='sal')).length+')';
+ todayBtn.setAttribute('aria-pressed',todayOnly);
+ $('#reset').hidden=!(todayOnly||yearBox.value||cityBox.value||$('#q').value||cat!=='all'||$('#sort').value!=='new');
+
+ const q=fold($('#q').value.trim()),s=$('#sort').value;
+ let L=K.filter(e=>(mode==='sal'?e.c==='saldiri':e.c!=='saldiri')&&(mode==='sal'||cat==='all'||e.c===cat||(cat==='subat'&&e.d==='2023-02-06')||(cat==='kiz'&&e.kz)||(cat==='isci'&&WK.includes(e.c)))&&(!todayOnly||anniversary(e))&&(!yearBox.value||yr(e.d)===+yearBox.value)&&(!cityBox.value||places.get(e).has(cityBox.value))&&(!q||fold([e.t,e.y,e.ne,(e.p||[]).join(' ')].join(' ')).includes(q)));
  L.sort((a,b)=>s==='old'?a.d.localeCompare(b.d):s==='olu'?b.o-a.o:b.d.localeCompare(a.d));
  const cardH=e=>`<button class="card" data-id="${e.id}">${photo(e)}<div class="cb"><div class="when">${e.dt}</div><h3>${e.t}</h3><div class="meta">${e.y}${e.a?` · ${e.a} yaşında`:''}${indiv(e)?'':` · ${e.o} can`}</div><div class="dv">${stH(e)}<span>${e.dv.split(/(?<![\dA-ZÇĞİÖŞÜ])\. /)[0].replace(/\.$/,'')}.</span></div></div></button>`;
  let h='',py=0;for(const e of L){const y=yr(e.d);if(s!=='olu'&&y!==py){const Y=L.filter(x=>yr(x.d)===y);h+=`<h2 class="yh">${y}<span>${Y.length} kayıt · ${Y.reduce((a,x)=>a+x.o,0).toLocaleString('tr')} can</span></h2>`;py=y}h+=cardH(e)}
  $('#grid').innerHTML=h;
  $('#cnt').innerHTML=`<b>${L.length}</b> kayıt · <b>${L.reduce((a,x)=>a+x.o,0).toLocaleString('tr')}</b> can gösteriliyor`;
+ if(!L.length)$('#empty').textContent=todayOnly?'Bu bölümde bugüne ait eşleşen kayıt yok. Diğer sekmeye bakabilir veya filtreleri temizleyebilirsiniz.':'Bu aramayla eşleşen kayıt yok.';
  $('#empty').hidden=L.length>0;
 }
 function open(id){
@@ -4032,6 +4052,9 @@ $('#chips').addEventListener('click',ev=>{const b=ev.target.closest('button');if
 function setMode(m,go){mode=m;for(const b of document.querySelectorAll('.modes button'))b.setAttribute('aria-selected',b.dataset.m===m);$('#chips').style.display=m==='sal'?'none':'';$('#mnote').hidden=m!=='sal';render();if(go)$('#kayitlar').scrollIntoView({behavior:'smooth'})}
 $('.modes').addEventListener('click',ev=>{const b=ev.target.closest('button');if(b)setMode(b.dataset.m)});
 $('#navSal').addEventListener('click',ev=>{ev.preventDefault();setMode('sal',1)});
+yearBox.onchange=cityBox.onchange=render;
+todayBtn.onclick=()=>{todayOnly=!todayOnly;render()};
+$('#reset').onclick=()=>{todayOnly=false;yearBox.value=cityBox.value=$('#q').value='';$('#sort').value='new';$('#chips').firstElementChild.click();$('#chips').scrollLeft=0;$('#q').focus()};
 $('#q').addEventListener('input',render);$('#sort').addEventListener('change',render);
 
 const SUBAT=53537,ISIG=38427,OV=K.filter(e=>e.d!=='2023-02-06'&&WK.includes(e.c)).reduce((s,e)=>s+e.o,0),tot=K.filter(e=>e.d!=='2023-02-06'&&e.c!=='saldiri').reduce((s,e)=>s+e.o,0)+SUBAT+ISIG-OV;
