@@ -10,7 +10,7 @@
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#0f1114">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='5' fill='%23ebe8e3'/%3E%3C/svg%3E">
-<meta name="claude:search" content="Türkiye'de 2002'den bu yana ihmal yüzünden hayatını kaybedenleri anan bir hafıza sitesi. Her olay için ne olduğu, hangi ihmallerin konuşulduğu, alınabilecek önlemler, dava süreci ve kaynaklar tek kartta toplanıyor. Baştan sona koyu bir anma sayfası: her can için bir ışık noktası olan duvar, yıllara ayrılmış kayıt kartları, her kartta dava durumu rozeti, kategori filtreleri ve arama içerir; ayrı bir Veriler sayfası yıllara, kategorilere, illere ve dava durumuna göre grafikler sunar.">
+<meta name="claude:search" content="Türkiye'de 2002'den bu yana ihmal yüzünden hayatını kaybedenleri anan bir hafıza sitesi. Her olay için ne olduğu, hangi ihmallerin konuşulduğu, alınabilecek önlemler, dava süreci ve kaynaklar tek kartta toplanıyor. Baştan sona koyu bir anma sayfası: her can için bir ışık noktası olan duvar, yıllara ayrılmış kayıt kartları, her kartta dava durumu rozeti, kategori filtreleri ve arama içerir; İhmal ve Saldırılar diye iki sekmeye ayrılmış kayıt listesi ile ayrı bir Veriler sayfası yıllara, kategorilere, illere ve dava durumuna göre grafikler sunar.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -35,7 +35,7 @@ header .w{display:flex;align-items:center;gap:20px;height:60px}
 header nav{margin-inline-start:auto;display:flex;gap:18px;font-size:15px;overflow-x:auto;scrollbar-width:none}header .logo{flex:none}header nav a{flex:none}
 header nav a{text-decoration:none;opacity:.8}header nav a:hover{opacity:1}
 </style>
-<header><div class="w"><a class="logo" href="#"><i></i>Unutmadık</a><nav><a href="#kayitlar">Kayıtlar</a><a href="#mesem">MESEM</a><a href="#subat">6 Şubat</a><a href="#isig">İş cinayetleri</a><a href="veriler.html">Veriler</a><a href="#hakkinda">Hakkında</a></nav></div></header>
+<header><div class="w"><a class="logo" href="#"><i></i>Unutmadık</a><nav><a href="#kayitlar">Kayıtlar</a><a href="#saldirilar" id="navSal">Saldırılar</a><a href="#mesem">MESEM</a><a href="#subat">6 Şubat</a><a href="#isig">İş cinayetleri</a><a href="veriler.html">Veriler</a><a href="#hakkinda">Hakkında</a></nav></div></header>
 
 <style>
 .hero{background:var(--night);color:var(--glow);padding:48px 0 40px}
@@ -59,7 +59,7 @@ header nav a{text-decoration:none;opacity:.8}header nav a:hover{opacity:1}
   <h1>Kader değildi.<br>Önlenebilirdi.</h1>
   <p>Bu sayfa, 2002'den bu yana Türkiye'de ihmal, denetimsizlik ve alınmayan önlemler yüzünden hayatını kaybedenleri unutturmamak için var. Madenlerde, yurtlarda, otellerde, raylarda, şantiyelerde. Her kayıtta ne olduğu, neyin yapılmadığı, davanın ne durumda olduğu ve kaynaklar yer alıyor.</p>
   <div class="big"><div><b id="nCan">–</b><span>can, 6 Şubat ve İSİG iş cinayeti verileri dahil</span></div><div><b id="nOlay">–</b><span>kayıt</span></div><div><b id="nYil">–</b><span>yıla yayılıyor</span></div></div>
-  <table class="brk"><tr><td>6 Şubat depremleri (İçişleri Bakanlığı)</td><td>53.537</td></tr><tr><td>İş cinayetleri (İSİG), bunun en az 2.250'si madenci</td><td>38.427</td></tr><tr><td>Diğer kayıtlar: yangın, sel, ulaşım, bina, yurt…</td><td id="nDiger">–</td></tr><tr><td>Önlenmeyen saldırılar ve bombardıman (ayrı başlıkta)</td><td id="nSal">–</td></tr><tr><th>Toplam, her can bir kez</th><th id="nTop">–</th></tr></table>
+  <table class="brk"><tr><td>6 Şubat depremleri (İçişleri Bakanlığı)</td><td>53.537</td></tr><tr><td>İş cinayetleri (İSİG), bunun en az 2.250'si madenci</td><td>38.427</td></tr><tr><td>Diğer kayıtlar: yangın, sel, ulaşım, bina, yurt…</td><td id="nDiger">–</td></tr><tr><th>Toplam, her can bir kez</th><th id="nTop">–</th></tr><tr class="sal"><td>Ayrı bölüm: önlenmeyen saldırılar ve bombardıman (toplama dahil değil)</td><td id="nSal">–</td></tr></table>
   <p class="fn">6 Şubat depremleri için İçişleri Bakanlığı'nın açıkladığı 53.537 kişi sayıldı; o geceye ait bina kartlarındaki canlar bu sayının içinde olduğu için ikinci kez eklenmedi. İş cinayetleri için İşçi Sağlığı ve İş Güvenliği Meclisi'nin (İSİG) 3 Kasım 2002'den bu yana kaydettiği en az 38.427 ölüm eklendi; bu sayfada ayrıca kartı olan işçiler bu sayıdan düşüldü. Yandaki duvarda diğer olaylar nokta nokta, 6 Şubat ve kalan iş cinayetleri birer blok olarak gösteriliyor.</p>
  </div>
  <div><div id="wall" role="img" aria-label="Her nokta bir can"></div><div id="readout">Her nokta bir can. Üzerine gelin ya da dokunun.</div></div>
@@ -73,9 +73,12 @@ header nav a{text-decoration:none;opacity:.8}header nav a:hover{opacity:1}
 .chips button[aria-pressed=true]{background:var(--glow);color:#14161a;border-color:var(--glow);font-weight:600}.chips button:hover{border-color:var(--mut)}#cnt{width:100%;margin:0;font-size:14px;color:var(--mut)}#cnt b{color:var(--ink)}
 .tools input{flex:1 1 200px;min-height:44px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:0 14px;font-size:16px}
 .tools select{min-height:44px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:0 10px}
+.modes{display:flex;width:100%;border-bottom:1px solid var(--line);gap:4px}.modes button{flex:none;background:none;border:0;border-bottom:3px solid transparent;color:var(--mut);font:600 clamp(20px,2.4vw,26px) Spectral,serif;padding:6px 14px 10px;min-height:44px;cursor:pointer}.modes button span{font:400 14px "Source Sans 3",sans-serif;margin-inline-start:8px;color:var(--mut)}.modes button[aria-selected=true]{color:#f3ead9;border-bottom-color:var(--glow)}.modes button:hover{color:var(--ink)}.mnote{flex:0 0 100%;margin:0;font-size:14px;color:#c9c3b8}
 @media(max-width:900px){.tools{position:static}}
 </style>
 <div class="tools" id="kayitlar"><div class="w">
+ <div class="modes" role="tablist" aria-label="Bölüm"><button role="tab" data-m="ihmal" aria-selected="true">İhmal<span id="mI"></span></button><button role="tab" data-m="sal" aria-selected="false">Saldırılar<span id="mS"></span></button></div>
+ <p class="mnote" id="mnote" hidden>Bu bölümde terör saldırıları, bir siyasi suikast ve Roboski hava bombardımanı yer alıyor. Failleri bellidir; burada kayda geçen, önceden gelen uyarılara ve alınmayan önlemlere ilişkin iddialardır. Bu canlar yukarıdaki ihmal toplamına dahil değildir.</p>
  <div class="chips scroll" id="chips"></div>
  <input id="q" type="search" placeholder="İsim, yer ya da olay ara" aria-label="Ara">
  <select id="sort" aria-label="Sırala"><option value="new">En yeni</option><option value="old">En eski</option><option value="olu">Can kaybı</option></select>
@@ -3994,11 +3997,11 @@ function photo(e,big){
 }
 const ST=dv=>{const d0=dv.toLocaleLowerCase('tr'),d=d0.replace(/[^.;]*(istendi|istemiyle|istedi|istiyor|talep)[^.;]*/g,''),K_=/hapis (aldı|cezası verdi|cezasına çarptırıl|verildi)|yıl .{0,12}(aldı|verildi)|çarptırıl|müebbet (verdi|aldı)|mahkûm|mahkum edil|beraat|onad|kesinleş|para cezası|tazminat|cezası verildi|ceza aldı|ceza verdi/,N_=/bulunamad|açılmadı|takipsizlik|kovuşturmaya yer|dava açılmadı|zamanaşımı|düştü/;if(K_.test(d))return['k','Karar verildi'];if(/dava|iddianame|duruşma|yargılan|yargılama|mahkeme/.test(d0)&&!N_.test(d0))return['s','Dava sürüyor'];if(/soruşturma|gözaltı|tutuklan|fezleke/.test(d0)&&!/bulunamad/.test(d0))return['o','Soruşturma aşamasında'];return['n','Yargı sonucu yok']};
 const stH=e=>{const[c,l]=ST(e.dv);return `<span class="st st-${c}"><i></i>${l}</span>`};
-let cat='all';
-$('#chips').innerHTML=[['all','Tümü'],['subat','6 Şubat 2023'],['isci','Tüm işçiler'],['kiz','Kız çocukları'],...Object.entries(CAT)].map(([k,v])=>`<button data-c="${k}" aria-pressed="${k==='all'}">${v}</button>`).join('');
+let cat='all',mode='ihmal';
+$('#chips').innerHTML=[['all','Tümü'],['subat','6 Şubat 2023'],['isci','Tüm işçiler'],['kiz','Kız çocukları'],...Object.entries(CAT).filter(([k])=>k!=='saldiri')].map(([k,v])=>`<button data-c="${k}" aria-pressed="${k==='all'}">${v}</button>`).join('');
 function render(){
  const q=$('#q').value.trim().toLocaleLowerCase('tr'),s=$('#sort').value;
- let L=K.filter(e=>(cat==='all'||e.c===cat||(cat==='subat'&&e.d==='2023-02-06')||(cat==='kiz'&&e.kz)||(cat==='isci'&&WK.includes(e.c)))&&(!q||[e.t,e.y,e.ne,(e.p||[]).join(' ')].join(' ').toLocaleLowerCase('tr').includes(q)));
+ let L=K.filter(e=>(mode==='sal'?e.c==='saldiri':e.c!=='saldiri')&&(mode==='sal'||cat==='all'||e.c===cat||(cat==='subat'&&e.d==='2023-02-06')||(cat==='kiz'&&e.kz)||(cat==='isci'&&WK.includes(e.c)))&&(!q||[e.t,e.y,e.ne,(e.p||[]).join(' ')].join(' ').toLocaleLowerCase('tr').includes(q)));
  L.sort((a,b)=>s==='old'?a.d.localeCompare(b.d):s==='olu'?b.o-a.o:b.d.localeCompare(a.d));
  const cardH=e=>`<button class="card" data-id="${e.id}">${photo(e)}<div class="cb"><div class="when">${e.dt}</div><h3>${e.t}</h3><div class="meta">${e.y}${e.a?` · ${e.a} yaşında`:''}${indiv(e)?'':` · ${e.o} can`}</div><div class="dv">${stH(e)}<span>${e.dv.split(/(?<![\dA-ZÇĞİÖŞÜ])\. /)[0].replace(/\.$/,'')}.</span></div></div></button>`;
  let h='',py=0;for(const e of L){const y=yr(e.d);if(s!=='olu'&&y!==py){const Y=L.filter(x=>yr(x.d)===y);h+=`<h2 class="yh">${y}<span>${Y.length} kayıt · ${Y.reduce((a,x)=>a+x.o,0).toLocaleString('tr')} can</span></h2>`;py=y}h+=cardH(e)}
@@ -4026,12 +4029,15 @@ $('#x').onclick=close;
 $('#dlg').addEventListener('click',ev=>{if(ev.target.id==='dlg')close()});
 $('#grid').addEventListener('click',ev=>{const c=ev.target.closest('.card');if(c)open(c.dataset.id)});
 $('#chips').addEventListener('click',ev=>{const b=ev.target.closest('button');if(!b)return;cat=b.dataset.c;for(const x of $('#chips').children)x.setAttribute('aria-pressed',x===b);render()});
+function setMode(m,go){mode=m;for(const b of document.querySelectorAll('.modes button'))b.setAttribute('aria-selected',b.dataset.m===m);$('#chips').style.display=m==='sal'?'none':'';$('#mnote').hidden=m!=='sal';render();if(go)$('#kayitlar').scrollIntoView({behavior:'smooth'})}
+$('.modes').addEventListener('click',ev=>{const b=ev.target.closest('button');if(b)setMode(b.dataset.m)});
+$('#navSal').addEventListener('click',ev=>{ev.preventDefault();setMode('sal',1)});
 $('#q').addEventListener('input',render);$('#sort').addEventListener('change',render);
 
-const SUBAT=53537,ISIG=38427,OV=K.filter(e=>e.d!=='2023-02-06'&&WK.includes(e.c)).reduce((s,e)=>s+e.o,0),tot=K.filter(e=>e.d!=='2023-02-06').reduce((s,e)=>s+e.o,0)+SUBAT+ISIG-OV;
-$('#nCan').textContent=tot.toLocaleString('tr');$('#nTop').textContent=tot.toLocaleString('tr');const SAL=K.filter(e=>e.c==='saldiri').reduce((a,e)=>a+e.o,0);$('#nDiger').textContent=(tot-SUBAT-ISIG-SAL).toLocaleString('tr');$('#nSal').textContent=SAL.toLocaleString('tr');$('#nKart').textContent=K.reduce((a,e)=>a+e.o,0).toLocaleString('tr');$('#nOlay').textContent=K.length;
+const SUBAT=53537,ISIG=38427,OV=K.filter(e=>e.d!=='2023-02-06'&&WK.includes(e.c)).reduce((s,e)=>s+e.o,0),tot=K.filter(e=>e.d!=='2023-02-06'&&e.c!=='saldiri').reduce((s,e)=>s+e.o,0)+SUBAT+ISIG-OV;
+$('#nCan').textContent=tot.toLocaleString('tr');$('#nTop').textContent=tot.toLocaleString('tr');const SAL=K.filter(e=>e.c==='saldiri').reduce((a,e)=>a+e.o,0);$('#nDiger').textContent=(tot-SUBAT-ISIG).toLocaleString('tr');$('#nSal').textContent=SAL.toLocaleString('tr');$('#nKart').textContent=K.filter(e=>e.c!=='saldiri').reduce((a,e)=>a+e.o,0).toLocaleString('tr');$('#nOlay').textContent=K.filter(e=>e.c!=='saldiri').length;$('#mI').textContent=K.filter(e=>e.c!=='saldiri').length+' kayıt';$('#mS').textContent=K.filter(e=>e.c==='saldiri').length+' kayıt · '+SAL.toLocaleString('tr')+' can';
 $('#nYil').textContent=(Math.max(...K.map(e=>yr(e.d)))-Math.min(...K.map(e=>yr(e.d)))+1);
-const W=$('#wall'),order=[...K].sort((a,b)=>a.d.localeCompare(b.d));
+const W=$('#wall'),order=K.filter(e=>e.c!=='saldiri').sort((a,b)=>a.d.localeCompare(b.d));
 let bk=0;W.innerHTML=order.map(e=>e.d==='2023-02-06'?(bk++?'':`<s class="blk" data-id="subat"><b>${SUBAT.toLocaleString('tr')}</b><em>6 Şubat 2023 depremleri</em></s>`+`<s class="blk" data-id="isig" style="grid-row:span ${Math.round(14*(ISIG-OV)/SUBAT)}"><b>${(ISIG-OV).toLocaleString('tr')}</b><em>Diğer iş cinayetleri (İSİG)</em></s>`):`<s data-id="${e.id}"></s>`.repeat(e.o)).join('');
 const R=$('#readout'),def=R.innerHTML;
 function hi(id){W.classList.toggle('on',!!id);for(const s of W.children)s.classList.toggle('h',s.dataset.id===id);
@@ -4044,12 +4050,12 @@ W.addEventListener('click',ev=>{const s=ev.target.closest('s');if(!s)return;if(s
 
 $('#legend').innerHTML=[['k','Karar verildi'],['s','Dava sürüyor'],['o','Soruşturma aşamasında'],['n','Yargı sonucu yok']].map(([c,l])=>`<span class="st st-${c}"><i></i>${l}</span>`).join('');
 render();
-const fromHash=()=>{const h=location.hash;if(h.startsWith('#k-'))open(h.slice(3))};
+const fromHash=()=>{const h=location.hash;if(h==='#saldirilar'){setMode('sal',1);return}if(h.startsWith('#k-')){const e=K.find(x=>x.id===h.slice(3));if(e&&e.c==='saldiri'&&mode!=='sal')setMode('sal');open(h.slice(3))}};
 addEventListener('hashchange',fromHash);fromHash();
 $('#nMesem').textContent=K.filter(e=>e.c==='mesem'&&e.o===1).length;
 {const L=K.filter(e=>e.d==='2023-02-06'),n=L.reduce((a,e)=>a+e.o,0),f=x=>x.toLocaleString('tr-TR');const b=$('#subatBar');b.dataset.v=f(n)+' kişi';b.style.width=Math.max(2,n/53537*100).toFixed(1)+'%';$('#subatNote').textContent=`Bu sayfadaki ${L.length} kayıtta ${f(n)} kişi var; 53.537 can içindeki payı yaklaşık %${(n/53537*100).toFixed(0)}. Yıkılan diğer binaların hikâyeleri henüz burada değil.`;
-{const b=$('#isigBar');b.dataset.v=OV.toLocaleString('tr')+' kişi';b.style.width=Math.max(1,OV/32478*100).toFixed(1)+'%';$('#isigGo').onclick=()=>{$('#chips button[data-c=isci]').click();$('#kayitlar').scrollIntoView({behavior:'smooth'})}}
-$('#subatGo').onclick=()=>{const c=$('#chips button[data-c=subat]');c.click();$('#kayitlar').scrollIntoView({behavior:'smooth'})}}
+{const b=$('#isigBar');b.dataset.v=OV.toLocaleString('tr')+' kişi';b.style.width=Math.max(1,OV/32478*100).toFixed(1)+'%';$('#isigGo').onclick=()=>{setMode('ihmal');$('#chips button[data-c=isci]').click();$('#kayitlar').scrollIntoView({behavior:'smooth'})}}
+$('#subatGo').onclick=()=>{setMode('ihmal');const c=$('#chips button[data-c=subat]');c.click();$('#kayitlar').scrollIntoView({behavior:'smooth'})}}
 
 }
 
